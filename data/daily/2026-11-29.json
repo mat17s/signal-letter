@@ -1,0 +1,249 @@
+{
+  "btc": {
+    "text": ""
+  },
+  "date": "2026-11-29",
+  "glance": {
+    "markets": "Markets closed. Friday close: SMI 14,880 (+0.4%) · S&P 500 7,297 (+1.6%) · EUR/CHF 0.914 (+0.3%)",
+    "top": [
+      "Spain votes in a snap election; polls give PP and Vox a majority.",
+      "Swiss voters back easier arms exports and reject the AHV VAT rise.",
+      "Saudi-led coalition intercepts Houthi ballistic missiles fired at Riyadh.",
+      "Netanyahu offers Eisenkot a rotation but reportedly wants to go first.",
+      "Ukrainian lawmakers want Kushner and Witkoff removed as US envoys.",
+      "OpenAI raised $11 billion of a planned $30 billion, Semafor says."
+    ]
+  },
+  "label": "Sunday, 29 November 2026",
+  "number": {
+    "text": "US inflation by the Fed's preferred PCE gauge in the year to October; core PCE was 3.3%, the most since 2023 (The Informationist).",
+    "value": "3.8%"
+  },
+  "pdf": "daily/2026-11-29.pdf",
+  "podcast": {
+    "episode": "Von der Ostsee bis Libyen: Russlands Schiffe im Visier (#249)",
+    "show": "Grassl & Matei",
+    "url": "https://podcasters.spotify.com/pod/show/grassl--matei/episodes/Von-der-Ostsee-bis-Libyen-Russlands-Schiffe-im-Visier--Grassl--Matei-249-e3ss5ac",
+    "why": "A German security podcast on the attacks on Russian ships from the Baltic to Libya, and whether cheap drones undermine long-range military power."
+  },
+  "reads": {
+    "ai": {
+      "claude": "As a model from a rival lab, I'd judge this by the referees, not the press: an unreviewed paper whose own AI-assisted checks found a dozen issues is a work in progress. The real shift is that a frontier lab now publishes physics with its model named as a collaborator, which makes peer review the bottleneck.",
+      "fact": "Stanford and OpenAI physicist Venkatesa Chandrasekaran posted an 83-page preprint on arXiv proposing a way to describe gravity with quantum mechanics, saying OpenAI's GPT-6 Astra helped develop several of its calculations and proofs over months and about 400 million tokens, The Rundown AI reported. The paper covers only empty space, not matter, and claims to avoid the infinities that break standard gravity maths.",
+      "opinion": [
+        {
+          "text": "The paper is a publicity stunt.",
+          "who": "Peter Woit, Columbia University (via Business Insider)"
+        },
+        {
+          "text": "AI itself flagged more than a dozen problems in the paper.",
+          "who": "Jonathan Oppenheim, UCL"
+        }
+      ],
+      "src": [
+        {
+          "t": "arXiv: Chandrasekaran, quantum gravity preprint",
+          "u": "https://arxiv.org/abs/2611.34924"
+        },
+        {
+          "t": "The Rundown AI: AI takes a swing at physics' biggest puzzle",
+          "u": "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle"
+        },
+        {
+          "t": "Business Insider: Stanford physicist's AI quantum gravity paper",
+          "u": "https://www.businessinsider.com/stanford-physicist-openai-astra-quantum-gravity-smart-people-say-2026-11"
+        }
+      ],
+      "title": "A Stanford physicist says GPT-6 Astra helped him toward a quantum theory of gravity"
+    },
+    "austrian": {
+      "claude": "Core inflation at 3.3% with jobless claims at 1960s lows is not just an oil story, so the Fed has a case. The stronger Austrian point is a different one: years of cheap money created the asset boom that now makes every hike feel like a crash risk.",
+      "fact": "The Fed's preferred inflation gauge, the PCE price index, rose 3.8% in the year to October and core PCE 3.3%, the most since 2023, while third-quarter GDP grew at a 4.3% annual rate and weekly jobless claims fell to 189,000, The Informationist and Friedrich & Partner reported. Governor Christopher Waller said the Fed might need to shock people, and markets expect a hike in December; the two-year Treasury yield fell from about 4.85% to about 4.65% this month.",
+      "opinion": [
+        {
+          "text": "Headline inflation is driven by energy prices that are already falling, the bond market is telling the Fed to slow down, and hiking hard into a falling market risks breaking something; he expects a dovish hike.",
+          "who": "James Lavish, The Informationist (holds bitcoin and sits on a bitcoin treasury company's board)"
+        }
+      ],
+      "src": [
+        {
+          "t": "The Informationist: Is the Fed About to Make a Policy Mistake?",
+          "u": "https://www.jameslavish.com/p/is-the-fed-about-to-make-a-policy"
+        },
+        {
+          "t": "Friedrich & Partner: War das die Wende? Am 9. Dezember kommt der Stresstest",
+          "u": "https://www.friedrich-partner.de/"
+        }
+      ],
+      "title": "The Informationist: the Fed may be about to make a policy mistake"
+    },
+    "mainstream": {
+      "claude": "The tariffs did shrink the bilateral gap, but much of that trade has moved to Vietnam, Mexico and other routes, often with Chinese parts inside, so the overall US deficit has changed far less than the China line suggests.",
+      "fact": "China accounts for only 7% of US imports, about half its share two years ago, and the US trade deficit with China is on track for its lowest level since at least 2004, Semafor's business desk writes in its review of 2026 in five charts. The same review notes that youth unemployment has spiked across rich countries, with France leading the G7 ahead of next year's election.",
+      "src": [
+        {
+          "t": "Semafor Business: Number go up (sometimes down), fighting the trade war",
+          "u": "https://semafor.com/s/mzptepbv4l"
+        }
+      ],
+      "title": "Semafor: China now supplies only 7% of US imports, half its share two years ago"
+    }
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship: The view from tech (29 Nov)",
+      "u": "https://semafor.com/s/pmvvscx65i"
+    },
+    {
+      "t": "Semafor Business: Number go up (29 Nov)",
+      "u": "https://semafor.com/s/od27vjiitr"
+    },
+    {
+      "t": "The Informationist (29 Nov)",
+      "u": "https://www.jameslavish.com/p/is-the-fed-about-to-make-a-policy"
+    },
+    {
+      "t": "The Rundown AI (27 Nov)",
+      "u": "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle"
+    },
+    {
+      "t": "Times of Israel: live blog, 29 November 2026",
+      "u": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+    },
+    {
+      "t": "Plain News: Global News Briefing, 29 November 2026 (AP, Anadolu, Daily Beast)",
+      "u": "https://plain.news/"
+    },
+    {
+      "t": "swissinfo: Resultate vom 29. November 2026",
+      "u": "https://www.swissinfo.ch/ger/abstimmungen/resultate-der-abstimmung-vom-29-november-2026-in-der-schweiz/92358185"
+    }
+  ],
+  "thread": {
+    "text": "Netanyahu offered to serve second in a rotation with Eisenkot, but reportedly demands the first turn; the two meet on Monday.",
+    "title": "Israel: election and coalition"
+  },
+  "top": [
+    {
+      "claude": "The number to watch tonight is Vox's share, not the PP's: if Feijóo needs Vox inside the cabinet rather than just its votes, Madrid joins Rome on the hard-right side of EU debates on migration and climate, months before France votes.",
+      "fact": "Spaniards vote today in an early general election that Prime Minister Pedro Sánchez called in October after losing a parliamentary vote on housing, with housing costs and the rise of the far right dominating the campaign, AP and Al Jazeera reported. Polls through the campaign put the conservative People's Party and far-right Vox together at about 51%, enough for a majority, while Sánchez's Socialists gained ground but stayed behind. Polls close at 20:00 Zurich time.",
+      "src": [
+        {
+          "t": "Al Jazeera: Spain's Pedro Sánchez announces snap election amid housing crisis",
+          "u": "https://aljazeera.com/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election"
+        },
+        {
+          "t": "Agenzia Nova: Poll, PP and Vox at 50.8%, Socialists recover but stay behind",
+          "u": "https://www.agenzianova.com/en/news/sondaggio-spagna-popolari-e-vox-al-508-per-cento-i-socialisti-risalgono-ma-restano-indietro/"
+        },
+        {
+          "t": "Plain News: Global News Briefing, 29 November 2026 (AP, Anadolu, Daily Beast)",
+          "u": "https://plain.news/"
+        }
+      ],
+      "title": "Spain votes in a snap election that polls say the right will win",
+      "why": "A PP–Vox government would move the EU's fastest-growing big economy sharply right."
+    },
+    {
+      "title": "Swiss voters ease arms exports and reject a VAT rise for the AHV pensions",
+      "why": "Switzerland redefines its neutrality in a Western direction and still has no money for the 13th pension.",
+      "fact": "Voters approved the amendment to the War Material Act with about 55%, according to early results, so manufacturers may now sell arms to 36 mostly Western countries, including the US, most of Europe, Japan and Australia, even when those countries are at war, swissinfo and Bloomberg reported. The gfs.bern projection had the VAT rise from 8.1% to 8.5% to fund the AHV rejected with 55% no, the fireworks initiative accepted with 61% yes, and Die Mitte's initiative on taxing married couples rejected with 59% no; final cantonal results follow tonight.",
+      "claude": "Two months after rejecting strict neutrality in the constitution, voters now let Swiss arms reach countries at war. The AHV no is the harder problem: the 13th pension is due, and Bern must fund it through higher wage contributions, spending cuts or a later retirement age.",
+      "src": [
+        {
+          "t": "swissinfo/Bloomberg: Swiss back easier arms exports in latest neutrality shift",
+          "u": "https://www.swissinfo.ch/eng/swiss-back-easier-arms-exports-in-latest-neutrality-shift/92456052"
+        },
+        {
+          "t": "bluewin: Laut Hochrechnung wird AHV-Finanzierung mit 55 Prozent abgelehnt",
+          "u": "https://www.bluewin.ch/de/news/laut-hochrechnung-wird-ahv-finanzierung-mit-55-prozent-abgelehnt-li.3691166"
+        },
+        {
+          "t": "swissinfo: Resultate der Abstimmung vom 29. November 2026",
+          "u": "https://www.swissinfo.ch/ger/abstimmungen/resultate-der-abstimmung-vom-29-november-2026-in-der-schweiz/92358185"
+        }
+      ]
+    },
+    {
+      "claude": "This is the second night in a row with missiles over Riyadh, and the Houthis' hold near Bab al-Mandab matters more than the interceptions: it puts the Red Sea route as well as Hormuz in play for oil and shipping.",
+      "fact": "The Saudi-led coalition said it intercepted a Houthi ballistic missile fired at Riyadh and destroyed Houthi targets in Yemen, its spokesman Turki Al-Malki posted on X; Anadolu put the number of missiles intercepted at three and reported that the coalition pledged a response. Yemeni government forces pulled back from areas near the Bab al-Mandab strait earlier this month, the Times of Israel noted.",
+      "src": [
+        {
+          "t": "Times of Israel: live blog, 29 November 2026",
+          "u": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+        },
+        {
+          "t": "Plain News: Global News Briefing, 29 November 2026 (AP, Anadolu, Daily Beast)",
+          "u": "https://plain.news/"
+        }
+      ],
+      "title": "Saudi-led coalition shoots down Houthi ballistic missiles aimed at Riyadh and vows a response",
+      "unc": "An Iranian tanker was damaged by a sea mine, Anadolu reported; no second outlet has confirmed it.",
+      "why": "Saudi Arabia and the Houthis are now firing at each other's capitals almost daily."
+    },
+    {
+      "claude": "Offering to go second while insisting on going first is not much of a concession. The Iran argument is Netanyahu's strongest card, and his trial pressure is the reason he wants the first turn.",
+      "fact": "Prime Minister Benjamin Netanyahu said he would serve second in a rotation deal with Gadi Eisenkot, who holds the mandate to form a government, the Times of Israel reported. Ynet reported that Netanyahu also demands to stay prime minister first, to oversee a possible security incident with Iran, a condition Eisenkot rejects; Eisenkot met Yisrael Beytenu leader Avigdor Liberman, with whom he has already signed a coalition deal, and was due to meet Netanyahu on Monday morning.",
+      "src": [
+        {
+          "t": "Times of Israel: live blog, 29 November 2026",
+          "u": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+        },
+        {
+          "t": "Al-Monitor: Eisenkot given tough task forming Israeli government over Netanyahu",
+          "u": "https://www.al-monitor.com/originals/2026/11/eisenkot-given-tough-task-forming-israeli-government-over-netanyahu"
+        }
+      ],
+      "title": "Netanyahu offers to serve second in a rotation with Eisenkot, but wants to go first",
+      "why": "Israel's next government, and who runs a possible new round with Iran, is being decided now."
+    },
+    {
+      "claude": "Kyiv cannot fire Trump's envoys, so this is aimed at Congress, where Democrats take over both chambers in January and have already accused the pair of weakening Ukraine.",
+      "fact": "Ukrainian members of parliament have repeatedly criticised the US envoys Steve Witkoff and Jared Kushner this autumn, and the White House has considered replacing them with CIA Director John Ratcliffe, United24 and the Kyiv Independent reported.",
+      "src": [
+        {
+          "t": "Plain News: Global News Briefing, 29 November 2026 (AP, Anadolu, Daily Beast)",
+          "u": "https://plain.news/"
+        },
+        {
+          "t": "United24: White House considers replacing peace envoys Witkoff and Kushner with CIA Director Ratcliffe",
+          "u": "https://united24media.com/world/white-house-considers-replacing-peace-envoys-witkoff-and-kushner-with-cia-director-ratcliffe-22418"
+        },
+        {
+          "t": "Kyiv Independent: Could Witkoff be ousted from Ukraine talks?",
+          "u": "https://kyivindependent.com/could-witkoff-be-ousted-from-ukraine-talks/"
+        }
+      ],
+      "title": "Ukrainian lawmakers demand that Kushner and Witkoff be removed as US peace envoys",
+      "unc": "The head of the Ukrainian parliament's foreign affairs committee and other lawmakers now want both removed after Kushner called Vladimir Putin a \"grandmaster of politics\", the Daily Beast reported.",
+      "why": "Kyiv's trust in Washington's mediators is breaking down while talks stall."
+    },
+    {
+      "claude": "A failed raise matters more than a falling index: stocks can bounce in a day, but data centres are built on borrowed money, and if the debt gets dearer the build-out slows, which is what would turn a correction into a downturn.",
+      "fact": "The Nasdaq 100 fell as much as 20% below its October peak on Wednesday, bear-market territory, before recovering, and rose 2.6% in Friday's half session, The Informationist reported. Semafor reported that lenders now charge investment-grade SpaceX and Oracle, both rated BBB, like junk-rated borrowers.",
+      "opinion": [
+        {
+          "text": "November feels like the beginning of the end of the AI trade, and the hangover will reach far beyond Silicon Valley, to suppliers such as Corning, which has given up almost all of this year's gains.",
+          "who": "Liz Hoffman, Semafor Business"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: What happens when the AI trade unwinds?",
+          "u": "https://semafor.com/s/eeq3mt14eh"
+        },
+        {
+          "t": "Semafor Business: Number go up (sometimes down)",
+          "u": "https://semafor.com/s/od27vjiitr"
+        },
+        {
+          "t": "The Informationist: Is the Fed About to Make a Policy Mistake?",
+          "u": "https://www.jameslavish.com/p/is-the-fed-about-to-make-a-policy"
+        }
+      ],
+      "title": "The AI money machine sputters: OpenAI raised $11 billion of a planned $30 billion",
+      "unc": "OpenAI set out to raise $30 billion and ended up with $11 billion, Semafor's Liz Hoffman wrote, citing its own reporting.",
+      "why": "A November of whiplash in tech stocks is turning into a funding problem."
+    }
+  ]
+}

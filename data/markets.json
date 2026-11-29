@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-27T21:09:00Z",
+  "asOf": "2026-11-29T14:46:00Z",
   "intraday": false,
   "items": [
     {
@@ -36,11 +36,11 @@
     },
     {
       "ccy": "USD",
-      "d1": -1.61,
+      "d1": 1.23,
       "key": "BTC",
       "name": "Bitcoin",
-      "price": 59763,
-      "w1": -3.49
+      "price": 60009,
+      "w1": -0.19
     },
     {
       "ccy": "USD",
@@ -83,5 +83,5 @@
       "w1": -0.92
     }
   ],
-  "label": "Fri 27 Nov, 22:09 · close (US half-day after Thanksgiving)"
+  "label": "Sun 29 Nov, 15:46 · Bitcoin live; other markets Friday close"
 }

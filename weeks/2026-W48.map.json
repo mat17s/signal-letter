@@ -1,0 +1,14 @@
+{
+  "items": [
+    {"n": 1, "head": "Wall Street bounced back", "place": "New York", "lat": 40.71, "lon": -74.01, "to": "money-fed"},
+    {"n": 2, "head": "Huang back at Nvidia", "place": "Santa Clara", "lat": 37.35, "lon": -121.96, "to": "geo-nvidia"},
+    {"n": 3, "head": "Bond market turns on AI", "to": "money-credit"},
+    {"n": 4, "head": "Iran blockade tested by force", "place": "Gulf of Oman", "lat": 24.5, "lon": 58.5, "to": "geo-iran"},
+    {"n": 5, "head": "New US tariffs", "place": "Washington", "lat": 38.9, "lon": -77.04, "to": "geo-tariffs"},
+    {"n": 6, "head": "Swiss votes", "place": "Bern", "lat": 46.95, "lon": 7.45, "to": "ch-vote"},
+    {"n": 7, "head": "UBS capital vote", "place": "Bern", "lat": 46.95, "lon": 7.45, "to": "ch-ubs"},
+    {"n": 8, "head": "France on watch, new ECB chief", "place": "Paris", "lat": 48.86, "lon": 2.35, "to": "tour-europe"},
+    {"n": 9, "head": "Bitcoin ETF outflows", "to": "btc"},
+    {"n": 10, "head": "Ukraine strikes Russia's ships", "place": "Gulf of Finland", "lat": 60.0, "lon": 26.0, "to": "geo-ukraine"}
+  ]
+}

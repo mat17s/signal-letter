@@ -37,6 +37,15 @@
     "id": "boe-inflation-5"
   },
   {
+    "check": "2027-12-31",
+    "claim": "The new US tariffs keep core goods inflation firm into 2027 and, being legally sturdier, last for years.",
+    "made": "2026-11-26",
+    "source": "via Semafor Flagship, 26 Nov",
+    "status": "open",
+    "who": "Capital Economics",
+    "id": "capecon-core-goods-2027"
+  },
+  {
     "check": "2027-04-30",
     "claim": "The US bond bear market probably has further to run.",
     "made": "2026-10-13",
@@ -54,6 +63,15 @@
     "status": "open",
     "who": "Doomberg",
     "id": "doomberg-permitting-lameduck"
+  },
+  {
+    "check": "2027-12-31",
+    "claim": "The Saudi–Houthi and Iran conflict drags on through 2027.",
+    "made": "2026-11-26",
+    "source": "via Semafor Gulf, 26 Nov",
+    "status": "open",
+    "who": "US and Gulf officials (The Economist)",
+    "id": "economist-gulf-war-2027"
   },
   {
     "check": "2027-06-30",
@@ -136,6 +154,15 @@
     "status": "right",
     "who": "Kalshi traders",
     "id": "kalshi-oct-hike"
+  },
+  {
+    "check": "2026-12-10",
+    "claim": "The Fed hikes on 9 December but softens its guidance (a 'dovish hike').",
+    "made": "2026-11-29",
+    "source": "The Informationist, 29 Nov",
+    "status": "open",
+    "who": "James Lavish",
+    "id": "lavish-dovish-hike"
   },
   {
     "check": "2027-04-30",

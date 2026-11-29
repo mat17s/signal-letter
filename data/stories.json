@@ -73,12 +73,17 @@
       {
         "date": "2026-11-26",
         "text": "The selloff reached credit: Nvidia CDS at a record, CoreWeave swaps imply over 70% default odds, S&P weighs an Nvidia downgrade; Huang hearings from 3 December."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Week: the $1 trillion Huang rally reversed in a day; Nvidia CDS hit a record, CoreWeave swaps imply over 70% default odds, and OpenAI raised $11bn of a $30bn target.",
+        "week": "2026-W48"
       }
     ],
     "region": "Markets",
     "status": "active",
     "title": "AI trade and Anthropic IPO",
-    "updated": "2026-11-26",
+    "updated": "2026-11-29",
     "id": "ai-trade"
   },
   {
@@ -102,12 +107,17 @@
         "date": "2026-11-22",
         "text": "Week 47: SVP nominates Thomas Aeschi and Michael Graber, both hard-liners and neither from the Romandie; election in December.",
         "week": "2026-W47"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "No new ticket news this week; the United Federal Assembly elects Parmelin's successor on 9 December.",
+        "week": "2026-W48"
       }
     ],
     "region": "Switzerland",
     "status": "active",
     "title": "Bundesrat: Parmelin's successor",
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "id": "bundesrat"
   },
   {
@@ -144,12 +154,17 @@
         "date": "2026-11-22",
         "text": "Week 47: Fed minutes show nearly all officials expect a December hike (Waller backs 50 bp); the US 10-year still fell 23 bp to 4.92% as money fled stocks.",
         "week": "2026-W47"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "PCE 3.8%, core 3.3% and Q3 growth of 4.3% point to a December hike, yet the two-year yield fell to about 4.65% and January hike odds to about 61%.",
+        "week": "2026-W48"
       }
     ],
     "region": "USA",
     "status": "active",
     "title": "Fed, rates and the bond market",
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "id": "fed-rates"
   },
   {
@@ -177,12 +192,17 @@
         "date": "2026-11-22",
         "text": "Week 47: cost-of-living protests resume on 17 Nov; Goldman calls a far-right win in 2027 the key uncertainty.",
         "week": "2026-W47"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "S&P cut France's outlook to negative on 27 Nov, so all three big agencies now warn of a downgrade; debt is 119% of GDP.",
+        "week": "2026-W48"
       }
     ],
     "region": "Europe",
     "status": "active",
     "title": "France: unrest and debt",
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "id": "france-debt"
   },
   {
@@ -267,12 +287,17 @@
       {
         "date": "2026-11-28",
         "text": "US forces disable the Pacific Archer running the blockade (six disabled, 158 turned back since mid-July); Iran's navy vows to break it; Saudi Arabia intercepts a Houthi missile aimed at Riyadh."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Week: US disabled the Pacific Archer (six disabled, 158 turned back); Iran rations power and cuts subsidies; officials expect the war to last through 2027.",
+        "week": "2026-W48"
       }
     ],
     "region": "Middle East",
     "status": "active",
     "title": "Iran war & Hormuz",
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "id": "iran-war"
   },
   {
@@ -295,12 +320,21 @@
         "date": "2026-11-22",
         "text": "Week 47: Eisenkot says Netanyahu cannot stay amid alleged vote meddling.",
         "week": "2026-W47"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Judges urged prosecutors to drop Netanyahu's gravest charge; the opposition won its first coalition partner and advanced a bill to bar him from government.",
+        "week": "2026-W48"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Netanyahu offered to serve second in a rotation with Eisenkot but reportedly wants the first turn; they meet Monday."
       }
     ],
     "region": "Middle East",
     "status": "active",
     "title": "Israel: election and coalition",
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "id": "israel-coalition"
   },
   {
@@ -333,12 +367,17 @@
         "date": "2026-11-22",
         "text": "Week 47: Strategy buys 485 BTC at ~$68,900 but spends $206m buying back STRC; shares −30% to $77.80; MSCI deletion effective after the 30 Nov close.",
         "week": "2026-W47"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Strategy bought 457 BTC and $211.8m of its STRC preferred and raised the buyback cap to $4bn; MSCI's deletion takes effect after the close on 30 Nov.",
+        "week": "2026-W48"
       }
     ],
     "region": "Bitcoin",
     "status": "active",
     "title": "Strategy vs MSCI",
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "id": "strategy-msci"
   },
   {
@@ -362,12 +401,17 @@
         "date": "2026-11-22",
         "text": "Week 47: no confirmed first trading day for BBIT found in this week's sources.",
         "week": "2026-W47"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "No new Swiss Bitcoin rule or BBIT trading news found in this week's sources.",
+        "week": "2026-W48"
       }
     ],
     "region": "Switzerland",
     "status": "active",
     "title": "Bitcoin in Switzerland",
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "id": "swiss-bitcoin-etf"
   },
   {
@@ -432,12 +476,17 @@
       {
         "date": "2026-11-22",
         "text": "Zelenskyy says a Trump-Putin-Ukraine meeting is possible at the G20 in Miami but Kyiv has no invite yet; suspected Ukrainian drones reach Russia's Baltic Fleet base in Kaliningrad."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Ukraine struck Russian ships off Libya and in the Gulf of Finland; a US group agreed to buy Lukoil's foreign assets for $10bn; Zelensky will turn to the new Congress if no deal by year-end.",
+        "week": "2026-W48"
       }
     ],
     "region": "Europe",
     "status": "active",
     "title": "Ukraine: peace talks",
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "id": "ukraine-talks"
   },
   {
@@ -460,12 +509,17 @@
         "date": "2026-11-22",
         "text": "Week 47: incoming Democratic Congress plans to probe the $100bn Venezuela oil deal; Huang's House interviews set for 1 Dec.",
         "week": "2026-W47"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "The incoming Democratic Congress is becoming a lever: Zelensky plans to turn to it, and Democrats called for a probe of the Lukoil deal.",
+        "week": "2026-W48"
       }
     ],
     "region": "Americas",
     "status": "active",
     "title": "US midterms",
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "id": "us-midterms"
   },
   {
@@ -477,12 +531,17 @@
       {
         "date": "2026-11-27",
         "text": "Backlash widens: Bloomberg says the duties undercut Washington's push to move supply chains out of China, two weeks before another Trump–Xi summit."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Announced Wednesday: duties on China, Japan, India, the EU and others from January, based on an overcapacity finding; partners and Beijing reject it.",
+        "week": "2026-W48"
       }
     ],
     "region": "World",
     "status": "active",
     "title": "US tariffs on China, Japan, India and the EU",
-    "updated": "2026-11-27",
+    "updated": "2026-11-29",
     "id": "us-tariffs"
   }
 ]
