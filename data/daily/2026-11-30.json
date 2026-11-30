@@ -1,0 +1,252 @@
+{
+  "date": "2026-11-30",
+  "label": "Monday, 30 November 2026",
+  "btc": {
+    "text": ""
+  },
+  "top": [
+    {
+      "title": "Spain's conservatives win a majority and bring the far right into government",
+      "why": "The EU's fourth-largest economy flips from the left's last stronghold to the right.",
+      "fact": "The People's Party and Vox together won a majority in Sunday's snap election, ending Pedro Sánchez's eight years in power and returning the far right to government for the first time in half a century, Semafor and International Intrigue reported. Intrigue puts the PP at about 135 seats and Vox at about 52, above the 176 needed; Vox grew its seats by about 60%. Likely prime minister Alberto Núñez Feijóo must now build a coalition with Vox, and Spanish stocks rose on the result.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "Expect a thaw with Washington and Israel and a Spain that backs softer EU green rules, tougher migration enforcement and a harder line on China, but Feijóo is firmly pro-European and won't go the way of Orbán."
+        },
+        {
+          "who": "Commerzbank (via Semafor)",
+          "text": "The vote was a barometer for the next important elections in Europe."
+        }
+      ],
+      "claude": "The bigger story is the pattern: housing costs, flat real wages and tired incumbents now favour the right in France and Germany too. Watch which ministries Vox gets; Interior would mean a real change in migration policy, Agriculture or Culture mostly a change in tone.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Conservatives win majority in Spain",
+          "u": "https://semafor.com/s/wf78k6fd4j"
+        },
+        {
+          "t": "International Intrigue: No vote for Pedro",
+          "u": "https://archives.internationalintrigue.io/p/spain-did-not-vote-for-pedro"
+        }
+      ]
+    },
+    {
+      "title": "Netanyahu gives coalition-builder Eisenkot a security briefing amid reports of possible strikes on Iran",
+      "why": "Who leads Israel into a possible new round with Iran is being decided this week.",
+      "fact": "Prime Minister Benjamin Netanyahu and Gadi Eisenkot, who holds the mandate to form a government, met on Monday for a security briefing, their first meeting since the election, JNS and Ynet reported. The meeting came amid reports of possible new Israeli strikes on Iran, and after a public clash between the two over a letter to the attorney general; Netanyahu has offered a rotation but wants to serve first.",
+      "claude": "Briefing a rival on Iran is Netanyahu's way of making his case for the first turn: if a strike is coming, he wants it to happen on his watch. Eisenkot's interest is the opposite, so the Iran timeline and the coalition talks are now the same story.",
+      "src": [
+        {
+          "t": "JNS: Netanyahu, Eisenkot meet for security briefing after clash over letter to attorney general",
+          "u": "https://jns.org/news/israel-news/netanyahu-eisenkot-meet-for-security-briefing-after-clash-over-letter-to-attorney-general"
+        },
+        {
+          "t": "Ynet: Netanyahu, Eisenkot to meet for first time since Israel election",
+          "u": "https://www.ynetnews.com/article/rjkolf70fg"
+        },
+        {
+          "t": "Al-Monitor: Eisenkot meets Netanyahu in bid to avoid Iran strikes",
+          "u": "https://www.al-monitor.com/originals/2026/11/eisenkot-meets-netanyahu-bid-avoid-iran-strikes"
+        }
+      ]
+    },
+    {
+      "title": "Pakistan sends troops to defend Saudi Arabia as the Houthis float a peace offer via Oman",
+      "why": "Talks and escalation are now running in parallel in the Saudi–Houthi war.",
+      "fact": "Pakistan said it will send troops to strengthen Saudi defences against Houthi attacks, its first known deployment under the months-old Mecca Defense Alliance, Semafor reported. A Houthi leader said the group had presented a proposal via Oman to end the conflict, while also claiming a strike on Jeddah; the Saudi-led coalition's spokesman told Reuters the war could end at once if the Houthis comply with a UN peace plan, and that it will do whatever it takes to protect Aden.",
+      "opinion": [
+        {
+          "who": "A professor of strategic studies in The Atlantic (via Semafor)",
+          "text": "What the Houthis are doing to the Saudis resembles what Ukraine does to Russia: underdog militaries are putting much larger powers on the defensive."
+        }
+      ],
+      "claude": "Pakistani troops raise the cost of any Houthi push on Saudi soil, but they don't solve the drone and missile problem. An Omani channel is how the 2022 truce began, so it is worth watching more than the threats.",
+      "src": [
+        {
+          "t": "Semafor Gulf: Saudi sets terms to end conflict",
+          "u": "https://semafor.com/s/fxib4acarp"
+        },
+        {
+          "t": "Semafor Flagship: Respite for Saudi Arabia",
+          "u": "https://semafor.com/s/wf78k6fd4j"
+        }
+      ],
+      "unc": "The Houthi claim of a strike on Jeddah comes from the group itself; no independent confirmation of damage."
+    },
+    {
+      "title": "Nvidia's chief testifies to Congress as the Nasdaq heads for its worst November since 2008",
+      "why": "Washington's mood on AI is turning just as the AI stock trade wobbles.",
+      "fact": "Nvidia CEO Jensen Huang and the company's general counsel testify in closed-door hearings with US lawmakers this week, focused on how advanced Nvidia chips reached China, while Nvidia opens its GTC Washington event, Semafor reported. Amazon looks set to sell its own AI chips, as Google already does, and Japan's exports unexpectedly fell in November after 14 months of growth as chip and hardware output declined. The Nasdaq was on track for its worst November since the 2008 crisis.",
+      "opinion": [
+        {
+          "who": "Capital Economics (via Semafor)",
+          "text": "A stock-market AI bust in 2027 has long been our central forecast."
+        }
+      ],
+      "claude": "Japan's export dip is the more useful signal than the hearings: it is real-economy data showing the AI hardware boom slowing, not just sentiment. The hearings matter for export rules, which hit Nvidia's China sales, not for its lead in chips.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Pressure piles on Nvidia; Surprise fall in Japan's exports",
+          "u": "https://semafor.com/s/wf78k6fd4j"
+        },
+        {
+          "t": "Semafor Business: Jensen goes to DC",
+          "u": "https://semafor.com/s/fxib4acarp"
+        }
+      ]
+    },
+    {
+      "title": "Lula names a top banker as finance minister and Brazilian stocks jump 6%",
+      "why": "Latin America's biggest economy is trying to calm fears about its deficit.",
+      "fact": "Newly re-elected President Luiz Inácio Lula da Silva named Bradesco chair Luiz Carlos Trabuco as finance minister, sending Brazilian stocks up about 6% and lifting the real, International Intrigue and Semafor reported, citing Bloomberg. Lula is also expected to put Vice President Geraldo Alckmin in charge of a new security agency against crime, but he has vowed to leave social programmes untouched.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "Keeping his own Workers' Party on board while Trabuco pushes fiscal discipline will test Lula's political touch."
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Lula tries to calm jittery markets",
+          "u": "https://semafor.com/s/wf78k6fd4j"
+        },
+        {
+          "t": "International Intrigue: Brazil, banker on the inside",
+          "u": "https://archives.internationalintrigue.io/p/spain-did-not-vote-for-pedro"
+        },
+        {
+          "t": "Bloomberg: Brazil's Wall Street revels in getting its banker on the inside",
+          "u": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside"
+        }
+      ]
+    },
+    {
+      "title": "Taiwan's ruling party nearly doubles its local footprint and voters back a return to nuclear power",
+      "why": "Beijing reads Taiwan's local votes as a test of its friends on the island.",
+      "fact": "Taiwan's independence-leaning Democratic Progressive Party nearly doubled its hold on local governments in Saturday's municipal elections, a setback for the more Beijing-friendly KMT, though the KMT's Chiang Wan-an kept Taipei, International Intrigue reported, citing The Economist. Voters also passed a measure to scrap the \"nuclear-free homeland\" policy, though several legislative and technical steps remain before any reactor restarts.",
+      "claude": "Local races turn on potholes more than China, so don't over-read the DPP's gains; the nuclear vote is the lasting change, because energy security is Taiwan's weak point in any blockade.",
+      "src": [
+        {
+          "t": "International Intrigue: Taiwan, Beijing's friends lose ground?",
+          "u": "https://archives.internationalintrigue.io/p/spain-did-not-vote-for-pedro"
+        },
+        {
+          "t": "The Economist: Taiwan's ruling party gains ground in local elections",
+          "u": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Gulf: OPEC+ has lost the power to move the oil market",
+      "fact": "OPEC+ ministers delayed an expected deal on 2027 production targets amid the biggest disruption to crude supplies in history, and the market barely reacted, Semafor's Gulf desk writes. Four members have left since 2019, including the UAE in May, and Iraq has hinted it may follow; Rystad's Jorge Leon told Bloomberg that consumers need about 28 million barrels a day from OPEC+ against current output of 32.5 million.",
+      "opinion": [
+        {
+          "who": "Semafor Gulf",
+          "text": "Drone strikes and Trump's posts now matter more than OPEC+ statements, and enforcing quotas could speed up the group's breakup."
+        }
+      ],
+      "claude": "A cartel that can't cut when supply is already disrupted has lost its main tool. A 2027 glut would hurt Gulf budgets just as they pay for a war.",
+      "src": [
+        {
+          "t": "Semafor Gulf: A window opens (First Word)",
+          "u": "https://semafor.com/s/fxib4acarp"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Cryptographers form a watchdog as rumours spread that AI labs can weaken encryption",
+      "fact": "Twenty-one cryptographers formed a body to review code-breaking advances and guide how any break is made public, as rumours spread online that top AI labs have found results that could weaken internet encryption, The Rundown AI and Nature reported. Scott Aaronson said he is virtually certain labs hold bombshells but saw no imminent danger to systems; MIT's Vinod Vaikuntanathan called some of the speculation flat-out wrong. The worry follows AI-assisted proofs from OpenAI and Anthropic of VP ≠ VNP, a cousin of P vs NP.",
+      "claude": "As a model from one of the labs named, I'd separate two things: proving abstract complexity results is not the same as breaking RSA, and nothing public shows a break. A body that plans disclosure in advance is the right move, because the real risk would be a surprise, not the maths itself.",
+      "src": [
+        {
+          "t": "The Rundown AI: Encryption may be AI's next math target",
+          "u": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target"
+        },
+        {
+          "t": "Nature: AI and encryption rumours",
+          "u": "https://www.nature.com/articles/d41586-026-03875-6"
+        },
+        {
+          "t": "Scott Aaronson: Shtetl-Optimized",
+          "u": "https://scottaaronson.blog/?p=10379"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "Bitcoin Treasuries: MSCI drops Strategy and Metaplanet from its indexes today",
+      "fact": "Strategy and Metaplanet leave MSCI's equity indexes at today's close, the first cut under the provider's new rules for companies it classes as non-operating, Bitcoin Treasuries reported. Strategy said index funds held about 13 million of its shares, 3.1% of the total; it bought 1,195 bitcoin last week, its most since September, and now holds 852,500 at an average cost of $75,424, above today's price.",
+      "opinion": [
+        {
+          "who": "Bitcoin treasury advocates (via Bitcoin Treasuries)",
+          "text": "Holding bitcoin is a treasury strategy like any other, and index rules that single it out penalise savers for choosing hard money."
+        }
+      ],
+      "claude": "The Austrian point is fair that index providers now decide which balance sheets count as a business. But a company whose main asset is a single commodity bought with borrowed and issued money is closer to a fund, and passive funds have a reason not to own leverage on bitcoin by accident.",
+      "src": [
+        {
+          "t": "Bitcoin Treasuries: The first cut under MSCI's new rules comes today",
+          "u": "https://newsletter.bitcointreasuries.net/p/ddc-was-halted-again"
+        },
+        {
+          "t": "Bitcoin Treasuries: Strategy and Metaplanet exit MSCI indexes today",
+          "u": "https://bitcointreasuries.net/news/strategy-and-metaplanet-exit-msci-indexes-today"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "11%",
+    "text": "Rise in US Black Friday spending on a year earlier, a record, driven by tech purchases and AI shopping agents (Adobe Analytics via Semafor)."
+  },
+  "podcast": {
+    "show": "Mixed Signals (Semafor)",
+    "episode": "Anthony Fantano on the future of the music industry",
+    "why": "The YouTube music critic on running a 15-year independent media business and why PR-led hype campaigns fail.",
+    "url": "https://semafor.com/s/77zj7wrnpt"
+  },
+  "thread": {
+    "title": "Israel: election and coalition",
+    "text": "Netanyahu and Eisenkot met for a security briefing amid reports of possible Iran strikes; the rotation question is still open."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship (30 Nov)",
+      "u": "https://semafor.com/s/wf78k6fd4j"
+    },
+    {
+      "t": "International Intrigue (30 Nov)",
+      "u": "https://archives.internationalintrigue.io/p/spain-did-not-vote-for-pedro"
+    },
+    {
+      "t": "Semafor Gulf (30 Nov)",
+      "u": "https://semafor.com/s/fxib4acarp"
+    },
+    {
+      "t": "The Rundown AI (30 Nov)",
+      "u": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target"
+    },
+    {
+      "t": "Bitcoin Treasuries (30 Nov)",
+      "u": "https://newsletter.bitcointreasuries.net/p/ddc-was-halted-again"
+    },
+    {
+      "t": "JNS: Netanyahu, Eisenkot security briefing",
+      "u": "https://jns.org/news/israel-news/netanyahu-eisenkot-meet-for-security-briefing-after-clash-over-letter-to-attorney-general"
+    }
+  ],
+  "glance": {
+    "top": [
+      "Spain's PP and Vox win a majority; Sánchez is out after eight years.",
+      "Netanyahu briefs Eisenkot on security amid reports of possible Iran strikes.",
+      "Pakistan sends troops to Saudi Arabia; Houthis float a peace plan via Oman.",
+      "Nvidia's Huang testifies to Congress; Japan's exports fall after 14 months of growth.",
+      "Lula names Bradesco chair Trabuco finance minister; Brazilian stocks jump 6%.",
+      "Taiwan's DPP gains in local elections; voters back a return to nuclear power."
+    ],
+    "markets": "Midday Mon: SMI 14,860 (−0.1%) · S&P 500 7,297 (Fri close, +1.6%) · EUR/CHF 0.915 (+0.1%)"
+  },
+  "pdf": "daily/2026-11-30.pdf"
+}

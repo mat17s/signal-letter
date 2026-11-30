@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-29T14:46:00Z",
-  "intraday": false,
+  "asOf": "2026-11-30T11:08:00Z",
+  "intraday": true,
   "items": [
     {
       "ccy": "pts",
@@ -28,35 +28,35 @@
     },
     {
       "ccy": "pts",
-      "d1": 0.42,
+      "d1": -0.13,
       "key": "SMI",
       "name": "SMI",
-      "price": 14879.97,
-      "w1": 2.11
+      "price": 14860.26,
+      "w1": -0.13
     },
     {
       "ccy": "USD",
-      "d1": 1.23,
+      "d1": 1.7,
       "key": "BTC",
       "name": "Bitcoin",
-      "price": 60009,
-      "w1": -0.19
+      "price": 59664,
+      "w1": -2.47
     },
     {
       "ccy": "USD",
-      "d1": 3.75,
+      "d1": 0.55,
       "key": "XAU",
       "name": "Gold",
-      "price": 3668.5,
-      "w1": 4.36
+      "price": 3688.7,
+      "w1": 0.55
     },
     {
       "ccy": "USD",
-      "d1": -3.98,
+      "d1": -2.32,
       "key": "BRENT",
       "name": "Brent",
-      "price": 90.84,
-      "w1": -1.87
+      "price": 88.73,
+      "w1": -2.32
     },
     {
       "d1bp": 9,
@@ -68,20 +68,20 @@
     },
     {
       "ccy": "",
-      "d1": 0.28,
+      "d1": 0.11,
       "key": "EURCHF",
       "name": "EUR/CHF",
-      "price": 0.9144,
-      "w1": -1.24
+      "price": 0.9154,
+      "w1": 0.11
     },
     {
       "ccy": "",
-      "d1": 0.61,
+      "d1": 0.37,
       "key": "USDCHF",
       "name": "USD/CHF",
-      "price": 0.8363,
-      "w1": -0.92
+      "price": 0.8394,
+      "w1": 0.37
     }
   ],
-  "label": "Sun 29 Nov, 15:46 · Bitcoin live; other markets Friday close"
+  "label": "Mon 30 Nov, 12:08 · intraday; US markets Friday close"
 }

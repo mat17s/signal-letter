@@ -145,10 +145,8 @@
       "why": "A PP–Vox government would move the EU's fastest-growing big economy sharply right."
     },
     {
-      "title": "Swiss voters ease arms exports and reject a VAT rise for the AHV pensions",
-      "why": "Switzerland redefines its neutrality in a Western direction and still has no money for the 13th pension.",
-      "fact": "Voters approved the amendment to the War Material Act with about 55%, according to early results, so manufacturers may now sell arms to 36 mostly Western countries, including the US, most of Europe, Japan and Australia, even when those countries are at war, swissinfo and Bloomberg reported. The gfs.bern projection had the VAT rise from 8.1% to 8.5% to fund the AHV rejected with 55% no, the fireworks initiative accepted with 61% yes, and Die Mitte's initiative on taxing married couples rejected with 59% no; final cantonal results follow tonight.",
       "claude": "Two months after rejecting strict neutrality in the constitution, voters now let Swiss arms reach countries at war. The AHV no is the harder problem: the 13th pension is due, and Bern must fund it through higher wage contributions, spending cuts or a later retirement age.",
+      "fact": "Voters approved the amendment to the War Material Act with about 55%, according to early results, so manufacturers may now sell arms to 36 mostly Western countries, including the US, most of Europe, Japan and Australia, even when those countries are at war, swissinfo and Bloomberg reported. The gfs.bern projection had the VAT rise from 8.1% to 8.5% to fund the AHV rejected with 55% no, the fireworks initiative accepted with 61% yes, and Die Mitte's initiative on taxing married couples rejected with 59% no; final cantonal results follow tonight.",
       "src": [
         {
           "t": "swissinfo/Bloomberg: Swiss back easier arms exports in latest neutrality shift",
@@ -162,7 +160,9 @@
           "t": "swissinfo: Resultate der Abstimmung vom 29. November 2026",
           "u": "https://www.swissinfo.ch/ger/abstimmungen/resultate-der-abstimmung-vom-29-november-2026-in-der-schweiz/92358185"
         }
-      ]
+      ],
+      "title": "Swiss voters ease arms exports and reject a VAT rise for the AHV pensions",
+      "why": "Switzerland redefines its neutrality in a Western direction and still has no money for the 13th pension."
     },
     {
       "claude": "This is the second night in a row with missiles over Riyadh, and the Houthis' hold near Bab al-Mandab matters more than the interceptions: it puts the Red Sea route as well as Hormuz in play for oil and shipping.",
