@@ -2,6 +2,23 @@
   {
     "entries": [
       {
+        "date": "2026-11-30",
+        "text": "Rumours that an AI lab cracked RSA-2048 spread; cryptographers form a review group."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Anthropic's papers show a theoretical weak spot in future post-quantum lattice codes; the review group calls the compute needed 'galactic'. RSA-2048 is not broken."
+      }
+    ],
+    "region": "Tech",
+    "status": "active",
+    "title": "AI and encryption",
+    "updated": "2026-12-01",
+    "id": "ai-encryption"
+  },
+  {
+    "entries": [
+      {
         "date": "2026-10-25",
         "text": "Nasdaq −2.6% on Thursday; Anthropic's draft prospectus shows $16.3bn H1 revenue. IPO expected in November.",
         "week": "2026-W43"

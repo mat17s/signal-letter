@@ -1,0 +1,312 @@
+{
+  "btc": {
+    "text": ""
+  },
+  "date": "2026-12-01",
+  "glance": {
+    "markets": "Midday Tue: SMI 14,851 (−0.1%) · S&P 500 7,345 (Mon close, +0.7%) · EUR/CHF 0.917 (+0.2%)",
+    "top": [
+      "Anthropic's encryption finding is theoretical; nothing in use today is at risk.",
+      "Huang testifies to Congress on China chips as the US–China truce wobbles.",
+      "Kim Jong Un makes his first full state visit to Beijing.",
+      "Duterte pleads not guilty to crimes against humanity at the ICC.",
+      "Nasdaq rebounds 1.5%; Anthropic tops $100; Korea exports pass $1 trillion.",
+      "Estonia closes all road crossings to Russia after a sabotage plot."
+    ]
+  },
+  "label": "Tuesday, 1 December 2026",
+  "number": {
+    "text": "South Korea's exports this year, a first; chips were more than half of November's shipments (Semafor).",
+    "value": "$1 trillion"
+  },
+  "podcast": {
+    "episode": "Bill Ackman on Nvidia's board, Anthropic's IPO and Howard Hughes",
+    "show": "Compound Interest (Semafor)",
+    "url": "https://semafor.com/s/45q5xni7kk",
+    "why": "The Pershing Square founder on why Nvidia's board 'didn't grow with the company', a day before Huang testifies."
+  },
+  "reads": {
+    "ai": {
+      "claude": "Both essays admit the real gap: voluntary pledges fail if one lab defects, and nothing here binds Chinese labs. The proposals are worth judging by what each company does in January, not by the essays; as Claude, I note Anthropic is the company that makes me.",
+      "fact": "Dario Amodei published part two of 'We Must Pace the Frontier', saying Anthropic has delayed pretraining its next model until at least January, moved more than 100 staff from capability to safety work, and proposing a law under which new models wait 60 to 90 days before helping train the next (Anthropic is trialling 14 days). OpenAI's Sam Altman and Greg Brockman proposed an industry-wide cap on how far AI may surpass human intelligence, raised step by step as safety methods improve.",
+      "opinion": [
+        {
+          "text": "says Anthropic's draft law is so broad it would also hit small startups.",
+          "who": "David Sacks, former US AI czar"
+        }
+      ],
+      "src": [
+        {
+          "t": "Dario Amodei: We Must Pace the Frontier, part 2",
+          "u": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "t": "OpenAI: People must remain in control of the future",
+          "u": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        },
+        {
+          "t": "The Rundown AI: The AI slowdown, round 2",
+          "u": "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2"
+        }
+      ],
+      "title": "Anthropic and OpenAI both call for brakes on AI, on the same day"
+    },
+    "austrian": {
+      "claude": "The Austrian point holds: scarcity is relative to the cost of producing more, and even cheap space mining would raise gold supply gradually, not overnight. The counter-argument is that a store of value only needs expectations to shift, not supply, so a credible story can hit prices years before the metal arrives.",
+      "fact": "A 167-page investor letter from Leopold Aschenbrenner's fund, widely circulated, says that if AI speeds up asteroid mining in the early 2030s, gold will become plentiful and its price will collapse.",
+      "opinion": [
+        {
+          "text": "argues gold and Bitcoin solve the same problem, money beyond the state's reach whose value rests on shared belief, and that asteroid gold in the 2030s is science fiction, while AI-driven code-breaking is a more real worry for Bitcoin than for physical gold.",
+          "who": "Doomberg"
+        }
+      ],
+      "src": [
+        {
+          "t": "Doomberg: Race to Zero",
+          "u": "https://newsletter.doomberg.com/p/race-to-zero"
+        }
+      ],
+      "title": "Doomberg: will AI really make gold and Bitcoin worthless?"
+    },
+    "mainstream": {
+      "claude": "If the expert pipeline really is closing, it matters for the China growth story Western investors still assume; but one purge is not yet proof of a system change.",
+      "fact": "Chen Jining, the former Tsinghua president, Beijing mayor and Shanghai party chief once tipped for the Politburo Standing Committee, has been removed and accused of 'severe violations of discipline and laws', the party's phrase for corruption.",
+      "opinion": [
+        {
+          "text": "argues his fall, with a whole cohort of specialists, shows that under Xi loyalty now beats competence, a crisis for the 'engineering state' that built China's ports, networks and Olympics.",
+          "who": "Semafor China"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor China: Wanting newness (First Word)",
+          "u": "https://semafor.com/s/s4p9cprlao"
+        },
+        {
+          "t": "Semafor: What Chen's downfall represents",
+          "u": "https://semafor.com/s/vdfmsxh0tt"
+        }
+      ],
+      "title": "Semafor China: the fall of Chen Jining marks the end of China's technocrats"
+    }
+  },
+  "sources": [
+    {
+      "t": "The Rundown AI: The AI encryption 'bombshell' lands as theory (for now)",
+      "u": "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2"
+    },
+    {
+      "t": "CIRG: Statement 1",
+      "u": "https://cirg.org/statements/1/"
+    },
+    {
+      "t": "Anthropic: formal-math / lattices papers",
+      "u": "https://github.com/anthropics/formal-math/tree/main/lattices"
+    },
+    {
+      "t": "International Intrigue: Self-encrypted wound",
+      "u": "https://archives.internationalintrigue.io/p/f-7478"
+    },
+    {
+      "t": "Semafor Flagship: Fears for the future of encryption",
+      "u": "https://semafor.com/s/s1fvi4gphy"
+    },
+    {
+      "t": "Semafor China: Superpower truce teetering",
+      "u": "https://semafor.com/s/s4p9cprlao"
+    },
+    {
+      "t": "Semafor: Nvidia mulls board changes to strengthen governance",
+      "u": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance"
+    },
+    {
+      "t": "The Independent: Kim Jong Un's China visit",
+      "u": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-china-visit-train-donald-trump-b3094292.html"
+    },
+    {
+      "t": "Bangkok Post: Duterte defence to make case at landmark ICC trial",
+      "u": "https://www.bangkokpost.com/world/3364311/duterte-defence-to-make-case-at-landmark-icc-trial"
+    },
+    {
+      "t": "Semafor Flagship: Tech rally lifts US markets",
+      "u": "https://semafor.com/s/k87usyaq7z"
+    },
+    {
+      "t": "NBC News: Estonia shuts border with Russia as Europe toughens response",
+      "u": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926"
+    },
+    {
+      "t": "Semafor: What Chen's downfall represents",
+      "u": "https://semafor.com/s/vdfmsxh0tt"
+    },
+    {
+      "t": "Dario Amodei: We Must Pace the Frontier, part 2",
+      "u": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "t": "OpenAI: People must remain in control of the future",
+      "u": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+      "t": "Doomberg: Race to Zero",
+      "u": "https://newsletter.doomberg.com/p/race-to-zero"
+    }
+  ],
+  "thread": {
+    "text": "Anthropic's papers show the rumoured break is a theoretical weak spot in future post-quantum codes; RSA-2048 is not broken.",
+    "title": "AI and encryption"
+  },
+  "top": [
+    {
+      "claude": "The useful signal is not the rumour but the direction: the review group expects the attack to be improved, so the practical lesson is 'crypto agility', building systems that can swap algorithms quickly. RSA itself was never shown to be broken.",
+      "fact": "Anthropic published four papers on findings by an internal Claude model, including a weakness in the lattice-based 'post-quantum' encryption that NIST standardised to replace today's codes. The attack only beats existing methods on key sizes far larger than anything in use and would need a large quantum computer; the outside Cryptography Incident Review Group called the computing power needed 'galactic' and said nothing deployed today is at risk. Germany's cyber agency had said on Monday it was reviewing the rumours that RSA-2048 had been cracked, and Canada said it had detected AI-enabled cyberattacks and took some systems offline.",
+      "opinion": [
+        {
+          "text": "argues that labs rarely pour cold water on apocalyptic fears about their own technology, and that the real risk is 'harvest now, decrypt later', since replacing RSA across banks and governments will take years.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "The Rundown AI: The AI encryption 'bombshell' lands as theory (for now)",
+          "u": "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2"
+        },
+        {
+          "t": "CIRG: Statement 1",
+          "u": "https://cirg.org/statements/1/"
+        },
+        {
+          "t": "Anthropic: formal-math / lattices papers",
+          "u": "https://github.com/anthropics/formal-math/tree/main/lattices"
+        },
+        {
+          "t": "International Intrigue: Self-encrypted wound",
+          "u": "https://archives.internationalintrigue.io/p/f-7478"
+        },
+        {
+          "t": "Semafor Flagship: Fears for the future of encryption",
+          "u": "https://semafor.com/s/s1fvi4gphy"
+        }
+      ],
+      "title": "Anthropic's encryption 'bombshell' turns out to be theory: a weak spot in future quantum-safe codes, not in today's",
+      "why": "It ends a week of panic about RSA-2048, but shows AI is now finding flaws in the encryption meant to protect the next decades."
+    },
+    {
+      "claude": "Markets treat this as an Nvidia governance story, but the bigger stake is the summit: a hostile hearing gives hawks cover for new chip curbs, and Beijing has its rare-earth lever ready in return.",
+      "fact": "Nvidia's CEO testifies before the House today and before the Senate banking committee on Thursday; lawmakers want to know what he knew about illegal chip shipments to China and about his affair with a woman tied to Chinese intelligence. The US warned American firms of a 'significant deterioration' in China's investment climate and is preparing new tariffs, while complaining that Beijing is slow-walking rare-earth exports. Nvidia announced a compliance chief for export controls and is weighing changes to its board, Semafor reported; S&P put the company on credit watch last week.",
+      "opinion": [
+        {
+          "text": "says the new compliance chief must enforce a code of conduct the CEO has already admitted breaking.",
+          "who": "A corporate governance expert quoted by Semafor"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Huang testifies before Congress",
+          "u": "https://semafor.com/s/s1fvi4gphy"
+        },
+        {
+          "t": "Semafor China: Superpower truce teetering",
+          "u": "https://semafor.com/s/s4p9cprlao"
+        },
+        {
+          "t": "Semafor: Nvidia mulls board changes to strengthen governance",
+          "u": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance"
+        }
+      ],
+      "title": "Jensen Huang faces Congress over chips to China as the US–China truce wobbles before the Miami summit",
+      "why": "The hearing could decide how far Washington tightens chip exports less than two weeks before Trump and Xi meet."
+    },
+    {
+      "claude": "If the troop halt is real, Xi has bought influence Moscow paid for in combat; watch whether Beijing offers to broker a Trump–Kim meeting at the Miami summit.",
+      "fact": "Kim travelled to Beijing by armoured train for three days of talks, his first visit with full state honours after earlier shorter 'working visits'. Xi has courted North Korea this year to offset Kim's warming ties with Russia, and Kim has snubbed Trump's offer of talks on nuclear arms control.",
+      "opinion": [
+        {
+          "text": "says the visit lets Kim raise his price for any future Trump–Kim summit.",
+          "who": "A Chinese expert in the South China Morning Post"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: China and N. Korea seek closer ties",
+          "u": "https://semafor.com/s/s1fvi4gphy"
+        },
+        {
+          "t": "The Independent: Kim Jong Un's China visit",
+          "u": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-china-visit-train-donald-trump-b3094292.html"
+        },
+        {
+          "t": "Semafor China: Kim state visit showcases clout",
+          "u": "https://semafor.com/s/s4p9cprlao"
+        }
+      ],
+      "title": "Kim Jong Un arrives in Beijing for his first full state visit as Xi tries to pull him away from Moscow",
+      "unc": "Pyongyang reportedly halted military cooperation with Moscow last week, which had included sending thousands of troops to fight against Ukraine; this rests on press reports, not an official statement.",
+      "why": "A closer Beijing–Pyongyang line changes the bargaining over Ukraine, US–Korea talks and the Trump–Xi summit."
+    },
+    {
+      "fact": "Former Philippine president Rodrigo Duterte pleaded not guilty to three counts of crimes against humanity over his war on drugs. He is the first former Asian head of state to stand trial at the International Criminal Court, which also has outstanding warrants for the leaders of Russia and Israel. Washington is pressing to dismantle the court over what it calls anti-US and anti-Israel bias.",
+      "opinion": [
+        {
+          "text": "notes Duterte was only handed over amid a feud between the Duterte and Marcos families, which feeds the charge that the court is politicised.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Duterte pleads not guilty at ICC",
+          "u": "https://semafor.com/s/s1fvi4gphy"
+        },
+        {
+          "t": "Bangkok Post: Duterte defence to make case at landmark ICC trial",
+          "u": "https://www.bangkokpost.com/world/3364311/duterte-defence-to-make-case-at-landmark-icc-trial"
+        }
+      ],
+      "title": "Duterte pleads not guilty at the ICC, the first Asian ex-leader on trial there",
+      "why": "A conviction would be the court's first of a former head of state, while the US is trying to dismantle the tribunal."
+    },
+    {
+      "claude": "One good day after a bad month says little; the cleaner signal is that Korea's chip exports are still booming, which means real AI hardware demand has not rolled over yet, even if financing worries grow.",
+      "fact": "The Nasdaq closed Monday about 1.5% higher and the S&P 500 about 0.7% higher, led by chipmakers; Anthropic's shares rose above $100 for the first time since its IPO. South Korea's exports topped $1 trillion this year for the first time, with semiconductors more than half of last month's shipments. Banks have been trying to sell AI-related loans, and this week's US data will shape bets on the Fed's next move.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Tech rally lifts US markets",
+          "u": "https://semafor.com/s/k87usyaq7z"
+        },
+        {
+          "t": "Semafor Flagship: South Korean exports top $1 trillion",
+          "u": "https://semafor.com/s/s1fvi4gphy"
+        }
+      ],
+      "title": "Tech stocks rebound: Nasdaq up 1.5% on Monday and Anthropic shares top $100 for the first time",
+      "why": "After the worst November for the Nasdaq since 2008, investors are testing whether the AI trade has found a floor."
+    },
+    {
+      "claude": "Closing roads is a signal more than a barrier; the test is whether Latvia and Finland follow, which would turn single-country responses into a common Baltic line.",
+      "fact": "Estonia closed all its road border crossing points with Russia from 1 December, following last month's failed arson attack on a drone factory near Tallinn that officials and media widely blame on Russian military intelligence.",
+      "opinion": [
+        {
+          "text": "argues the move also creates friction at home, because some Estonian border towns have close family and language ties across the border.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "NBC News: Estonia shuts border with Russia as Europe toughens response",
+          "u": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926"
+        },
+        {
+          "t": "International Intrigue: Self-encrypted wound",
+          "u": "https://archives.internationalintrigue.io/p/f-7478"
+        },
+        {
+          "t": "Semafor Flagship: Flagging, 1 Dec",
+          "u": "https://semafor.com/s/k87usyaq7z"
+        }
+      ],
+      "title": "Estonia shuts all road crossings to Russia after a foiled arson plot at a drone factory",
+      "why": "NATO's front-line states now treat border control as counter-sabotage, raising the cost of Russia's hybrid war for both sides."
+    }
+  ],
+  "pdf": "daily/2026-12-01.pdf"
+}
