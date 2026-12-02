@@ -19,6 +19,7 @@
     "text": "South Korea's exports this year, a first; chips were more than half of November's shipments (Semafor).",
     "value": "$1 trillion"
   },
+  "pdf": "daily/2026-12-01.pdf",
   "podcast": {
     "episode": "Bill Ackman on Nvidia's board, Anthropic's IPO and Howard Hughes",
     "show": "Compound Interest (Semafor)",
@@ -307,6 +308,5 @@
       "title": "Estonia shuts all road crossings to Russia after a foiled arson plot at a drone factory",
       "why": "NATO's front-line states now treat border control as counter-sabotage, raising the cost of Russia's hybrid war for both sides."
     }
-  ],
-  "pdf": "daily/2026-12-01.pdf"
+  ]
 }
