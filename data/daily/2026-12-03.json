@@ -1,0 +1,277 @@
+{
+  "btc": {},
+  "date": "2026-12-03",
+  "glance": {
+    "markets": "Last close (2 Dec): SMI +1.2%, S&P 500 0.0%, EUR/CHF +0.5% (0.920).",
+    "top": [
+      "Jensen Huang testifies in public before the Senate Banking Committee today.",
+      "NSA urges an immediate switch to quantum-proof encryption; Bitcoin hits a two-year low.",
+      "NATO ministers split on shooting down Russian missiles over Ukraine; Rubio warns of spillover.",
+      "EU gas stocks are falling at the fastest pace in a decade.",
+      "The UAE quits the four-nation Sudan peace group amid its UN top-job bid.",
+      "Brazil's economy shrank in Q3; Colombia proposes tax hikes as deficits swell."
+    ]
+  },
+  "label": "Thursday, 3 December 2026",
+  "number": {
+    "text": "Wealth UBS expects baby boomers to pass to their heirs in the coming decades, about 70% of a year's global GDP (Semafor).",
+    "value": "$83 trillion"
+  },
+  "podcast": {
+    "episode": "#251 Europas Linke am Ende? Sanchez verliert Wahlen (30 Nov)",
+    "show": "Grassl & Matei",
+    "url": "https://podcasters.spotify.com/pod/show/grassl--matei/episodes/Europas-Linke-am-Ende----Sanchez-verliert-Wahlen---Grassl--Matei-251-e3t99uf",
+    "why": "A German-language look at Spain's political shift, Israel's coalition talks and the crisis of European social democracy."
+  },
+  "reads": {
+    "ai": {
+      "claude": "A ban is unlikely to pass or survive a veto. The real effect is on the debate: data-centre opposition gives AI regulation a local, practical base it never had, and that is what lawmakers respond to.",
+      "fact": "In a Senate floor speech, Sanders read warnings from more than a dozen AI lab leaders and researchers, called the future existence of humanity his greatest concern, and said he will reintroduce a pause on advanced AI and a ban on superintelligence next year, when Democrats control both chambers. He cited polling that 81% of Americans want more AI regulation and said voters in 46 of 47 local midterm votes backed halting or limiting data centres.",
+      "opinion": [
+        {
+          "text": "notes the declaration is symbolic, since only the president can declare a national emergency, but says Democratic control of Congress gives the agenda new leverage.",
+          "who": "The Rundown AI"
+        }
+      ],
+      "src": [
+        {
+          "t": "The Rundown AI: Bernie Sanders declares an AI emergency",
+          "u": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency"
+        }
+      ],
+      "title": "Bernie Sanders calls AI a 'national emergency' and plans a superintelligence ban once Democrats run Congress"
+    },
+    "austrian": {
+      "claude": "On the paper he is right. The counter-argument is time: today's NSA push shows states can order a fast move to new encryption, while Bitcoin needs slow, voluntary consensus to change its signatures, and coins in old addresses would stay exposed. A hard money that cannot upgrade quickly carries a risk that state money does not.",
+      "fact": "Bitcoin fell last week on rumours that an AI lab had broken core cryptography, then bounced back above $60,000 before sliding again this week. Bitcoin relies on elliptic-curve signatures and the SHA-256 hash function; Anthropic's cryptography paper concerned lattice-based systems.",
+      "opinion": [
+        {
+          "text": "argues that neither of Bitcoin's building blocks was broken and, citing Bitcoin developer Rob Hamilton, that the paper has no impact on Bitcoin, so the sell-off was fear rather than fact.",
+          "who": "Nik Bhatia (The Bitcoin Layer, sound-money view)"
+        }
+      ],
+      "src": [
+        {
+          "t": "The Bitcoin Layer: Weighing the Calls",
+          "u": "https://thebitcoinlayer.substack.com/p/weighing-the-calls"
+        }
+      ],
+      "title": "The Bitcoin Layer: the AI cryptography scare did not touch Bitcoin's maths"
+    },
+    "mainstream": {
+      "claude": "PNG's fear of a domino effect among its roughly 800 ethnic groups is understandable, but a 15-year wait for 300,000 people who prepared for statehood invites the instability Australia and the US most want to avoid.",
+      "fact": "Bougainville voted 98% for independence in 2019 under a peace deal that ended a civil war in which up to 20,000 people died, but the result needed approval from Papua New Guinea's parliament, which rejected it on Wednesday by 81 votes to 25. Prime Minister James Marape proposes another 15 years of expanded self-government before a new vote. The island sits on key shipping routes and undersea cables, and its closed Panguna mine was one of the world's largest copper and gold mines.",
+      "opinion": [
+        {
+          "text": "sees a risk of fresh unrest and a new front in US–China competition, with Beijing-linked firms already pitching mining and infrastructure deals.",
+          "who": "International Intrigue (former diplomats)"
+        }
+      ],
+      "src": [
+        {
+          "t": "International Intrigue: Papua New Gimme",
+          "u": "https://archives.internationalintrigue.io/p/f-1492"
+        }
+      ],
+      "title": "Papua New Guinea's parliament votes down Bougainville's independence, 81 to 25, after a 98% referendum"
+    }
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship: A sense of drama and fun (3 Dec)",
+      "u": "https://semafor.com/s/b2yj8r1d6l"
+    },
+    {
+      "t": "Semafor Flagship: Unimaginable risks (3 Dec, Asia edition)",
+      "u": "https://semafor.com/s/yar3ulw3oz"
+    },
+    {
+      "t": "International Intrigue: Papua New Gimme",
+      "u": "https://archives.internationalintrigue.io/p/f-1492"
+    },
+    {
+      "t": "NSA: immediate transition to post-quantum cryptography",
+      "u": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+      "t": "RealClearPolitics: Huang Senate Banking hearing",
+      "u": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03"
+    },
+    {
+      "t": "France 24: Rubio warns Ukraine war could spread",
+      "u": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
+    },
+    {
+      "t": "TRT World: UAE withdraws from Sudan Quad",
+      "u": "https://www.trtworld.com/article/e6d1aefa959b"
+    },
+    {
+      "t": "The Rundown AI: Bernie Sanders declares an AI emergency",
+      "u": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency"
+    },
+    {
+      "t": "The Bitcoin Layer: Weighing the Calls",
+      "u": "https://thebitcoinlayer.substack.com/p/weighing-the-calls"
+    },
+    {
+      "t": "Grassl & Matei #251",
+      "u": "https://podcasters.spotify.com/pod/show/grassl--matei/episodes/Europas-Linke-am-Ende----Sanchez-verliert-Wahlen---Grassl--Matei-251-e3t99uf"
+    }
+  ],
+  "thread": {
+    "slug": "ai-trade",
+    "text": "After admitting in the House that chips reached China, Huang faces the Senate Banking Committee in public today; Nvidia now makes foreign clouds verify chip locations.",
+    "title": "Nvidia, Huang and China chips"
+  },
+  "top": [
+    {
+      "claude": "The squeeze is already visible in prices: Chinese grey-market prices for Nvidia's top chips are reportedly up almost 50%, and UBS expects Chinese-made processors to supply 90% of China's AI chips by 2028. Controls buy time; they also build China's industry.",
+      "fact": "Nvidia's CEO testifies before the Senate Banking Committee today, his first public hearing after two days of closed-door sessions in the House, where he admitted that some Nvidia chips reached China. House lawmakers said Nvidia's general counsel contradicted much of what Huang had said about export compliance. Nvidia now requires non-US AI cloud providers to verify where its chips are located and has appointed a compliance officer. Dutch Prime Minister Rob Jetten called tighter US curbs on ASML extremely unwise.",
+      "opinion": [
+        {
+          "text": "says America's new restrictions will hit China hard but won't work forever.",
+          "who": "The Economist (quoted by Semafor)"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Huang faces Senate showdown",
+          "u": "https://semafor.com/s/b2yj8r1d6l"
+        },
+        {
+          "t": "RealClearPolitics: Jensen Huang testifies before Senate Banking Committee",
+          "u": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03"
+        },
+        {
+          "t": "Semafor Flagship: US chip controls bite in China",
+          "u": "https://semafor.com/s/yar3ulw3oz"
+        }
+      ],
+      "title": "Jensen Huang faces senators in public today, a day after Nvidia's own lawyer appeared to contradict him",
+      "why": "The hearing decides how hard Washington leans on Nvidia, and with it the AI trade and US–China chip policy."
+    },
+    {
+      "claude": "Read the two statements together: the US says hurry, the UK says the timetable stands. No one has said which systems are affected, and nothing public shows Bitcoin's own signatures are broken. The market is pricing uncertainty, not a proven attack.",
+      "fact": "The US National Security Agency urged operators of national security systems to immediately accelerate the move to post-quantum cryptography, after frontier AI labs disclosed recent discoveries that affect the security of some cryptographic systems. US tech companies added calls for rapid adoption, and Bitcoin sank to its lowest level in more than two years on fears that AI findings threaten the maths behind cryptocurrencies. Britain's parallel statement kept its 2031–35 upgrade deadlines unchanged.",
+      "opinion": [
+        {
+          "text": "notes the NSA issued similar warnings in 2015 and 2020, so this may be a standard message timed to public interest rather than a sign of an imminent break.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "NSA: NSA advises immediate transition to post-quantum cryptography",
+          "u": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "t": "Semafor Flagship: Cybersecurity warnings grow",
+          "u": "https://semafor.com/s/b2yj8r1d6l"
+        },
+        {
+          "t": "International Intrigue: Papua New Gimme",
+          "u": "https://archives.internationalintrigue.io/p/f-1492"
+        }
+      ],
+      "title": "The NSA tells US security agencies to switch to quantum-proof encryption now, and Bitcoin falls to a two-year low",
+      "why": "Encryption protects banking, the internet and Bitcoin; an official warning moves all three."
+    },
+    {
+      "claude": "The 2015 precedent is limited: one jet over Turkey is not a standing NATO air-defence role over Ukraine.",
+      "fact": "NATO foreign ministers in Brussels reached no consensus on a Polish-led proposal to down Russian missiles and drones over Ukrainian airspace before they enter alliance territory; frontline states such as Lithuania back it, Germany is wary. US Secretary of State Marco Rubio warned of 'unimaginable risks' as the conflict spreads. A Russian drone and missile attack on central Kyiv damaged the 125-year-old opera house, killing about ten people, among them the opera's 80-year-old principal double bassist.",
+      "opinion": [
+        {
+          "text": "recalls that when Turkey shot down a Russian jet in 2015, Putin answered with little more than trade sanctions.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "France 24: Rubio warns Ukraine war could spread as Poland seeks missile shootdowns",
+          "u": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
+        },
+        {
+          "t": "Semafor Flagship: Rubio warns of Ukraine spillover",
+          "u": "https://semafor.com/s/yar3ulw3oz"
+        },
+        {
+          "t": "International Intrigue: Papua New Gimme",
+          "u": "https://archives.internationalintrigue.io/p/f-1492"
+        }
+      ],
+      "title": "NATO can't agree on shooting down Russian missiles over Ukraine as Rubio warns the war is 'metastasizing'",
+      "why": "Whether NATO fires at Russian missiles before they reach its territory is the next step up the escalation ladder."
+    },
+    {
+      "claude": "This is the winter Europe has feared since 2022, now with the Gulf war on top.",
+      "fact": "EU gas storage is falling at its fastest pace in ten years and power prices have reached levels last seen in 2022, Bloomberg reports, as weak wind cuts clean generation and colder weather lifts heating demand. Manufacturers have long named energy costs as a main brake on their competitiveness.",
+      "opinion": [
+        {
+          "text": "says that without better weather or an end to the Middle East war, prices must rise further and faster to avoid shortages.",
+          "who": "An energy analyst (quoted by Semafor)"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Europe's growing energy crisis",
+          "u": "https://semafor.com/s/b2yj8r1d6l"
+        }
+      ],
+      "title": "Europe's gas stocks are draining at the fastest pace in a decade, and power prices are back at 2022 levels",
+      "unc": true,
+      "why": "Higher energy costs hit European industry, and Switzerland imports much of its winter power from its neighbours."
+    },
+    {
+      "fact": "The United Arab Emirates withdrew from the four-nation 'Quad' that seeks to end Sudan's civil war, citing a lack of consensus on an immediate ceasefire. The UAE is accused of backing the paramilitary Rapid Support Forces, which it denies. Its diplomat Lana Nusseibeh is a candidate to become UN secretary-general, and Britain is seen as the main obstacle.",
+      "opinion": [
+        {
+          "text": "calls the stated reason a fig leaf aimed at winning over London, and says flight data show Emirati military cargo still reaching Sudan via Ethiopia.",
+          "who": "International Intrigue"
+        },
+        {
+          "text": "says leaving the talks won't end scrutiny of the UAE's support for the RSF.",
+          "who": "An International Crisis Group analyst (to Reuters)"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: UAE exits Sudan peace group",
+          "u": "https://semafor.com/s/b2yj8r1d6l"
+        },
+        {
+          "t": "TRT World: UAE withdraws from Sudan Quad",
+          "u": "https://www.trtworld.com/article/e6d1aefa959b"
+        },
+        {
+          "t": "International Intrigue: Papua New Gimme",
+          "u": "https://archives.internationalintrigue.io/p/f-1492"
+        }
+      ],
+      "title": "The UAE pulls out of the Sudan peace group, a move seen as clearing the way for its UN secretary-general bid",
+      "why": "Sudan has the world's largest humanitarian crisis, and the next UN chief is being chosen now."
+    },
+    {
+      "claude": "Rising debt with stubborn inflation is the combination that usually ends with either austerity or a weaker currency. Colombia is choosing austerity early; Brazil has not yet chosen.",
+      "fact": "Brazil's economy contracted in the third quarter for the first time in five years, adding to investor worries after President Lula's re-election. Colombia's finance minister proposed tax increases to contain a budget deficit of almost 9% of GDP, warning of an 'unprecedented' crisis; Mexico's deficit has also widened. High inflation and slower growth since the start of the US–Iran war leave little room to manoeuvre.",
+      "opinion": [
+        {
+          "text": "says Lula's choice of veteran fiscal hands could lower Brazil's risk premium if backed by consistent discipline.",
+          "who": "A Kroll analyst (quoted by Semafor)"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Brazilian economy shrinks in Q3",
+          "u": "https://semafor.com/s/yar3ulw3oz"
+        },
+        {
+          "t": "Semafor Flagship: Colombia faces fiscal crisis",
+          "u": "https://semafor.com/s/b2yj8r1d6l"
+        }
+      ],
+      "title": "Latin America's budgets crack: Brazil's economy shrinks and Colombia proposes tax hikes to tame a 9% deficit",
+      "why": "Bond markets in big emerging economies are a pressure point if inflation from the Iran war lasts."
+    }
+  ],
+  "pdf": "daily/2026-12-03.pdf"
+}

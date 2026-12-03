@@ -95,12 +95,16 @@
         "date": "2026-11-29",
         "text": "Week: the $1 trillion Huang rally reversed in a day; Nvidia CDS hit a record, CoreWeave swaps imply over 70% default odds, and OpenAI raised $11bn of a $30bn target.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-03",
+        "text": "After admitting in the House that chips reached China, Huang faces the Senate Banking Committee in public; Nvidia now makes foreign clouds verify chip locations."
       }
     ],
     "region": "Markets",
     "status": "active",
     "title": "AI trade and Anthropic IPO",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "id": "ai-trade"
   },
   {

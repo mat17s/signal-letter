@@ -1,79 +1,78 @@
 {
-  "asOf": "2026-12-02T11:09:00Z",
-  "intraday": true,
-  "label": "Wed 2 Dec, 12:09 · intraday",
+  "asOf": "2026-12-02T21:09:00Z",
+  "intraday": false,
   "items": [
     {
       "ccy": "pts",
-      "d1": 0.81,
+      "d1": -0.04,
       "key": "SPX",
       "name": "S&P 500",
-      "price": 7404.2,
-      "w1": 1.46
+      "price": 7401.26,
+      "w1": 1.42
     },
     {
       "ccy": "pts",
-      "d1": 1.31,
+      "d1": -0.45,
       "key": "NDQ",
       "name": "Nasdaq",
-      "price": 24800.05,
-      "w1": 2.78
+      "price": 24689.01,
+      "w1": 2.32
     },
     {
       "ccy": "pts",
-      "d1": 0.22,
+      "d1": 0.63,
       "key": "DJI",
       "name": "Dow Jones",
-      "price": 50935.33,
-      "w1": 0.32
+      "price": 51257.32,
+      "w1": 0.95
     },
     {
       "ccy": "pts",
-      "d1": 0.34,
+      "d1": 1.21,
       "key": "SMI",
       "name": "SMI",
-      "price": 15027.57,
-      "w1": 0.99
+      "price": 15157.22,
+      "w1": 1.86
     },
     {
       "ccy": "USD",
-      "d1": -2.75,
+      "d1": -1.38,
       "key": "BTC",
       "name": "Bitcoin",
-      "price": 59682,
-      "w1": -0.13
+      "price": 59402,
+      "w1": -0.6
     },
     {
       "ccy": "USD",
-      "d1": 0.78,
+      "d1": 1.67,
       "key": "XAU",
       "name": "Gold",
-      "price": 3656.1,
-      "w1": 0.45
+      "price": 3688.3,
+      "w1": 1.34
     },
     {
       "ccy": "USD",
-      "d1": 1.48,
+      "d1": -1.99,
       "key": "BRENT",
       "name": "Brent",
-      "price": 96.19,
-      "w1": 0.79
+      "price": 92.9,
+      "w1": -2.66
     },
     {
-      "d1bp": 13,
+      "d1bp": 2,
       "key": "US10Y",
       "name": "US 10-year",
-      "price": 5.05,
+      "price": 5.08,
       "unit": "%",
-      "w1bp": 12
+      "w1bp": 14
     },
     {
       "ccy": "",
-      "d1": 0.72,
+      "d1": 0.51,
       "key": "EURCHF",
       "name": "EUR/CHF",
-      "price": 0.9223,
-      "w1": 0.74
+      "price": 0.9204,
+      "w1": 0.54
     },
     {
       "ccy": "",
@@ -83,5 +82,6 @@
       "price": 0.8493,
       "w1": 1.77
     }
-  ]
+  ],
+  "label": "Wed 2 Dec, 22:09 · after US close"
 }

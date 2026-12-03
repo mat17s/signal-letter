@@ -1,157 +1,33 @@
 {
+  "btc": {},
   "date": "2026-12-02",
+  "glance": {
+    "markets": "Midday: SMI +0.3%, S&P 500 +0.8%, EUR/CHF +0.7% (0.922).",
+    "top": [
+      "Warren Buffett has died aged 96; his heirs have until 2034 to donate his fortune.",
+      "Jensen Huang told Congress Nvidia chips reached China; Senate hearing is tomorrow.",
+      "US Congress passed the BAAJA energy-permitting overhaul to speed up power projects.",
+      "Ford will end car production in Cologne in 2028, about 2,300 jobs at risk.",
+      "Eisenkot says he is close to an Israeli government after a deal with Bennett.",
+      "Christine Lagarde is set to be named head of the World Economic Forum."
+    ]
+  },
   "label": "Wednesday, 2 December 2026",
-  "top": [
-    {
-      "title": "Warren Buffett dies at 96, and his $160 billion fortune now has until 2034 to be given away",
-      "why": "The best-known investor of the past half-century is gone, and with him a style of investing that now looks out of step with the AI boom.",
-      "fact": "Warren Buffett, who turned Berkshire Hathaway from a textile mill into a conglomerate worth about $1.2 trillion, has died aged 96, a year after stepping down as chairman. His three children, including Howard Buffett, Ukraine's largest single private donor, now have until 2034 to give away his roughly $160 billion fortune, in line with his long-standing pledge.",
-      "opinion": [
-        {
-          "who": "The Wall Street Journal (quoted by Semafor)",
-          "text": "says his slow, deliberate approach seems out of sync with the times but remains a recipe for success."
-        }
-      ],
-      "claude": "The timing is striking: Buffett dies just as Wall Street lenders are being asked to finance hundreds of billions of AI debt, the kind of concentrated, unproven bet he spent his career avoiding.",
-      "src": [
-        {
-          "t": "Semafor Business: Buffett's death ushers in end of an era",
-          "u": "https://semafor.com/s/7vggpauvfo"
-        },
-        {
-          "t": "CNN: Warren Buffett obituary",
-          "u": "https://edition.cnn.com/2026/12/01/economy/warren-buffett-obituary"
-        }
-      ]
-    },
-    {
-      "title": "Jensen Huang admits Nvidia chips reached China after 11 hours before Congress; the Senate questions him tomorrow",
-      "why": "Nvidia is the world's most valuable chipmaker, and its CEO's credibility now shapes US export policy and the US–China truce.",
-      "fact": "In a closed-door session with two House committees, Nvidia's CEO acknowledged that some of the company's chips had been diverted to China, a reversal from his earlier 'no evidence' line, but denied knowingly diverting them or sharing sensitive information with Alice Huang, the suspected Chinese spy he had an affair with. A senior lawmaker accused him of 'wilful blindness'. He appears before a Senate committee tomorrow, and Commerce Secretary Howard Lutnick, accused of lax enforcement, agreed to testify in the coming weeks.",
-      "opinion": [
-        {
-          "who": "International Intrigue",
-          "text": "argues that with 27 days to prepare, his memory gaps suggest evasion rather than ignorance, and expects more leaks, starting with Nvidia's general counsel."
-        }
-      ],
-      "claude": "The bigger market story may be the side effect: Alibaba, ByteDance and Tencent are reportedly shifting part of next year's spending to Chinese chipmakers, while Amazon, Alphabet and OpenAI push their own chips. Political pressure is speeding up Nvidia's loss of its near-monopoly.",
-      "src": [
-        {
-          "t": "Semafor Business: Jensen reverses course",
-          "u": "https://semafor.com/s/epdcbz0ozx"
-        },
-        {
-          "t": "NBC News: Jensen Huang congressional testimony",
-          "u": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
-        },
-        {
-          "t": "NYT: Congress grills Jensen Huang",
-          "u": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
-        }
-      ]
-    },
-    {
-      "title": "US Congress passes the biggest energy-permitting overhaul in years to speed up power for AI data centres",
-      "why": "Permits, not money, have been the main brake on new US power plants and grid lines.",
-      "fact": "Congress passed the Bipartisan American Affordability and Jobs Act (BAAJA), which cuts the paperwork for building power projects of every kind, from solar and wind to gas pipelines. US electricity demand, flat for almost 25 years, is climbing again because of data centres and electrification.",
-      "opinion": [
-        {
-          "who": "Semafor's climate and energy editor",
-          "text": "expects renewables developers to be the biggest early winners, even though the law also eases new gas infrastructure."
-        }
-      ],
-      "claude": "This fits the pattern of the past weeks: the AI buildout is now reshaping laws, not just budgets.",
-      "src": [
-        {
-          "t": "Semafor Flagship: US passes key energy bill",
-          "u": "https://semafor.com/s/cuvgyxl8jc"
-        },
-        {
-          "t": "International Intrigue: I do not recall",
-          "u": "https://archives.internationalintrigue.io/p/fr-2391"
-        }
-      ]
-    },
-    {
-      "title": "Ford will stop building cars in Cologne in 2028 after almost a century, blaming costs and Chinese rivals",
-      "why": "A symbolic blow to German industry, and a sign of how hard Chinese carmakers are pressing Europe.",
-      "fact": "Ford will end vehicle production in Cologne in mid-2028, putting about 2,300 jobs at risk, citing high costs, Chinese competition and the shift to electric cars. At the same time it is partnering with China's Geely to build cheaper cars in Spain.",
-      "claude": "The Geely deal is the telling part: Western carmakers increasingly answer Chinese competition by working with it rather than beating it. For Germany, the question is no longer whether production leaves but how fast.",
-      "src": [
-        {
-          "t": "DW: Ford to end Cologne vehicle production",
-          "u": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444"
-        },
-        {
-          "t": "Semafor Flagship: Chinese carmakers make inroads",
-          "u": "https://semafor.com/s/j2g17ed3uh"
-        }
-      ]
-    },
-    {
-      "title": "Israel: Eisenkot says he is 'closer than ever' to a government without Netanyahu after a deal with Bennett",
-      "why": "A new Israeli government would change the odds of another war with Iran.",
-      "fact": "Centrist opposition leader Gadi Eisenkot struck a deal with former prime minister Naftali Bennett's party ahead of Sunday's deadline and says he is closer than ever to forming a coalition; the seat count is still incomplete. Donald Trump spoke with Eisenkot in what he called a very good conversation, while Netanyahu keeps calling for a unity government.",
-      "opinion": [
-        {
-          "who": "John Mearsheimer (realist scholar)",
-          "text": "argues that Netanyahu is the only Israeli leader eager for another strike on Iran, that Trump will not back one, and that Netanyahu will soon be out of office."
-        }
-      ],
-      "unc": true,
-      "src": [
-        {
-          "t": "Al-Monitor: Eisenkot vows to be Israel PM soon after coalition deals",
-          "u": "https://www.al-monitor.com/originals/2026/12/eisenkot-vows-be-israel-pm-soon-after-coalition-deals-trump-call"
-        },
-        {
-          "t": "Mearsheimer: Netanyahu's Last Gasp?",
-          "u": "https://mearsheimer.substack.com/p/netanyahus-last-gasp"
-        }
-      ]
-    },
-    {
-      "title": "Christine Lagarde is set to become head of the World Economic Forum in Geneva this week",
-      "why": "Davos is Switzerland's biggest global stage, and the forum has been searching for a new role.",
-      "fact": "The former head of the ECB and the IMF looks set to be named head of the Geneva-based World Economic Forum this week, according to Semafor. Its interim leader, BlackRock's Larry Fink, opened this year's meeting by saying it felt 'out of step with the moment'.",
-      "opinion": [
-        {
-          "who": "A former WEF communications chief",
-          "text": "says the forum was a compact between business and government that is hard to sustain in an age of sovereign insecurity."
-        }
-      ],
-      "claude": "Lagarde brings contacts and authority, but the WEF's problem is not leadership: it is that governments now prefer bilateral deals to a global consensus forum.",
-      "unc": true,
-      "src": [
-        {
-          "t": "Semafor Flagship: Lagarde tipped as WEF chief",
-          "u": "https://semafor.com/s/c1vr4754bf"
-        }
-      ]
-    }
-  ],
+  "number": {
+    "text": "Growth of Mexico's computer-equipment exports in the first nine months of 2026; it has overtaken Taiwan as the top supplier of AI servers to the US (Semafor, citing Banxico).",
+    "value": "3x"
+  },
+  "pdf": "daily/2026-12-02.pdf",
+  "podcast": {
+    "episode": "John Mearsheimer on Israel's coalition talks, Iran and Ukraine (1 Dec)",
+    "show": "Judging Freedom",
+    "url": "https://mearsheimer.substack.com/p/netanyahus-last-gasp",
+    "why": "A realist view on why a post-Netanyahu Israel makes a new Iran war less likely."
+  },
   "reads": {
-    "mainstream": {
-      "title": "India's parliament votes to add about 300 seats, and Modi gets to redraw every district before 2029",
-      "fact": "India's lower house voted 363 to 166 to enlarge itself by about 300 seats, giving every state a flat 50% increase. Seat numbers had been frozen at 1971 levels, when India had about 550 million people; today each MP represents roughly 2.7 million. The reform also mandates a full redraw of constituency borders before the 2029 election by a commission appointed by the central government, and it lets a 2023 law reserve a third of seats for women without pushing out sitting men.",
-      "opinion": [
-        {
-          "who": "International Intrigue",
-          "text": "says the move ticks five boxes at once for Modi, from calming southern states to weakening parliamentary scrutiny, though the full picture is more mixed than a strongman plan."
-        }
-      ],
-      "claude": "The flat 50% rise avoids the fight that sank the first attempt in April, when southern states feared losing weight. The real power lies in the redraw: earlier redraws in Jammu and Kashmir and Assam diluted opposition strongholds.",
-      "src": [
-        {
-          "t": "International Intrigue: Seat your heart out (Modi math)",
-          "u": "https://archives.internationalintrigue.io/p/fr-2391"
-        }
-      ]
-    },
     "ai": {
-      "title": "Amazon releases Ergo, a free open-weight model that tops the US open rankings",
-      "fact": "Amazon released Ergo, a model anyone can download and run, which Artificial Analysis ranks as the top US open model; Amazon's own charts still show it behind China's Kimi K3.1 Pro on most tests. Andy Jassy says it finished coding tasks about 3.5 times faster than Anthropic's Opus 5.5 at roughly a tenth of the cost. AWS says customers fear losing access to Chinese open models as Washington weighs rules for them.",
       "claude": "The benchmark claims come from Amazon itself and should be read that way. The strategic point is clearer: Amazon now owns chips, cloud and a competitive model, and a credible US open model gives companies a way off Chinese models if Washington restricts them.",
+      "fact": "Amazon released Ergo, a model anyone can download and run, which Artificial Analysis ranks as the top US open model; Amazon's own charts still show it behind China's Kimi K3.1 Pro on most tests. Andy Jassy says it finished coding tasks about 3.5 times faster than Anthropic's Opus 5.5 at roughly a tenth of the cost. AWS says customers fear losing access to Chinese open models as Washington weighs rules for them.",
       "src": [
         {
           "t": "Amazon: Ergo",
@@ -161,51 +37,43 @@
           "t": "The Rundown AI: Amazon goes open-weight with fast, cheap Ergo",
           "u": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab"
         }
-      ]
+      ],
+      "title": "Amazon releases Ergo, a free open-weight model that tops the US open rankings"
     },
     "austrian": {
-      "title": "Scholarium: AI will hit knowledge work in years, but law and the physical world will take decades",
+      "claude": "The 'split speed' idea is useful and fits the history he cites. The counter-argument: the AI buildout itself is extremely physical, needing power plants, chips and new laws such as this week's US permitting reform, so the slow world may set the pace for the fast one longer than he expects.",
       "fact": "In his first monthly Scholien letter, Rahim Taghizadegan of the Zug- and Vienna-based Scholarium looks back at last week's rumour about Anthropic and broken encryption, which turned out to be a theoretical attack on future codes.",
       "opinion": [
         {
-          "who": "Rahim Taghizadegan (Scholarium, Austrian school)",
-          "text": "argues that big inventions always took 40 to 100 years to change daily life because the capital structure (buildings, law, contracts, habits) has to be rebuilt first, but that pure knowledge work will be hit within years."
+          "text": "argues that big inventions always took 40 to 100 years to change daily life because the capital structure (buildings, law, contracts, habits) has to be rebuilt first, but that pure knowledge work will be hit within years.",
+          "who": "Rahim Taghizadegan (Scholarium, Austrian school)"
         }
       ],
-      "claude": "The 'split speed' idea is useful and fits the history he cites. The counter-argument: the AI buildout itself is extremely physical, needing power plants, chips and new laws such as this week's US permitting reform, so the slow world may set the pace for the fast one longer than he expects.",
       "src": [
         {
           "t": "Scholarium: A rumour about Anthropic, and what is actually happening",
           "u": "https://scholarium.at/scholien"
         }
-      ]
+      ],
+      "title": "Scholarium: AI will hit knowledge work in years, but law and the physical world will take decades"
+    },
+    "mainstream": {
+      "claude": "The flat 50% rise avoids the fight that sank the first attempt in April, when southern states feared losing weight. The real power lies in the redraw: earlier redraws in Jammu and Kashmir and Assam diluted opposition strongholds.",
+      "fact": "India's lower house voted 363 to 166 to enlarge itself by about 300 seats, giving every state a flat 50% increase. Seat numbers had been frozen at 1971 levels, when India had about 550 million people; today each MP represents roughly 2.7 million. The reform also mandates a full redraw of constituency borders before the 2029 election by a commission appointed by the central government, and it lets a 2023 law reserve a third of seats for women without pushing out sitting men.",
+      "opinion": [
+        {
+          "text": "says the move ticks five boxes at once for Modi, from calming southern states to weakening parliamentary scrutiny, though the full picture is more mixed than a strongman plan.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "International Intrigue: Seat your heart out (Modi math)",
+          "u": "https://archives.internationalintrigue.io/p/fr-2391"
+        }
+      ],
+      "title": "India's parliament votes to add about 300 seats, and Modi gets to redraw every district before 2029"
     }
-  },
-  "btc": {},
-  "number": {
-    "value": "3x",
-    "text": "Growth of Mexico's computer-equipment exports in the first nine months of 2026; it has overtaken Taiwan as the top supplier of AI servers to the US (Semafor, citing Banxico)."
-  },
-  "podcast": {
-    "show": "Judging Freedom",
-    "episode": "John Mearsheimer on Israel's coalition talks, Iran and Ukraine (1 Dec)",
-    "why": "A realist view on why a post-Netanyahu Israel makes a new Iran war less likely.",
-    "url": "https://mearsheimer.substack.com/p/netanyahus-last-gasp"
-  },
-  "thread": {
-    "title": "Israel: election and coalition",
-    "text": "Eisenkot struck a deal with Bennett's party and says he is closer than ever to a government before Sunday's deadline; Trump called him."
-  },
-  "glance": {
-    "top": [
-      "Warren Buffett has died aged 96; his heirs have until 2034 to donate his fortune.",
-      "Jensen Huang told Congress Nvidia chips reached China; Senate hearing is tomorrow.",
-      "US Congress passed the BAAJA energy-permitting overhaul to speed up power projects.",
-      "Ford will end car production in Cologne in 2028, about 2,300 jobs at risk.",
-      "Eisenkot says he is close to an Israeli government after a deal with Bennett.",
-      "Christine Lagarde is set to be named head of the World Economic Forum."
-    ],
-    "markets": "Midday: SMI +0.3%, S&P 500 +0.8%, EUR/CHF +0.7% (0.922)."
   },
   "sources": [
     {
@@ -269,5 +137,137 @@
       "u": "https://scholarium.at/scholien"
     }
   ],
-  "pdf": "daily/2026-12-02.pdf"
+  "thread": {
+    "text": "Eisenkot struck a deal with Bennett's party and says he is closer than ever to a government before Sunday's deadline; Trump called him.",
+    "title": "Israel: election and coalition"
+  },
+  "top": [
+    {
+      "claude": "The timing is striking: Buffett dies just as Wall Street lenders are being asked to finance hundreds of billions of AI debt, the kind of concentrated, unproven bet he spent his career avoiding.",
+      "fact": "Warren Buffett, who turned Berkshire Hathaway from a textile mill into a conglomerate worth about $1.2 trillion, has died aged 96, a year after stepping down as chairman. His three children, including Howard Buffett, Ukraine's largest single private donor, now have until 2034 to give away his roughly $160 billion fortune, in line with his long-standing pledge.",
+      "opinion": [
+        {
+          "text": "says his slow, deliberate approach seems out of sync with the times but remains a recipe for success.",
+          "who": "The Wall Street Journal (quoted by Semafor)"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Business: Buffett's death ushers in end of an era",
+          "u": "https://semafor.com/s/7vggpauvfo"
+        },
+        {
+          "t": "CNN: Warren Buffett obituary",
+          "u": "https://edition.cnn.com/2026/12/01/economy/warren-buffett-obituary"
+        }
+      ],
+      "title": "Warren Buffett dies at 96, and his $160 billion fortune now has until 2034 to be given away",
+      "why": "The best-known investor of the past half-century is gone, and with him a style of investing that now looks out of step with the AI boom."
+    },
+    {
+      "claude": "The bigger market story may be the side effect: Alibaba, ByteDance and Tencent are reportedly shifting part of next year's spending to Chinese chipmakers, while Amazon, Alphabet and OpenAI push their own chips. Political pressure is speeding up Nvidia's loss of its near-monopoly.",
+      "fact": "In a closed-door session with two House committees, Nvidia's CEO acknowledged that some of the company's chips had been diverted to China, a reversal from his earlier 'no evidence' line, but denied knowingly diverting them or sharing sensitive information with Alice Huang, the suspected Chinese spy he had an affair with. A senior lawmaker accused him of 'wilful blindness'. He appears before a Senate committee tomorrow, and Commerce Secretary Howard Lutnick, accused of lax enforcement, agreed to testify in the coming weeks.",
+      "opinion": [
+        {
+          "text": "argues that with 27 days to prepare, his memory gaps suggest evasion rather than ignorance, and expects more leaks, starting with Nvidia's general counsel.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Business: Jensen reverses course",
+          "u": "https://semafor.com/s/epdcbz0ozx"
+        },
+        {
+          "t": "NBC News: Jensen Huang congressional testimony",
+          "u": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+        },
+        {
+          "t": "NYT: Congress grills Jensen Huang",
+          "u": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+        }
+      ],
+      "title": "Jensen Huang admits Nvidia chips reached China after 11 hours before Congress; the Senate questions him tomorrow",
+      "why": "Nvidia is the world's most valuable chipmaker, and its CEO's credibility now shapes US export policy and the US–China truce."
+    },
+    {
+      "claude": "This fits the pattern of the past weeks: the AI buildout is now reshaping laws, not just budgets.",
+      "fact": "Congress passed the Bipartisan American Affordability and Jobs Act (BAAJA), which cuts the paperwork for building power projects of every kind, from solar and wind to gas pipelines. US electricity demand, flat for almost 25 years, is climbing again because of data centres and electrification.",
+      "opinion": [
+        {
+          "text": "expects renewables developers to be the biggest early winners, even though the law also eases new gas infrastructure.",
+          "who": "Semafor's climate and energy editor"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: US passes key energy bill",
+          "u": "https://semafor.com/s/cuvgyxl8jc"
+        },
+        {
+          "t": "International Intrigue: I do not recall",
+          "u": "https://archives.internationalintrigue.io/p/fr-2391"
+        }
+      ],
+      "title": "US Congress passes the biggest energy-permitting overhaul in years to speed up power for AI data centres",
+      "why": "Permits, not money, have been the main brake on new US power plants and grid lines."
+    },
+    {
+      "claude": "The Geely deal is the telling part: Western carmakers increasingly answer Chinese competition by working with it rather than beating it. For Germany, the question is no longer whether production leaves but how fast.",
+      "fact": "Ford will end vehicle production in Cologne in mid-2028, putting about 2,300 jobs at risk, citing high costs, Chinese competition and the shift to electric cars. At the same time it is partnering with China's Geely to build cheaper cars in Spain.",
+      "src": [
+        {
+          "t": "DW: Ford to end Cologne vehicle production",
+          "u": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444"
+        },
+        {
+          "t": "Semafor Flagship: Chinese carmakers make inroads",
+          "u": "https://semafor.com/s/j2g17ed3uh"
+        }
+      ],
+      "title": "Ford will stop building cars in Cologne in 2028 after almost a century, blaming costs and Chinese rivals",
+      "why": "A symbolic blow to German industry, and a sign of how hard Chinese carmakers are pressing Europe."
+    },
+    {
+      "fact": "Centrist opposition leader Gadi Eisenkot struck a deal with former prime minister Naftali Bennett's party ahead of Sunday's deadline and says he is closer than ever to forming a coalition; the seat count is still incomplete. Donald Trump spoke with Eisenkot in what he called a very good conversation, while Netanyahu keeps calling for a unity government.",
+      "opinion": [
+        {
+          "text": "argues that Netanyahu is the only Israeli leader eager for another strike on Iran, that Trump will not back one, and that Netanyahu will soon be out of office.",
+          "who": "John Mearsheimer (realist scholar)"
+        }
+      ],
+      "src": [
+        {
+          "t": "Al-Monitor: Eisenkot vows to be Israel PM soon after coalition deals",
+          "u": "https://www.al-monitor.com/originals/2026/12/eisenkot-vows-be-israel-pm-soon-after-coalition-deals-trump-call"
+        },
+        {
+          "t": "Mearsheimer: Netanyahu's Last Gasp?",
+          "u": "https://mearsheimer.substack.com/p/netanyahus-last-gasp"
+        }
+      ],
+      "title": "Israel: Eisenkot says he is 'closer than ever' to a government without Netanyahu after a deal with Bennett",
+      "unc": true,
+      "why": "A new Israeli government would change the odds of another war with Iran."
+    },
+    {
+      "claude": "Lagarde brings contacts and authority, but the WEF's problem is not leadership: it is that governments now prefer bilateral deals to a global consensus forum.",
+      "fact": "The former head of the ECB and the IMF looks set to be named head of the Geneva-based World Economic Forum this week, according to Semafor. Its interim leader, BlackRock's Larry Fink, opened this year's meeting by saying it felt 'out of step with the moment'.",
+      "opinion": [
+        {
+          "text": "says the forum was a compact between business and government that is hard to sustain in an age of sovereign insecurity.",
+          "who": "A former WEF communications chief"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Lagarde tipped as WEF chief",
+          "u": "https://semafor.com/s/c1vr4754bf"
+        }
+      ],
+      "title": "Christine Lagarde is set to become head of the World Economic Forum in Geneva this week",
+      "unc": true,
+      "why": "Davos is Switzerland's biggest global stage, and the forum has been searching for a new role."
+    }
+  ]
 }
