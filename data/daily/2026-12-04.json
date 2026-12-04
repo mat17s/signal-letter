@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-04",
+  "label": "Friday, 4 December 2026",
+  "btc": {},
+  "glance": {
+    "top": [
+      "Huang admits to senators that Nvidia chips were smuggled into China; board subpoenas floated.",
+      "Apple, Google and OpenAI urge quantum-proof encryption now; Bitcoin had its worst day in years.",
+      "A report that OpenAI will miss revenue targets sparked a fresh tech selloff.",
+      "Russia accuses Britain and France of plotting to seize Kaliningrad; both deny it.",
+      "Meloni hosts Le Pen in Rome on Sunday, splitting opinion in Brussels.",
+      "Lebanon refers a Hezbollah explosives case to a special court; supporters protest."
+    ],
+    "markets": "Midday: SMI +0.4%, S&P 500 +0.1%, EUR/CHF +0.2% (0.922)."
+  },
+  "top": [
+    {
+      "title": "Jensen Huang admits to senators that Nvidia chips were smuggled into China, and lawmakers now want his board",
+      "why": "The fallout decides how tight US chip export rules get, and with them the AI trade and US–China tech relations.",
+      "fact": "In his first public Senate hearing, Nvidia's CEO conceded that computers containing Nvidia chips are being smuggled into China and said he 'needed to be more careful'. He said his relationship with Alice Huang, a Megaspeed executive linked to Chinese intelligence, ran from late 2024 to early 2026, and that he held a security clearance he never updated about it; CNN reports it was a 'Q' clearance for nuclear secrets. Senators of both parties attacked him, several proposed subpoenaing Nvidia's board, and Commerce Secretary Howard Lutnick testifies on 17 December. Nvidia's stock fell.",
+      "opinion": [
+        {
+          "who": "Ian Bremmer (Eurasia Group)",
+          "text": "gave Huang 'zero credibility' for claiming he only recently grasped Nvidia's geopolitical weight."
+        }
+      ],
+      "claude": "The scandal is now a policy story more than a personal one. Huang himself admitted Nvidia cannot track who ends up with its chips, and that admission, not the affair, is what export-control hawks needed.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Jensen Huang faces Senate grilling",
+          "u": "https://semafor.com/s/b415b123oe"
+        },
+        {
+          "t": "Semafor Business: What we learned from Huang's testimony",
+          "u": "https://semafor.com/s/p4uajrdod6"
+        },
+        {
+          "t": "CNBC: Jensen Huang testimony live updates",
+          "u": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "t": "CNN: Jensen Huang held high-level security clearance",
+          "u": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019"
+        }
+      ]
+    },
+    {
+      "title": "Big Tech jointly urges quantum-proof encryption 'as soon as possible', a day after Bitcoin's worst fall in years",
+      "why": "The same maths protects bank transfers, messaging and Bitcoin, so the upgrade timetable now matters to markets.",
+      "fact": "Apple, Google, OpenAI, Anthropic and other firms urged organisations to adopt post-quantum cryptography as soon as possible, after US agencies said AI labs had disclosed discoveries affecting some encryption in use today. The agencies see no 'immediate and widespread threat', and the FT reports RSA-2048, the banking and web standard, was not cracked. Cloudflare moved its upgrade deadline from 2029 to 2027. Bitcoin fell more than 10% on Thursday and digital tokens lost about $170 billion in value. Ghana's central bank limited withdrawals after cyberattacks on major banks.",
+      "opinion": [
+        {
+          "who": "Semafor's business and finance editor",
+          "text": "argues Bitcoin's whole pitch was money secured by unbreakable maths, and that this week the promise cracked."
+        }
+      ],
+      "claude": "Officials keep saying nothing is broken today; the market is pricing the time it takes to upgrade. Banks and browsers can push an update; Bitcoin needs a soft fork agreed by a decentralised community, and that difference explains why it fell hardest.",
+      "src": [
+        {
+          "t": "Anthropic: Joint statement on post-quantum cryptography",
+          "u": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "t": "NSA/ONCD/CISA: Joint statement on recent advances in cryptography",
+          "u": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        },
+        {
+          "t": "Semafor Business: Broken encryption was always coming for us",
+          "u": "https://semafor.com/s/9wxfrq5wst"
+        },
+        {
+          "t": "Semafor Flagship: Ghana limits withdrawals",
+          "u": "https://semafor.com/s/qpsvwj28re"
+        }
+      ]
+    },
+    {
+      "title": "A report that OpenAI will miss its revenue targets triggers another AI selloff",
+      "why": "OpenAI's growth underpins hundreds of billions in data-centre contracts held by Nvidia, Oracle, Microsoft and lenders.",
+      "fact": "The Wall Street Journal reported that OpenAI expects to fall short of its revenue targets after disappointing demand for its latest model, following reports of faster cash burn and trouble closing a financing round, and tech stocks fell. A $3.1 billion loan backstopped by Nvidia is reportedly struggling to find buyers. A Semafor analysis of filing footnotes finds hyperscalers owe about $3 trillion in future bills for data-centre leases, chips and guarantees, far above current cash flows.",
+      "opinion": [
+        {
+          "who": "Gary Gensler (former SEC chair, to Semafor)",
+          "text": "doubts most investors read the fine print and says the trade rests on 'a bit of accounting arbitrage'."
+        }
+      ],
+      "claude": "The weak link is no longer valuations but financing: when loans that were sold as safe stop syndicating, the circular funding between chipmakers, clouds and labs starts to show.",
+      "unc": true,
+      "src": [
+        {
+          "t": "Semafor Flagship: OpenAI concerns hit stocks",
+          "u": "https://semafor.com/s/yv6ez9n8oa"
+        },
+        {
+          "t": "Semafor Business: Pop goes the AI bubble?",
+          "u": "https://semafor.com/s/1kyw25g1bd"
+        }
+      ]
+    },
+    {
+      "title": "Russia accuses Britain and France of plotting to seize Kaliningrad, as Rubio tells NATO Moscow isn't serious about peace",
+      "why": "False-flag fears around the Baltic exclave and a split US message raise the risk of escalation on NATO's border.",
+      "fact": "Moscow accused the UK and France of planning to take over Kaliningrad, its exclave between Poland and Lithuania; London and Paris deny it. Russian cyberattacks, disinformation and sabotage in Europe have increased as its progress in Ukraine has stalled. Secretary of State Marco Rubio reportedly told NATO diplomats that Russia is not serious about a deal, at odds with Trump's public line.",
+      "opinion": [
+        {
+          "who": "Institute for the Study of War",
+          "text": "sees the claim as part of a push to disrupt France's presidential election and undermine the UK- and France-led coalition backing Ukraine."
+        }
+      ],
+      "claude": "Accusations like this are often groundwork: they give Moscow a story to point to if something happens near Kaliningrad.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Russia ramps up war rhetoric",
+          "u": "https://semafor.com/s/jod7ny1f5w"
+        },
+        {
+          "t": "Semafor Flagship: US diplomatic progress stalls",
+          "u": "https://semafor.com/s/v69gjdvavz"
+        }
+      ]
+    },
+    {
+      "title": "Meloni hosts Le Pen in Rome on Sunday, and Brussels can't decide whether to worry",
+      "why": "Le Pen is favoured to win France's 2027 election; a Meloni–Le Pen axis would shift EU policy on climate, migration and Ukraine.",
+      "fact": "Italy's prime minister Giorgia Meloni will meet Marine Le Pen, the far-right frontrunner for the 2027 French presidency, this weekend. Politico reports opinion in Brussels is split between cautious optimism and fear of a far-right alliance; Meloni has moderated in office and differs from Le Pen on Ukraine.",
+      "claude": "Watch the Ukraine line: if Le Pen moves towards Meloni's position, a nationalist bloc becomes far more acceptable to EU partners.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Italy's Meloni to host Le Pen",
+          "u": "https://semafor.com/s/p9ztmzoret"
+        }
+      ]
+    },
+    {
+      "title": "Lebanon sends a Hezbollah explosives case to a special court for the first time, and its supporters take to the streets",
+      "why": "Disarming Hezbollah is the key to Lebanon's stability and to any lasting calm on Israel's northern border.",
+      "fact": "Lebanon's government referred a case against 13 people accused of smuggling explosives to a special court, the first such move against Hezbollah, and thousands of the group's supporters protested in Beirut for a second evening. The step is seen as a sign that President Joseph Aoun is hardening his resolve to disarm the group.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "says Aoun is testing whether Hezbollah can still veto the state's monopoly on force, and warns full disarmament could bring heavy losses or near civil war."
+        }
+      ],
+      "src": [
+        {
+          "t": "Reuters: Hezbollah supporters protest in Beirut",
+          "u": "https://www.reuters.com/world/middle-east/hezbollah-supporters-protest-beirut-second-evening-2026-12-02/"
+        },
+        {
+          "t": "International Intrigue: Culture wars",
+          "u": "https://archives.internationalintrigue.io/p/unesco-s-latest-food-fight"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "International Intrigue: UNESCO's heritage list is soft-power haggling, from Chinese cuisine to North Korean taekwondo",
+      "fact": "Meeting in China for the first time, with 2,000 delegates in Xiamen, UNESCO added 60 practices to its Intangible Cultural Heritage lists, now 903 entries in 161 countries. China listed its cuisine, taking its tally to 46; North Korea won its own taekwondo listing after the South proposed a joint bid; Turkey and Azerbaijan shared baklava; and Ukraine, Poland and Lithuania jointly listed their Christmas Eve traditions.",
+      "opinion": [
+        {
+          "who": "International Intrigue (former diplomats)",
+          "text": "argues the list brings no money but prestige, making it an arena for shameless if bloodless flexing, and reads the Ukrainian listing as a pointed reply to Putin's denial of Ukrainian identity."
+        }
+      ],
+      "claude": "Even culture lists now follow the lines of the real conflicts, as the Ukrainian and North Korean entries show.",
+      "src": [
+        {
+          "t": "International Intrigue: Culture wars (UNESCO's latest food fight)",
+          "u": "https://archives.internationalintrigue.io/p/unesco-s-latest-food-fight"
+        }
+      ]
+    },
+    "ai": {
+      "title": "DeepSeek says it may keep its most powerful models off the open web if they fail safety checks",
+      "fact": "China's DeepSeek published a policy saying it may withhold its strongest models from public download if they fail internal safety tests. This week it also started releasing software to run its models on Huawei chips, and MiniMax says its new M4 model serves about three times as many users on Huawei hardware as a rival model on Nvidia's GB300.",
+      "claude": "This is the first major Chinese open-model lab to limit openness in writing. In the week AI-found cryptography flaws rattled markets, it suggests labs everywhere are reaching the point where releasing everything is no longer defensible.",
+      "src": [
+        {
+          "t": "DeepSeek: Transparency and safety policy (PDF)",
+          "u": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+        },
+        {
+          "t": "The Rundown AI: AI discoveries trigger Big Tech's encryption alarm",
+          "u": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "BlingBling: Tether now holds more US Treasuries than Germany, which makes it a political target",
+      "fact": "Tether, the largest stablecoin issuer, earned more than $10 billion in 2025 with about 300 staff, mostly from interest on roughly $113 billion of US government debt. The FT reported on 28 November that a little-known Russian venture capitalist holds a secret early stake in the company.",
+      "opinion": [
+        {
+          "who": "BlingBling (Bitcoin and hard-money view)",
+          "text": "argues Washington courted Tether as a buyer of its swelling debt, that the timing of the FT story serves those who want to discredit Trump's crypto policy, and that Bitcoin's 15% drop reflects fear of broken encryption, not a real break."
+        }
+      ],
+      "claude": "The point about debt is sound: a private dollar token that must hold Treasuries becomes a tool of state finance, the opposite of what Bitcoiners wanted. The 'why now' reading is speculation, though; a hidden Russian stake in a firm that holds $113 billion of US debt is newsworthy on its own.",
+      "src": [
+        {
+          "t": "BlingBling: Warum lese ich das jetzt?",
+          "u": "https://blingbling.substack.com/p/schlieende-turen"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "$811 billion",
+    "text": "Google's purchase orders and other future obligations, up from $72.5 billion a year earlier, largely for AI data centres (Semafor analysis of filings)."
+  },
+  "podcast": {
+    "show": "Der Bitcoin Podcast",
+    "episode": "Warum ich mir [aktuell] keine Sorgen um Bitcoin mache (4 Dec)",
+    "why": "A calm German-language walk through how Bitcoin could move to quantum-safe signatures by soft fork, and what to do with Satoshi's coins.",
+    "url": "https://derbitcoinpodcast.beehiiv.com/p/warum-ich-mir-aktuell-keien-sorgen-um-bitcoin-mache"
+  },
+  "thread": {
+    "slug": "ai-trade",
+    "title": "Nvidia, Huang and China chips",
+    "text": "In the Senate, Huang admitted chips are being smuggled into China; senators want to subpoena Nvidia's board and Lutnick testifies on 17 December."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship: A humbling moment (4 Dec, Asia edition)",
+      "u": "https://semafor.com/s/a84gpcsn8h"
+    },
+    {
+      "t": "Semafor Flagship: Titans and tradeoffs (4 Dec)",
+      "u": "https://semafor.com/s/b3k9tq3pcg"
+    },
+    {
+      "t": "Semafor Business: Jensen, take two",
+      "u": "https://semafor.com/s/75wsoek5d2"
+    },
+    {
+      "t": "International Intrigue: Culture wars",
+      "u": "https://archives.internationalintrigue.io/p/unesco-s-latest-food-fight"
+    },
+    {
+      "t": "The Rundown AI: AI discoveries trigger Big Tech's encryption alarm",
+      "u": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm"
+    },
+    {
+      "t": "Anthropic: Joint statement on post-quantum cryptography",
+      "u": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "t": "CNN: Jensen Huang security clearance",
+      "u": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019"
+    },
+    {
+      "t": "Reuters: Hezbollah supporters protest in Beirut",
+      "u": "https://www.reuters.com/world/middle-east/hezbollah-supporters-protest-beirut-second-evening-2026-12-02/"
+    },
+    {
+      "t": "BlingBling: Warum lese ich das jetzt?",
+      "u": "https://blingbling.substack.com/p/schlieende-turen"
+    },
+    {
+      "t": "Der Bitcoin Podcast",
+      "u": "https://derbitcoinpodcast.beehiiv.com/p/warum-ich-mir-aktuell-keien-sorgen-um-bitcoin-mache"
+    }
+  ],
+  "pdf": "daily/2026-12-04.pdf"
+}
