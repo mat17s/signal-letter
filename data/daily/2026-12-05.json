@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-05",
+  "label": "Saturday, 5 December 2026",
+  "btc": {},
+  "glance": {
+    "markets": "Friday close: SMI +0.3%, S&P 500 −1.5%, EUR/CHF +0.3% (0.923).",
+    "top": [
+      "US payrolls fell 6,000 in November; earlier months revised down by 78,000.",
+      "Britain and France rally allies to board more Russian shadow-fleet tankers.",
+      "Venezuela's opposition figurehead Edmundo González returns home after two years in exile.",
+      "Christine Lagarde is named chair of the Geneva-based World Economic Forum.",
+      "Congress widens its Nvidia probe; Trump says the inquiry must run its course.",
+      "Eisenkot's Israeli coalition hinges on two rabbis before Sunday's deadline."
+    ]
+  },
+  "top": [
+    {
+      "title": "US payrolls shrink by 6,000 in November, and September and October lose 78,000 jobs in revisions",
+      "why": "A cooling job market collides with inflation near 4%, which makes the Fed's December call harder.",
+      "fact": "The Bureau of Labor Statistics said nonfarm payrolls changed by −6,000 in November, against forecasts of roughly +50,000, and unemployment held at 4.0%. September was revised down by 57,000 to just +3,000 and October by 21,000 to +144,000. Average hourly earnings rose 3.0% over the year, below the latest PCE inflation reading of 3.8%.",
+      "opinion": [
+        {
+          "who": "Ryan McMaken (Mises Institute)",
+          "text": "calls the earlier September figure 'fake' and stresses that wages are no longer keeping up with prices."
+        }
+      ],
+      "claude": "This is the awkward mix the Fed feared: real wages are falling and hiring has stalled, yet inflation is too high to ease. A hike now would land on a weakening labour market; skipping it risks credibility after nearly every official signalled one.",
+      "src": [
+        {
+          "t": "BLS: The Employment Situation, November 2026",
+          "u": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "t": "Morningstar: November US jobs report, 6,000 fall in payrolls",
+          "u": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+        },
+        {
+          "t": "Mises Institute: Job losses mount in November",
+          "u": "https://mises.org/mises-wire/job-losses-mount-november-amidst-downward-revisions-september-and-october"
+        }
+      ]
+    },
+    {
+      "title": "Britain and France rally allies to board more Russian shadow-fleet tankers, as Moscow waves a transcript both call fake",
+      "why": "More boardings at sea raise the cost of Russia's oil exports and the risk of a naval incident in European waters.",
+      "fact": "A ministerial meeting co-chaired by France and the UK on 4 December discussed scaling up boardings and inspections of Russia's shadow fleet, pressing flag states to deregister suspect tankers and tightening sanctions on the networks behind them; European countries have seized more than a dozen such tankers this year. Moscow meanwhile summoned the British and French ambassadors over an alleged transcript of a call between Prime Minister Andy Burnham and President Macron about Kaliningrad and Crimea. London and Paris say it is fake; it first appeared on Medium from an anonymous account, and Reuters could not verify it.",
+      "claude": "The timing is not an accident: a forged 'plan to blockade Kaliningrad' gives Moscow a ready story for responding to exactly the boardings Europe is now planning.",
+      "src": [
+        {
+          "t": "United24: Europe weighs more shadow fleet boardings",
+          "u": "https://united24media.com/world/europe-weighs-more-shadow-fleet-boardings-as-pressure-on-russian-oil-trade-grows-24874"
+        },
+        {
+          "t": "Reuters via ThePrint: Russia summons UK and French ambassadors over alleged Burnham-Macron call",
+          "u": "https://theprint.in/world/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call/3117129/"
+        },
+        {
+          "t": "Meduza: Russia summoned the French and British ambassadors",
+          "u": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad"
+        }
+      ]
+    },
+    {
+      "title": "Edmundo González comes home to Venezuela after two years in exile, joining Machado for the first time since Maduro's fall",
+      "why": "Both opposition leaders on Venezuelan soil turns a symbolic return into leverage for a real transition.",
+      "fact": "González, whom the opposition says won about 80% of the July 2024 vote according to polling-station tallies, returned from Madrid on 5 December for a pilgrimage in Guanare, and Euronews showed crowds welcoming him. He fled in September 2024 under an arrest warrant. María Corina Machado returned in October; acting president Delcy Rodríguez has led the country since US forces captured Maduro in January. González says freeing political prisoners, 321 by Foro Penal's November count, must come before any transition.",
+      "claude": "Rodríguez gains from letting him in, since it looks like an opening at no cost. The test is the prisoner list: a release would show the opening is real, and new arrests would show it isn't.",
+      "src": [
+        {
+          "t": "Latin Times: Edmundo González ends 26-month exile",
+          "u": "https://www.latintimes.com/edmundo-gonzalez-ends-26-month-exile-what-his-december-5-return-means-venezuela-601899"
+        },
+        {
+          "t": "SCMP: Venezuela opposition's Edmundo González to return from exile",
+          "u": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years"
+        },
+        {
+          "t": "Euronews: Latest news bulletin, 5 December",
+          "u": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
+        }
+      ]
+    },
+    {
+      "title": "Christine Lagarde becomes chair of the World Economic Forum, filling the post Klaus Schwab left in 2025",
+      "why": "Davos, run from Geneva, gets a central banker at the top as it tries to move past the Schwab years.",
+      "fact": "Euronews reported on Friday that the WEF board elected Lagarde, who leaves the ECB on 7 February, eight months early; Bloomberg and the FT had reported the vote plan, which required changing a rule on how long trustees may serve. She has sat on the board since 2008 and is expected to start in March. Larry Fink and André Hoffmann have co-chaired since Schwab left; an inquiry found no material wrongdoing by him. Pablo Hernández de Cos is set to succeed her at the ECB.",
+      "claude": "An early ECB exit for a Davos chair will feed the critique that the forum is a club for the same few people. For Switzerland the gain is practical: a heavyweight name keeps the WEF anchored in Geneva and Davos.",
+      "src": [
+        {
+          "t": "Euronews: Lagarde set to chair the World Economic Forum",
+          "u": "https://www.euronews.com/2026/12/01/outgoing-ecb-president-christine-lagarde-set-to-chair-the-world-economic-forum-reports-say"
+        },
+        {
+          "t": "swissinfo: Lagarde set to be named WEF chief",
+          "u": "https://www.swissinfo.ch/eng/workplace/lagarde-set-to-be-named-wef-chief/92466670"
+        }
+      ]
+    },
+    {
+      "title": "Congress widens its Nvidia probe after Huang's testimony, and even Trump says it must run its course",
+      "why": "A long, bipartisan inquiry keeps chip exports, and Nvidia's leadership, in play into the new Democratic Congress.",
+      "fact": "House and Senate members spent the week lining up subpoena targets, hearings and document requests, floating testimony from Nvidia's board, Treasury Secretary Bessent and Secretary of State Rubio. Trump, who backed Huang's return, said he does not want to 'lose' him but acknowledged the investigation must run its course, and Democrats, who take control in weeks, called Thursday's hearing 'just the start'. Hugging Face's CEO told Semafor Nvidia's planned $13 billion purchase of his company is unaffected.",
+      "opinion": [
+        {
+          "who": "Semafor Technology",
+          "text": "argues the hearing was really about compute: if AI can find ways to break encryption, keeping chips out of China matters more than any argument about China building its own."
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Technology: Cheat code (4 Dec)",
+          "u": "https://semafor.com/s/nlkrmbt2ee"
+        },
+        {
+          "t": "Euronews: Latest news bulletin, 5 December",
+          "u": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
+        }
+      ]
+    },
+    {
+      "title": "Eisenkot's bid to replace Netanyahu comes down to two rabbis in their 90s before Sunday's deadline",
+      "why": "Whether Israel gets its first government without Netanyahu since 2021 decides policy on Iran, Gaza and the courts.",
+      "fact": "Gadi Eisenkot's bloc holds 48 of 120 seats and must present a coalition by Sunday. A deal with United Torah Judaism's seven members needs approval from rabbis Dov Lando and Moshe Hillel Hirsch, who have rejected two drafts. Naftali Bennett opposes a minority government relying on the Arab-led Joint List, though six lawmakers from his party are negotiating directly with Eisenkot. If he misses the deadline, he can ask the president for two more weeks.",
+      "claude": "Eisenkot campaigned on drafting ultra-Orthodox men into the army; a compromise on that would get him the seats but hand Netanyahu his best line of attack.",
+      "src": [
+        {
+          "t": "AP via WSB-TV: Eisenkot's coalition talks hinge on 2 ultra-Orthodox rabbis",
+          "u": "https://www.wsbtv.com/news/world/eisenkots-coalition/VWAE2HARMIZZXBNAHDX5SMLZNI/"
+        },
+        {
+          "t": "Al Jazeera: Eisenkot inks deal with Bennett",
+          "u": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor: England plans to move the start of 'modern' literature to 1960, taking Orwell and Golding off the syllabus",
+      "fact": "UK government proposals would shift the start of the 'modern' period in England's school literature curriculum from about 1914 to 1960, so classics such as Animal Farm and Lord of the Flies would drop out. Supporters say it would revive interest in reading and bring in more women writers, since only 5% of pupils studied a book by a woman; Shakespeare stays.",
+      "claude": "The goal is reasonable, but the cut-off date does the work clumsily: Orwell is still among the most useful books for teenagers who will live with propaganda and deepfakes.",
+      "src": [
+        {
+          "t": "Semafor Flagship, Weekend Edition: Why things are changing",
+          "u": "https://semafor.com/s/whusv6f2ib"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Import AI: the best AI model completes barely one in five simulated robot tasks",
+      "fact": "A National University of Singapore benchmark, WorldLeague, tests AI systems on 60 simulated robot tasks covering navigation, object handling and tracking a changing scene. Anthropic's Claude Fable 5.2 leads with 21.67%, ahead of OpenAI's GPT-6.1-Sol at 15%; the best open model, DeepSeek-44.1-Flash, scores 8.33%. In the same issue, Google reports an AI hardware-diagnosis system that cut GPU downtime by 18% across more than 50 clusters.",
+      "opinion": [
+        {
+          "who": "Jack Clark (Import AI)",
+          "text": "sees robotics as a frontier where progress could compound quickly once AI does useful physical work."
+        }
+      ],
+      "claude": "In a week of headlines about AI breaking encryption, this is a useful counterweight: the same models that find maths flaws still fail most physical chores. Bodies, not brains, are now the slow part.",
+      "src": [
+        {
+          "t": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering",
+          "u": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "Doomberg: Europe's empty gas tanks meet a Siberian cold front, and next winter looks worse",
+      "fact": "German day-ahead power for Thursday settled at €558 per MWh, more than double the day before and the highest since 2022, and UK power hit £327, as cold raised demand and wind output collapsed; German grid operator TransnetBW asked consumers in the southwest to cut evening use. Forecasters expect very cold Siberian air to move west from about 7 December.",
+      "opinion": [
+        {
+          "who": "Doomberg (energy newsletter)",
+          "text": "blames 'sheer incompetence' for Germany entering December with storage under half full, and argues that cutting off Russian gas has made next winter's shortage practically certain."
+        }
+      ],
+      "claude": "The price spike is real, but much of it comes from still air and grid bottlenecks rather than gas alone, and storage levels here rely on Doomberg's chart. Higher prices are also how a market draws in LNG cargoes; the bigger risk is governments capping prices and killing that signal.",
+      "src": [
+        {
+          "t": "Doomberg: Cold Dish",
+          "u": "https://newsletter.doomberg.com/p/cold-dish"
+        },
+        {
+          "t": "Bloomberg via Energy Connects: Europe power prices surge to 2022 high as wind output collapses",
+          "u": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-power-prices-surge-to-2022-high-as-wind-output-collapses/"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "78,000",
+    "text": "Jobs cut from US payroll estimates for September and October in Friday's revisions; September now shows just 3,000 new jobs (BLS)."
+  },
+  "podcast": {
+    "show": "Power & Market (Mises Institute)",
+    "episode": "Why the State Wants to Control AI (this week)",
+    "why": "Ryan McMaken and colleagues on the politics of AI regulation, a libertarian counterpoint to this week's calls for tighter chip and model controls.",
+    "url": "https://mises.org/podcasts/power-and-market"
+  },
+  "thread": {
+    "slug": "fed-rates",
+    "title": "Fed, rates and the bond market",
+    "text": "November payrolls fell by 6,000 with 78,000 jobs revised away, while wages rose 3.0%, below inflation, complicating the expected December hike."
+  },
+  "sources": [
+    {
+      "t": "BLS: Employment Situation, November 2026",
+      "u": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+      "t": "Semafor Flagship, Weekend Edition",
+      "u": "https://semafor.com/s/whusv6f2ib"
+    },
+    {
+      "t": "Semafor Technology: Cheat code",
+      "u": "https://semafor.com/s/nlkrmbt2ee"
+    },
+    {
+      "t": "Doomberg: Cold Dish",
+      "u": "https://newsletter.doomberg.com/p/cold-dish"
+    },
+    {
+      "t": "Mises Institute: Job losses mount in November",
+      "u": "https://mises.org/mises-wire/job-losses-mount-november-amidst-downward-revisions-september-and-october"
+    },
+    {
+      "t": "Import AI 483",
+      "u": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+    },
+    {
+      "t": "Euronews: Latest news bulletin, 5 December",
+      "u": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
+    },
+    {
+      "t": "AP: Eisenkot's coalition talks",
+      "u": "https://www.wsbtv.com/news/world/eisenkots-coalition/VWAE2HARMIZZXBNAHDX5SMLZNI/"
+    }
+  ],
+  "pdf": "daily/2026-12-05.pdf"
+}

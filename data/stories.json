@@ -184,12 +184,16 @@
         "date": "2026-11-29",
         "text": "PCE 3.8%, core 3.3% and Q3 growth of 4.3% point to a December hike, yet the two-year yield fell to about 4.65% and January hike odds to about 61%.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-05",
+        "text": "November payrolls fell by 6,000 with 78,000 jobs revised away, while wages rose 3.0%, below inflation, complicating the expected December hike."
       }
     ],
     "region": "USA",
     "status": "active",
     "title": "Fed, rates and the bond market",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "id": "fed-rates"
   },
   {
