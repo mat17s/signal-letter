@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-07",
+  "label": "Monday, 7 December 2026",
+  "btc": {},
+  "glance": {
+    "top": [
+      "Nvidia misses its quarterly filing deadline and admits weak internal controls; shares fell 8%.",
+      "Trump demands a 'giant' rate cut as markets bet the Fed hikes on Wednesday.",
+      "Eisenkot tells President Herzog he can form a government; Knesset vote due this week.",
+      "Le Pen tells Meloni's party rally the EU needs a 'rethink'; Brussels rushes deals.",
+      "Baloch militants kill eight at Barrick's Reko Diq mine; operations suspended.",
+      "Cyberattacks reportedly halt LG Energy's production and five South African port terminals."
+    ],
+    "markets": "SMI +0.2% at midday, S&P 500 −1.5% at Friday's close, EUR/CHF 0.925 (+0.4%)."
+  },
+  "top": [
+    {
+      "title": "Nvidia misses its quarterly filing deadline and admits its internal controls failed, a day after Huang's Senate grilling",
+      "why": "A question mark over the books of the company at the centre of the AI trade reaches far beyond one stock.",
+      "fact": "Nvidia filed a late-filing notice on Friday for its quarter ended 25 October, its first since 2006, citing the board's investigation into Jensen Huang's undisclosed relationships and possible export-control breaches. It listed material weaknesses, including management failing to set the right 'tone at the top' and to disclose relationships, and said earlier conclusions that its controls were effective, and PwC's opinion on them, should no longer be relied on. Nvidia says no past figures are misstated and plans to file by Wednesday 9 December. The shares fell 7.8% on Friday and are about 42% below their October record.",
+      "opinion": [
+        {
+          "who": "Wall Street Journal columnist (via Semafor)",
+          "text": "argues Nvidia must convince investors its reports need no restatement although the processes behind them were deeply flawed, and that reopening them could bring worse disclosures."
+        }
+      ],
+      "claude": "So far this is a governance alarm, not an accounting scandal. Wednesday's filing is the test: clean numbers calm it; any restatement turns a CEO problem into a numbers problem.",
+      "src": [
+        {
+          "t": "Stock Titan: Nvidia files late 10-Q notice, flags material weaknesses",
+          "u": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
+        },
+        {
+          "t": "Stock Analysis: Nvidia delays its 10-Q and reports material weaknesses",
+          "u": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+        },
+        {
+          "t": "Semafor Flagship: Nvidia scrutiny mounts after filing delay",
+          "u": "https://semafor.com/s/to3drsa2xe"
+        }
+      ]
+    },
+    {
+      "title": "Trump demands a 'giant' rate cut just as markets bet the Fed will raise rates on Wednesday",
+      "why": "A hike against open pressure from the White House would test the independence of Kevin Warsh's Fed.",
+      "fact": "In a Sunday post Trump blamed the Federal Reserve for high interest rates and called for a 'giant' cut, while avoiding direct criticism of chair Kevin Warsh. Markets overwhelmingly price a hike at Wednesday's decision, and US November consumer prices follow on Thursday. Friday's report showed payrolls falling by 6,000.",
+      "opinion": [
+        {
+          "who": "Barclays analysts (via Semafor)",
+          "text": "say the weak jobs report 'won't fool' the Fed and expect a hike this week and another in January because of resilient demand and persistent cost pressures."
+        }
+      ],
+      "claude": "Warsh was Trump's pick, so a hike would be the clearest sign yet that the Fed still sets rates on data.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Trump calls for 'giant' rate cut",
+          "u": "https://semafor.com/s/to3drsa2xe"
+        },
+        {
+          "t": "BLS: The Employment Situation, November 2026",
+          "u": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        }
+      ]
+    },
+    {
+      "title": "Eisenkot tells President Herzog he can form a government, setting up a Knesset vote that could end the Netanyahu era",
+      "why": "Israel's first government without Netanyahu since 2021 would change its course on Gaza, Iran and relations with Washington.",
+      "fact": "Hours before his mandate expired on Sunday, opposition leader Gadi Eisenkot told the president he had enough support for an 'emergency' minority government; a confidence vote is expected this week, and key details remain unresolved. On the same day Israel said it had killed Hamas's military chief, and the US is reportedly pressing for more aid into Gaza.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "notes he only needs a majority of those voting, so Arab parties abstaining could be enough, and calls his chances decent but fragile."
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Eisenkot announces new government",
+          "u": "https://semafor.com/s/to3drsa2xe"
+        },
+        {
+          "t": "Reuters: Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+          "u": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/"
+        },
+        {
+          "t": "International Intrigue: Clock-blocked",
+          "u": "https://archives.internationalintrigue.io/p/free-pr"
+        }
+      ]
+    },
+    {
+      "title": "Le Pen tells Meloni's party the EU needs a 'rethink', and Brussels races to lock in deals before France votes in April",
+      "why": "A Rome–Paris nationalist axis after April would reshape EU policy on budgets, migration and Ukraine.",
+      "fact": "At the annual meeting of Giorgia Meloni's party in Rome, Marine Le Pen attacked the EU and demanded a 'rethink'; their public warmth alarmed officials in Brussels. After right-wing gains, most recently in Spain's general election, governments are pushing to agree industrial policy, economic leadership and an EU budget before France's presidential election in April.",
+      "claude": "Rushing big decisions to beat an election can backfire by handing Le Pen her best argument; Ukraine remains the real line between her and Meloni.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Far-right alliance perturbs Brussels",
+          "u": "https://semafor.com/s/hwp3j5bfa4"
+        },
+        {
+          "t": "Semafor Flagship: Italy's Meloni to host Le Pen (4 Dec)",
+          "u": "https://semafor.com/s/p9ztmzoret"
+        }
+      ]
+    },
+    {
+      "title": "Baloch militants kill eight at Barrick's Reko Diq copper mine in Pakistan, and the miner suspends work",
+      "why": "One of the world's largest untapped copper-gold deposits, and a US-backed bet on Pakistan, is now in doubt.",
+      "fact": "Armed Baloch separatists stormed the camp of Barrick's Reko Diq project in Balochistan, took 23 hostages and killed eight people, five Pakistanis, two South Africans and an Australian; Pakistani forces freed the rest and killed all seven attackers. Barrick suspended operations. Pakistan blames India's intelligence service, which Delhi rejects.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "says separatists target mining projects as a visible symbol of what they see as exploitation by Punjabi-dominated Islamabad."
+        }
+      ],
+      "claude": "Reko Diq was meant to showcase Western investment in Pakistan; if it cannot be made safe, Chinese-backed projects that accept more risk will fill the gap.",
+      "src": [
+        {
+          "t": "Reuters via The Star: Militants attack Barrick's Reko Diq project in Pakistan, take hostages",
+          "u": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages"
+        },
+        {
+          "t": "DW: Pakistan, 3 foreign nationals among 8 killed in mine attack",
+          "u": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501"
+        }
+      ]
+    },
+    {
+      "title": "Cyberattacks reportedly halt LG Energy's global battery production and five South African port terminals",
+      "why": "If AI-assisted hacking keeps outpacing old encryption, outages spread from IT systems into factories and supply chains.",
+      "unc": true,
+      "fact": "Semafor reports that LG Energy Solution, a supplier to Tesla and GM, halted global production after a hack that hit its share price, and that South Africa's port operator declared force majeure after cyber threats disrupted five terminals. A patch-related outage also disrupted services at Standard Chartered. Experts link a wave of outages to firms hastily fixing AI-found 'zero-day' flaws.",
+      "opinion": [
+        {
+          "who": "Jamie Dimon, JPMorgan (via the FT)",
+          "text": "likened paying AI companies to fix the problems to buying a fire extinguisher from the arsonists."
+        }
+      ],
+      "claude": "The details come mainly from one newsletter, so the scale is unconfirmed. The pattern is clearer: the rush to patch is itself causing outages.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Top companies halted by hacks",
+          "u": "https://semafor.com/s/hwp3j5bfa4"
+        },
+        {
+          "t": "Semafor Flagship: AI labs accelerate cryptography efforts",
+          "u": "https://semafor.com/s/to3drsa2xe"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "International Intrigue: Wall Street goes 23 hours a day, and it is more about Asia and crypto than night owls",
+      "fact": "Since Sunday night, Nasdaq, NYSE Arca and Cboe EDGX run a new 9pm–4am (New York time) session five days a week, so US stocks now trade 23 hours a day with a one-hour break. Overnight trading is still barely 1% of volume, mostly in giants like Nvidia and Apple, and lacks the best-price guarantee and automatic pauses of regular hours.",
+      "opinion": [
+        {
+          "who": "International Intrigue (former diplomats)",
+          "text": "argues the move is about winning back fees from private overnight venues, serving Asian investors with $4 trillion in US stocks, and keeping up with always-on crypto and prediction markets."
+        }
+      ],
+      "claude": "Thin overnight books mean wide spreads and sharp moves, so for most investors the extra hours add risk more than opportunity.",
+      "src": [
+        {
+          "t": "International Intrigue: Clock-blocked",
+          "u": "https://archives.internationalintrigue.io/p/free-pr"
+        }
+      ]
+    },
+    "ai": {
+      "title": "The Rundown AI: the NSA is quietly vetting frontier models and asked labs to pause code-breaking research",
+      "fact": "Axios reports that the US National Security Agency has been screening unreleased frontier AI models, that the administration has rejected or pulled back several, and that officials asked labs to pause encryption research after OpenAI, Anthropic and Google flagged fast progress. In a joint statement on Saturday, OpenAI and Anthropic said they reported the flaws at once and will move their own systems to post-quantum encryption by June 2027. Reuters reports the NSA is weighing security clearances for lab cryptography staff.",
+      "opinion": [
+        {
+          "who": "The Rundown AI",
+          "text": "asks whether banks and the web can upgrade before a less careful lab or open model gets there, since the NSA cannot slow everyone."
+        }
+      ],
+      "claude": "Pre-release vetting by a spy agency, with no law behind it, is a big shift in how AI is governed, and it happens out of public view. A pause at home only buys time if the upgrade actually uses it.",
+      "src": [
+        {
+          "t": "The Rundown AI: The NSA's quiet brake on frontier AI",
+          "u": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
+        },
+        {
+          "t": "Axios: NSA asks AI labs to slow encryption research",
+          "u": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+        },
+        {
+          "t": "OpenAI: Joint statement on recent advances in cryptography",
+          "u": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "t": "Reuters: US NSA weighing restrictions on AI-powered cryptography work",
+          "u": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "The Informationist: Bitcoin's crash was leverage meeting rumour, not broken cryptography",
+      "fact": "Bitcoin fell by nearly 15% in under ten hours after the 2 December encryption warnings and touched just under $41,000 on Saturday, its lowest since January 2024, before recovering; it traded near $47,700 on Monday. US agencies say the AI-found advances pose no 'immediate and widespread threat'. An OpenAI scientist publicly denied a viral claim that the company had a code-breaking result.",
+      "opinion": [
+        {
+          "who": "James Lavish (The Informationist; holds Bitcoin and sits on a Bitcoin treasury company's board)",
+          "text": "argues leveraged traders turned vague warnings and an unsourced post by Martin Shkreli into a cascade, with over $2 billion of bets liquidated in one hour, and that a network with no CEO can still coordinate a fix."
+        }
+      ],
+      "claude": "The panic was overdone, but the risk is real: about a third of all bitcoin sits in addresses whose public keys are already visible, and moving them to new signatures needs a soft fork plus owners who act. Decentralisation protects Bitcoin from capture but makes it slow, and this time speed is what matters.",
+      "src": [
+        {
+          "t": "The Informationist: Is Bitcoin's security at risk?",
+          "u": "https://www.jameslavish.com/p/is-bitcoins-security-at-risk"
+        },
+        {
+          "t": "NSA/ONCD/CISA: Joint statement on recent advances in cryptography",
+          "u": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "Below 50%",
+    "text": "Workers' share of US gross domestic income in the third quarter, the first time since the Great Depression (Commerce Department data, via Semafor)."
+  },
+  "podcast": {
+    "show": "Grassl & Matei",
+    "episode": "#252: Warum Supermächte um Montenegro streiten (4 Dec)",
+    "url": "https://podcasters.spotify.com/pod/show/grassl--matei/episodes/Warum-Supermchte-um-Montenegro-streiten--Grassl--Matei-252-e3th0rt",
+    "why": "A German-language look at Montenegro's EU accession and how Russia, China and the EU compete for influence in the Balkans."
+  },
+  "thread": {
+    "slug": "ai-trade",
+    "title": "AI trade and Anthropic IPO",
+    "text": "Nvidia filed a late 10-Q notice and admitted material weaknesses in its controls; it plans to file by 9 December, and the shares fell 7.8% on Friday."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship: Batten down the hatches (7 Dec, Asia edition)",
+      "u": "https://semafor.com/s/to3drsa2xe"
+    },
+    {
+      "t": "Semafor Flagship: Send, receive, decode, encode (7 Dec)",
+      "u": "https://semafor.com/s/hwp3j5bfa4"
+    },
+    {
+      "t": "International Intrigue: Clock-blocked",
+      "u": "https://archives.internationalintrigue.io/p/free-pr"
+    },
+    {
+      "t": "The Rundown AI: The NSA's quiet brake on frontier AI",
+      "u": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
+    },
+    {
+      "t": "The Informationist: Is Bitcoin's security at risk?",
+      "u": "https://www.jameslavish.com/p/is-bitcoins-security-at-risk"
+    },
+    {
+      "t": "Stock Titan: Nvidia late 10-Q",
+      "u": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
+    },
+    {
+      "t": "Reuters via The Star: Reko Diq attack",
+      "u": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages"
+    }
+  ],
+  "pdf": "daily/2026-12-07.pdf"
+}

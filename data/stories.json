@@ -103,12 +103,16 @@
       {
         "date": "2026-12-04",
         "text": "In the Senate, Huang admitted chips are being smuggled into China; senators want to subpoena Nvidia's board, and a report that OpenAI will miss revenue targets hit tech stocks."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "Nvidia filed a late 10-Q notice and admitted material weaknesses in its controls; it plans to file by 9 December, and the shares fell 7.8% on Friday."
       }
     ],
     "region": "Markets",
     "status": "active",
     "title": "AI trade and Anthropic IPO",
-    "updated": "2026-12-04",
+    "updated": "2026-12-07",
     "id": "ai-trade"
   },
   {
