@@ -8,12 +8,16 @@
       {
         "date": "2026-12-01",
         "text": "Anthropic's papers show a theoretical weak spot in future post-quantum lattice codes; the review group calls the compute needed 'galactic'. RSA-2048 is not broken."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "NATO's Rutte warns the alliance's encryption could be broken sooner than expected, as hacks hit the US State Department, Australia Post and Greece's tax portal."
       }
     ],
     "region": "Tech",
     "status": "active",
     "title": "AI and encryption",
-    "updated": "2026-12-01",
+    "updated": "2026-12-08",
     "id": "ai-encryption"
   },
   {

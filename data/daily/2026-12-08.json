@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-08",
+  "label": "Tuesday, 8 December 2026",
+  "btc": {},
+  "glance": {
+    "top": [
+      "Tesla and SpaceX end merger talks over valuation; Tesla shares fall about 10%.",
+      "US funding deadline Friday; Pentagon memo threatens Ukraine aid halt and troop drawdown.",
+      "Hacks hit the US State Department, Australia Post and Greece's tax portal.",
+      "China says it backs a global AI safety framework ahead of next week's leaders' meeting.",
+      "AfD nears first state premiership in Saxony-Anhalt; CDU weighs its own candidate.",
+      "Johannesburg's new mayor says the city has cash for only eight days."
+    ],
+    "markets": "SMI flat at midday, S&P 500 −1.0% at Monday's close, EUR/CHF 0.927 (+0.3%)."
+  },
+  "top": [
+    {
+      "title": "Tesla and SpaceX call off their merger over valuation, and Tesla shares drop about 10%",
+      "why": "Musk's plan to fold his companies into one AI empire stalls, and independent directors said no to a powerful CEO.",
+      "fact": "Tesla and SpaceX said on Monday that their special committees ended talks on what would have been the largest merger ever, after failing to agree on valuation and other terms. Tesla shares fell around 10% on the day and weighed on tech stocks. Last week Tesla's chair had already said there was no agreement yet.",
+      "opinion": [
+        {
+          "who": "Semafor Business",
+          "text": "calls the collapse a bright moment for corporate governance after Nvidia's board reinstated its CEO: independent directors told a CEO loved by shareholders no."
+        }
+      ],
+      "claude": "A deal that fails on price is healthier than one pushed through on hype; the real question now is how much of Tesla's valuation was a bet on the merger.",
+      "src": [
+        {
+          "t": "Washington Post: Tesla and SpaceX end merger talks after failing to agree on valuation terms",
+          "u": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
+        },
+        {
+          "t": "CNBC: SpaceX and Tesla terminate merger talks after valuation clash",
+          "u": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        },
+        {
+          "t": "Semafor Flagship: Tesla-SpaceX merger collapses",
+          "u": "https://semafor.com/s/3o3yy9egl9"
+        }
+      ]
+    },
+    {
+      "title": "US shutdown deadline Friday: the Pentagon threatens to halt Ukraine aid and pull troops from Europe",
+      "why": "A domestic budget fight is turning into leverage over NATO and Ukraine.",
+      "fact": "US government funding runs out on Friday. Democrats, strengthened by the midterms, want limits on US operations in the Iran war as part of a deal. A draft Pentagon memo reported by Reuters says Pete Hegseth would freeze all support for Ukraine and redeploy US troops from Europe in a shutdown, and Trump has threatened to withdraw troops from NATO countries if no deal is reached.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "argues the memo was leaked on purpose to pressure Congress, and that using alliance credibility as partisan leverage is reckless even as a bluff."
+        }
+      ],
+      "claude": "Even if a deal comes, European capitals will note that US guarantees can now be bargained over in a budget week.",
+      "src": [
+        {
+          "t": "Reuters: Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal",
+          "u": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
+        },
+        {
+          "t": "Semafor Flagship: US lawmakers spar over funding",
+          "u": "https://semafor.com/s/65urjshqnr"
+        },
+        {
+          "t": "International Intrigue: Ore or nothing",
+          "u": "https://archives.internationalintrigue.io/p/f-8981"
+        }
+      ]
+    },
+    {
+      "title": "The hacking wave spreads to the US State Department, Australia Post and Greece's tax portal",
+      "why": "Security worries could slow AI adoption and raise costs across the economy.",
+      "fact": "Semafor reports that the US State Department suffered a hack or data outage, Australia Post said personal data of 5 million customers was exposed, Greece's tax-payment portal went offline and a Japanese software firm suspended its IPO, all after hacks. NATO's Mark Rutte warned that the alliance's encryption standard could be broken sooner than expected because of AI advances.",
+      "opinion": [
+        {
+          "who": "CrowdStrike co-founder (via the FT)",
+          "text": "says the warnings cause 'a lot of panic' as firms face the cost of moving to post-quantum standards."
+        }
+      ],
+      "claude": "Single reports are not yet a pattern of AI-driven attacks; some of these may be ordinary breaches now read through an AI lens. The migration cost, though, is real either way.",
+      "unc": true,
+      "src": [
+        {
+          "t": "Semafor Flagship: Wave of cyberattacks continues",
+          "u": "https://semafor.com/s/65urjshqnr"
+        },
+        {
+          "t": "Semafor Flagship: NATO chief warns on encryption",
+          "u": "https://semafor.com/s/3o3yy9egl9"
+        }
+      ]
+    },
+    {
+      "title": "China says it backs a global AI safety framework, but few expect a deal with Washington",
+      "why": "US–China rivalry decides whether anyone can slow frontier AI.",
+      "fact": "Beijing said it supports a global framework for AI safety; the topic is expected at next week's meeting of the US and Chinese leaders. The White House has resisted curbs, arguing they would help China, and Anthropic's Dario Amodei said US companies should not pause unless Chinese rivals do too.",
+      "opinion": [
+        {
+          "who": "Financial Times chief foreign affairs commentator (via Semafor)",
+          "text": "writes that a shared interest in the survival of humanity may not be enough to make the two cooperate."
+        }
+      ],
+      "claude": "Each side backs rules that bind the other first. Verification is the hard part, and neither side has offered it.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Beijing backs AI framework",
+          "u": "https://semafor.com/s/65urjshqnr"
+        },
+        {
+          "t": "Semafor China: 'Appetite for controlling AI'",
+          "u": "https://semafor.com/s/4b8visjy8y"
+        }
+      ]
+    },
+    {
+      "title": "Germany's AfD nears its first state premiership in Saxony-Anhalt, and the CDU scrambles for a candidate",
+      "why": "An AfD-led state government would be a first since the Second World War.",
+      "fact": "After winning the Saxony-Anhalt election clearly ahead of the CDU, the AfD wants its lead candidate Ulrich Siegmund elected premier in the state parliament; the CDU is debating whether to field its own candidate to unite the other parties. In France, Cannes mayor David Lisnard is rising in polls as a mainstream right challenger to Marine Le Pen before April's presidential election.",
+      "opinion": [
+        {
+          "who": "Le Monde (via Semafor)",
+          "text": "says Lisnard draws voters committed to economic liberalism with a strong demand for order and security."
+        }
+      ],
+      "claude": "The premier vote is a secret ballot, so a few CDU votes could decide it; that is where the real test of the 'firewall' lies.",
+      "src": [
+        {
+          "t": "ZDFheute: AfD in Sachsen-Anhalt – Fakten zur Wahl des Ministerpräsidenten",
+          "u": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html"
+        },
+        {
+          "t": "inFranken: Kurz vor Ministerpräsidentenwahl – Kommt ein CDU-Kandidat?",
+          "u": "https://www.infranken.de/deutschland/cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt-art-6416511,PRINT"
+        },
+        {
+          "t": "Semafor Flagship: Europe's mainstream right tries to hold on",
+          "u": "https://semafor.com/s/3o3yy9egl9"
+        }
+      ]
+    },
+    {
+      "title": "Johannesburg, Africa's richest city, has cash for only eight days, its new mayor says",
+      "why": "South Africa's economic hub shows why voters turned on the ANC.",
+      "fact": "Semafor reports that Johannesburg's new mayor said the city can cover only eight days of operating costs after years of mismanagement, crumbling infrastructure and rising debt. Unemployment is above 30%, and the ANC recorded its lowest national vote share ever last month.",
+      "unc": true,
+      "claude": "A city that runs out of cash cannot fix water and power, which deepens the anger that brought the new mayor in; national help will come with strings.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Johannesburg in financial crisis",
+          "u": "https://semafor.com/s/65urjshqnr"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "International Intrigue: why Balochistan's insurgents hit the Reko Diq mine, and why Washington and Beijing both care",
+      "fact": "A car with about 2,000 kg of explosives hit the gates of Barrick's Reko Diq gold-copper mine late on Friday; attackers took about 20 staff hostage, and eight hostages died before Pakistani forces killed all seven attackers. The Balochistan Liberation Front claimed it. The US approved $1.25 billion in financing for the mine last year, and China has invested billions in the province through the Belt and Road.",
+      "opinion": [
+        {
+          "who": "International Intrigue (former diplomats)",
+          "text": "argues each successful attack makes the next more likely, that Islamabad blames India to avoid its own failures, and that this is a rare place where Washington and Beijing both want Pakistan to regain control."
+        }
+      ],
+      "claude": "Shared US–China interest does not mean shared security help; investors will price the risk long before anyone sends support.",
+      "src": [
+        {
+          "t": "International Intrigue: Ore or nothing",
+          "u": "https://archives.internationalintrigue.io/p/f-8981"
+        }
+      ]
+    },
+    "ai": {
+      "title": "The Rundown AI: Nvidia's 2020 promise to China's regulator comes back to haunt Huang",
+      "fact": "CBS News detailed a 2020 agreement with China's market regulator that cleared Nvidia's $6.9 billion purchase of Mellanox; a House committee chair says it included a confidential promise not to move key technology to the US. Huang told senators the deal was 'nonpublic', not secret. Vice President Vance said Huang is not under Justice Department investigation, and an investor has sued Nvidia's board for reinstating him. Huang appears before House Intelligence on Thursday.",
+      "opinion": [
+        {
+          "who": "The Rundown AI",
+          "text": "notes the 'secret' label came from a lawmaker backing bills Nvidia opposes and that the deal predates US chip limits, but says the problems are real."
+        }
+      ],
+      "claude": "Mellanox networking lets many weaker chips act as one, which is how labs like DeepSeek get around export limits. The lesson is that interconnects matter as much as chips, and export rules focused on chips alone miss that.",
+      "src": [
+        {
+          "t": "The Rundown AI: Nvidia's murky 'secret' deal with China",
+          "u": "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment"
+        },
+        {
+          "t": "CBS News: Nvidia's secret agreement with China",
+          "u": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+        },
+        {
+          "t": "Quartz: Nvidia board sued over Huang reinstatement",
+          "u": "https://qz.com/nvidia-board-sued-jensen-huang-reinstatement-probe-120726"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "Bitcoin Treasuries: Strategy bought 500 bitcoin but needed 8,100 to keep up with its own share issuance",
+      "fact": "Strategy bought 500 BTC for $24.1 million at about $48,270 each, reaching 853,000 BTC, while raising $319.7 million by selling 4.37 million new shares. Bitcoin per diluted share fell 0.88%. Smarter Web sold 805 BTC to repay its Coinbase loan in full, and Strive became the second-largest public holder.",
+      "opinion": [
+        {
+          "who": "Bitcoin Treasuries",
+          "text": "argues the number that matters for shareholders is bitcoin per diluted share, not total coins, and that most of Strategy's new money did not go into bitcoin."
+        }
+      ],
+      "claude": "Treasury companies sold themselves as a leveraged bet on hard money, but they are financed with ever more paper; when the stock trades near its bitcoin value, issuing shares dilutes holders instead of adding coins. Defenders reply that cash reserves keep them from forced selling, as Smarter Web's debt repayment shows.",
+      "src": [
+        {
+          "t": "Bitcoin Treasuries: Strategy Bought 500 Bitcoin. It Needed 8,100 to Offset Dilution",
+          "u": "https://newsletter.bitcointreasuries.net/p/strive-bought-758-bitcoin-its-stock-still-fell-31"
+        },
+        {
+          "t": "BitcoinTreasuries.net: Strategy buys 500 bitcoin",
+          "u": "https://bitcointreasuries.net/news/strategy-buys-500-bitcoin-amid-quantum-computing-fears"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "133",
+    "text": "States, including China, France, Brazil and South Africa, that signed a Red Cross-backed pledge in Jordan to uphold the rules of war; the US, Russia and Israel did not (International Intrigue)."
+  },
+  "podcast": {
+    "show": "All-In",
+    "episode": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy (5 Dec)",
+    "why": "The VC hosts on Huang's hearings, Nvidia's sell-off and whether AI really threatens cryptography; a VC perspective.",
+    "url": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy"
+  },
+  "thread": {
+    "slug": "ai-encryption",
+    "title": "AI and encryption",
+    "text": "NATO's Rutte warns the alliance's encryption could be broken sooner than expected, as hacks hit the US State Department, Australia Post and Greece's tax portal."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship: A shared interest in survival (8 Dec)",
+      "u": "https://semafor.com/s/65urjshqnr"
+    },
+    {
+      "t": "Semafor Flagship: Cost and complication (8 Dec, Asia edition)",
+      "u": "https://semafor.com/s/3o3yy9egl9"
+    },
+    {
+      "t": "International Intrigue: Ore or nothing",
+      "u": "https://archives.internationalintrigue.io/p/f-8981"
+    },
+    {
+      "t": "The Rundown AI: Real-time AI avatar has a Shaq-sized moment",
+      "u": "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment"
+    },
+    {
+      "t": "Bitcoin Treasuries: The Treasury Scorecard",
+      "u": "https://newsletter.bitcointreasuries.net/p/strive-bought-758-bitcoin-its-stock-still-fell-31"
+    },
+    {
+      "t": "Washington Post: Tesla and SpaceX end merger talks",
+      "u": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
+    },
+    {
+      "t": "ZDFheute: Wahl des Ministerpräsidenten in Sachsen-Anhalt",
+      "u": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html"
+    }
+  ],
+  "pdf": "daily/2026-12-08.pdf"
+}
