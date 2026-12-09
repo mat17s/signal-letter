@@ -1,65 +1,66 @@
 {
-  "asOf": "2026-12-08T11:08:00Z",
+  "asOf": "2026-12-09T11:08:00Z",
   "intraday": true,
+  "label": "Wed 9 Dec, 12:08 · intraday",
   "items": [
     {
       "ccy": "pts",
-      "d1": -1.02,
+      "d1": 0.48,
       "key": "SPX",
       "name": "S&P 500",
-      "price": 7222.54,
-      "w1": -1.02
+      "price": 7257.08,
+      "w1": -0.55
     },
     {
       "ccy": "pts",
-      "d1": -1.49,
+      "d1": 0.84,
       "key": "NDQ",
       "name": "Nasdaq",
-      "price": 23826.03,
-      "w1": -1.49
+      "price": 24026.1,
+      "w1": -0.66
     },
     {
       "ccy": "pts",
-      "d1": -0.67,
+      "d1": 0.63,
       "key": "DJI",
       "name": "Dow Jones",
-      "price": 50420.61,
-      "w1": -0.67
+      "price": 50738.8,
+      "w1": -0.04
     },
     {
       "ccy": "pts",
-      "d1": 0.01,
+      "d1": 0.28,
       "key": "SMI",
       "name": "SMI",
-      "price": 15145.54,
-      "w1": -0.2
+      "price": 15171.26,
+      "w1": -0.03
     },
     {
       "ccy": "USD",
-      "d1": -0.02,
+      "d1": 1.75,
       "key": "BTC",
       "name": "Bitcoin",
-      "price": 47647,
-      "w1": -19.99
+      "price": 48556,
+      "w1": -18.58
     },
     {
       "ccy": "USD",
-      "d1": 0.55,
+      "d1": 0.19,
       "key": "XAU",
       "name": "Gold",
-      "price": 3805.6,
-      "w1": 0.59
+      "price": 3804.3,
+      "w1": 0.56
     },
     {
       "ccy": "USD",
-      "d1": 0.82,
+      "d1": -2.99,
       "key": "BRENT",
       "name": "Brent",
-      "price": 90.63,
-      "w1": -1.09
+      "price": 88.04,
+      "w1": -3.92
     },
     {
-      "d1bp": -2,
+      "d1bp": 0,
       "key": "US10Y",
       "name": "US 10-year",
       "price": 5,
@@ -71,17 +72,16 @@
       "d1": 0.34,
       "key": "EURCHF",
       "name": "EUR/CHF",
-      "price": 0.9268,
-      "w1": 0.5
+      "price": 0.9297,
+      "w1": 0.82
     },
     {
       "ccy": "",
-      "d1": 0.05,
+      "d1": 0.38,
       "key": "USDCHF",
       "name": "USD/CHF",
-      "price": 0.854,
-      "w1": 0.13
+      "price": 0.8556,
+      "w1": 0.32
     }
-  ],
-  "label": "Tue 8 Dec, 12:08 · intraday"
+  ]
 }

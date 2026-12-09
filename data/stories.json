@@ -145,12 +145,16 @@
         "date": "2026-11-29",
         "text": "No new ticket news this week; the United Federal Assembly elects Parmelin's successor on 9 December.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-09",
+        "text": "Marco Chiesa (SVP, TI) elected in the third ballot with 132 votes; Aeschi got 78; departments to be assigned this week."
       }
     ],
     "region": "Switzerland",
     "status": "active",
     "title": "Bundesrat: Parmelin's successor",
-    "updated": "2026-11-29",
+    "updated": "2026-12-09",
     "id": "bundesrat"
   },
   {

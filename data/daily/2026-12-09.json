@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-09",
+  "label": "Wednesday, 9 December 2026",
+  "btc": {},
+  "glance": {
+    "top": [
+      "Israel's Knesset votes Thursday on Gadi Eisenkot's government, ending the Netanyahu era.",
+      "Marco Chiesa (SVP, Ticino) elected to the Federal Council in the third ballot.",
+      "AfD's Ulrich Siegmund elected Saxony-Anhalt premier, the party's first state leadership.",
+      "Fed expected to raise rates tonight as a Trump aide demands a cut.",
+      "US charges ex-Megaspeed executive over Nvidia chip diversion to China.",
+      "Anthropic bans use of Claude to develop attacks on widely used cryptography."
+    ],
+    "markets": "SMI +0.3% at midday, S&P 500 +0.5% at Tuesday's close, EUR/CHF 0.930 (+0.3%)."
+  },
+  "top": [
+    {
+      "title": "Israel's parliament votes on Thursday on Gadi Eisenkot's government, which would end the Netanyahu era",
+      "why": "A new prime minister in Israel changes the politics of the Gaza, Iran and Lebanon fronts.",
+      "fact": "The Knesset has scheduled a confidence vote and swearing-in for Thursday on a government led by former army chief Gadi Eisenkot. His path opened after a deal with the ultra-Orthodox party United Torah Judaism, which gives his patchwork coalition the numbers it needs. If the vote passes, Eisenkot becomes Israel's 15th prime minister and Benjamin Netanyahu moves to the opposition.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "cautions that the coalition still has to survive the vote, so Netanyahu is not packing his things just yet."
+        }
+      ],
+      "claude": "A coalition held together by an ultra-Orthodox party will be tested quickly on the military draft question, the same issue that weakened the last government.",
+      "src": [
+        {
+          "t": "JTA: Eisenkot likely to be sworn in as Prime Minister Thursday following deal with UTJ",
+          "u": "https://www.jta.org/2026/12/09/israel/eisenkot-likely-to-be-sworn-in-as-prime-minister-thursday-following-deal-with-utj"
+        },
+        {
+          "t": "Al Jazeera: Israel's Knesset to hold confidence vote on new Eisenkot government",
+          "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+        },
+        {
+          "t": "NBC News: Eisenkot strikes deal with ultra-Orthodox party",
+          "u": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646"
+        }
+      ]
+    },
+    {
+      "title": "Marco Chiesa wins Guy Parmelin's Federal Council seat, beating the SVP's Thomas Aeschi in the third ballot",
+      "why": "Ticino now holds two of the seven seats, and French-speaking Switzerland will have only one.",
+      "fact": "The Federal Assembly elected SVP councillor of states Marco Chiesa from Ticino to the Federal Council with 132 votes in the third ballot (absolute majority 123); Thomas Aeschi got 78 and Céline Amaudruz 34. The Greens withdrew Delphine Klopfenstein Broggini after the first round. With Ignazio Cassis, Ticino now has two federal councillors, and French-speaking Switzerland will have only one from 2027. Who takes Parmelin's Economics Department will be decided later this week.",
+      "opinion": [
+        {
+          "who": "Swiss commentators (via watson)",
+          "text": "speculate that Ticino's double seat could make Cassis's position vulnerable before the 2027 elections."
+        }
+      ],
+      "claude": "Aeschi lost again as the official ticket partner, which shows that parliament still picks the SVP candidate it finds easier to work with.",
+      "src": [
+        {
+          "t": "watson: Marco Chiesa ist neuer Bundesrat (live ticker)",
+          "u": "https://www.watson.ch/schweiz/liveticker/166376628-marco-chiesa-ist-neuer-bundesrat-der-liveticker-zur-bundesratswahl"
+        },
+        {
+          "t": "20 Minuten: Marco Chiesa ist neuer Bundesrat, Tessiner folgt auf Guy Parmelin",
+          "u": "https://www.20min.ch/story/marco-chiesa-ist-neuer-bundesrat-tessiner-folgt-auf-guy-parmelin-103682135"
+        },
+        {
+          "t": "admin.ch: Bundesratswahlen 9. Dezember 2026",
+          "u": "https://www.admin.ch/de/bundesratswahlen-9-dezember-2026"
+        }
+      ]
+    },
+    {
+      "title": "The AfD's Ulrich Siegmund becomes premier of Saxony-Anhalt, the first far-right state leader since the Nazi era",
+      "why": "Germany's 'firewall' against the AfD has broken at state level, a blow to Chancellor Merz.",
+      "fact": "The Saxony-Anhalt parliament elected the 36-year-old AfD politician Ulrich Siegmund as premier on Tuesday in a secret ballot, with five more votes than his own party holds. It is the first time a hard-right party leads a German state since the Second World War.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "calls it a watershed for the establishment parties and a direct blow to Merz, who promised to shrink the AfD by listening to voters' concerns."
+        }
+      ],
+      "claude": "The five extra votes matter more than the headline: they show that some deputies from other parties now break the firewall when the ballot is secret.",
+      "src": [
+        {
+          "t": "DW: Who is Ulrich Siegmund, Germany's first AfD premier?",
+          "u": "https://www.dw.com/en/who-is-ulrich-siegmund-germanys-first-afd-premier/a-80164823"
+        },
+        {
+          "t": "Semafor Flagship: Lisnard shakes up French politics",
+          "u": "https://semafor.com/s/fwl3chkha1"
+        },
+        {
+          "t": "International Intrigue: Stealth-esteem",
+          "u": "https://archives.internationalintrigue.io/p/fr-2a07"
+        }
+      ]
+    },
+    {
+      "title": "The Fed is expected to raise rates tonight, while a Trump aide emails governors demanding a cut",
+      "why": "Fed independence and the path of rates drive bonds, the dollar and the franc.",
+      "fact": "Markets price a quarter-point hike at the Fed's decision this evening (20:00 Zurich time) with odds above 95%. CNBC reported that an aide to President Trump emailed Fed board members over the weekend demanding a rate cut, and Trump has attacked the expected hike in public. Markets project that the Fed, the ECB, the Bank of Japan and the Bank of England will keep rates above current levels until at least 2029.",
+      "opinion": [
+        {
+          "who": "Semafor Flagship",
+          "text": "argues the political pressure, not the hike itself, is what investors are watching."
+        }
+      ],
+      "claude": "A hike under open White House pressure would be the clearest signal yet that Kevin Warsh's Fed will not be told what to do.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Fed under political pressure",
+          "u": "https://semafor.com/s/fwl3chkha1"
+        },
+        {
+          "t": "investingLive: Trump wants a giant Fed rate cut, but markets see 95%-plus odds of a hike",
+          "u": "https://investinglive.com/central-banks/trump-wants-a-giant-fed-rate-cut-but-markets-see-95-plus-odds-of-a-hike-this-week/"
+        },
+        {
+          "t": "ADN/AP: Trump lashes out at Federal Reserve over interest rate hike expected this week",
+          "u": "https://www.adn.com/nation-world/2026/12/06/trump-lashes-out-at-federal-reserve-over-interest-rate-hike-expected-this-week/"
+        }
+      ]
+    },
+    {
+      "title": "US prosecutors charge a former Megaspeed executive over Nvidia chips diverted to China",
+      "why": "The case brings the smuggling scandal closer to Nvidia just before Huang's classified hearing.",
+      "fact": "The Justice Department unsealed a superseding indictment charging three people, including former Megaspeed executive Sam Shao, with conspiring to divert US technology, including advanced Nvidia AI chips, to China via the Singapore-based firm. The New York Times reported that several Megaspeed executives were in contact with China's main intelligence agency. Officials say Nvidia itself is not under investigation; Jensen Huang faces a classified House hearing on Thursday, and Nvidia must file its delayed quarterly report today.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "says the timing is awkward for Huang and for the White House, which backed his return on the premise he had done nothing wrong."
+        }
+      ],
+      "src": [
+        {
+          "t": "US Department of Justice: Three defendants charged in superseding indictment",
+          "u": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "t": "Semafor Flagship: US charges Chinese executive in chip plot",
+          "u": "https://semafor.com/s/8aounaj1hm"
+        },
+        {
+          "t": "Semafor Flagship: Nvidia scrambles to file update",
+          "u": "https://semafor.com/s/fwl3chkha1"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic bans the use of Claude to develop attacks on widely used cryptography",
+      "why": "AI labs are starting to treat codebreaking as a hazard on the level of bioweapons.",
+      "fact": "Anthropic changed its usage rules to forbid using its models to research or develop new methods of breaking widely used cryptography, amid a wave of AI-assisted cyberattacks. Separately, the NSA said it is working with leading US AI firms, and the Washington Post reported that the CIA shares intelligence with them to help them outcompete Chinese rivals. Cybersecurity firms report breaches up 30% to 100% in a year.",
+      "opinion": [
+        {
+          "who": "A Palo Alto Networks executive (via Semafor)",
+          "text": "says the usual ebb and flow of cyber threats has stopped: 'It's not really ebbing.'"
+        }
+      ],
+      "claude": "A usage ban binds honest customers, not attackers with their own or open models; its real value is as a signal to governments that the risk is now taken seriously.",
+      "src": [
+        {
+          "t": "Bloomberg: Anthropic bans its Claude AI from attempts to break cryptography",
+          "u": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography"
+        },
+        {
+          "t": "The Block: Anthropic bans use of Claude to develop new ways to break cryptography",
+          "u": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+        },
+        {
+          "t": "Semafor Flagship: Claude's codebreaking safeguards",
+          "u": "https://semafor.com/s/fwl3chkha1"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "International Intrigue: what China showed at its Zhuhai air show, and why scale is the message",
+      "fact": "At Airshow China in Zhuhai, Beijing unveiled a new high-thrust military turbofan engine, three anti-submarine platforms for its navy, and jet-powered one-way attack drones similar to Iran's Shaheds; the maker AVIC says it eyes production of up to 100,000 a year. Russia displayed an export version of its Garpiya attack drone, which Western intelligence says runs on Chinese engines. COMAC announced deals for 210 C919 airliners, mostly with domestic buyers.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "reads the show as a pitch of sheer industrial scale, and Russia's drone on the tarmac as a sign that Beijing is dropping its plausible deniability."
+        }
+      ],
+      "claude": "Announced capacity is not delivered capacity, and the fighters flying at the show still used older engines; the engine and drone claims are targets, not yet facts on the ground.",
+      "src": [
+        {
+          "t": "International Intrigue: Stealth-esteem",
+          "u": "https://archives.internationalintrigue.io/p/fr-2a07"
+        },
+        {
+          "t": "Semafor Flagship: China air show signals aerospace struggles",
+          "u": "https://semafor.com/s/8aounaj1hm"
+        }
+      ]
+    },
+    "ai": {
+      "title": "The Rundown AI: Microsoft asks Congress for a government 'stop button' on frontier AI",
+      "fact": "Microsoft President Brad Smith published a post and a 65-page white paper urging a federal AI safety law by mid-2027, under which only the top models face federal tests and the government gets explicit authority to halt or delay a release judged too dangerous. He wrote that AI agents now give lone attackers cyber capabilities that only nation-states had two years ago.",
+      "opinion": [
+        {
+          "who": "The Rundown AI",
+          "text": "notes the plan sits closer to Anthropic's Dario Amodei than to the White House, which has so far resisted new AI rules."
+        }
+      ],
+      "claude": "As a large investor in both OpenAI and Anthropic, Microsoft would gain from rules that only big, well-funded labs can meet. The idea of a stop button is sound; the test is whether the threshold is set by measured risk or by company size.",
+      "src": [
+        {
+          "t": "Microsoft On the Issues: AI safety can't wait",
+          "u": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "t": "The Rundown AI: Microsoft lobbies Washington for a stop button on AI",
+          "u": "https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "Doomberg: how Democrats quietly let America's permitting reform through, and what it means for energy",
+      "fact": "The US House passed the permitting reform bill BAAJA unchanged from the Senate in the lame-duck session, after the key procedural rule passed 213–210 with some Democrats abstaining or crossing over; the final vote was 249 to 176, according to Doomberg.",
+      "opinion": [
+        {
+          "who": "Doomberg",
+          "text": "argues the Democratic leadership has, despite its climate rhetoric, chosen to speed up America's energy boom, and that cutting permitting hurdles will reshape global energy flows for the better."
+        }
+      ],
+      "claude": "Removing state obstacles to building is the Austrian case in its purest form. The counter-argument: faster permits help most where prices are high, and with Brent near 88 dollars and shale firms disciplined by investors, more permits do not automatically mean more barrels.",
+      "src": [
+        {
+          "t": "Doomberg: Bipartisan Abundance",
+          "u": "https://newsletter.doomberg.com/p/bipartisan-abundance"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "160,000",
+    "text": "New troops Congo plans to recruit over four years to double its army, at a cost of about $16 billion, roughly a fifth of next year's budget (Reuters, via International Intrigue)."
+  },
+  "podcast": {
+    "show": "Zeteo with Mehdi Hasan",
+    "episode": "John Mearsheimer on Middle East politics (recorded 3 Dec)",
+    "why": "A realist reading of Israel and the region, timely as Israel changes prime minister; an excerpt is free, the full part is paywalled.",
+    "url": "https://mearsheimer.substack.com/p/talking-middle-east-politics-with"
+  },
+  "thread": {
+    "slug": "bundesrat",
+    "title": "Bundesrat: Parmelin's successor",
+    "text": "Marco Chiesa (SVP, TI) elected in the third ballot with 132 votes; Aeschi loses again; departments to be assigned this week."
+  },
+  "pdf": "daily/2026-12-09.pdf"
+}
