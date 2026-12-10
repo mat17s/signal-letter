@@ -200,12 +200,16 @@
       {
         "date": "2026-12-05",
         "text": "November payrolls fell by 6,000 with 78,000 jobs revised away, while wages rose 3.0%, below inflation, complicating the expected December hike."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "The Fed hiked 12–0 and projects two more hikes in 2027; November CPI held at 3.7% with core up to 2.9%."
       }
     ],
     "region": "USA",
     "status": "active",
     "title": "Fed, rates and the bond market",
-    "updated": "2026-12-05",
+    "updated": "2026-12-10",
     "id": "fed-rates"
   },
   {

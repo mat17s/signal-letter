@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-10",
+  "label": "Thursday, 10 December 2026",
+  "btc": {},
+  "glance": {
+    "top": [
+      "Fed raises rates 12–0 and signals two more hikes; US inflation holds at 3.7%.",
+      "Knesset votes tonight on Gadi Eisenkot's minority government; a narrow win is expected.",
+      "Federal Council allocates departments; Marco Chiesa reportedly avoids the asylum ministry.",
+      "Cyberattacks hit Taiwan's banks and LG Energy's 15 battery plants worldwide.",
+      "Cannes mayor Lisnard ties or beats Le Pen in new French runoff polls.",
+      "Nvidia admits widening probes and expects 'material' fines as Huang testifies again."
+    ],
+    "markets": "SMI flat at midday, S&P 500 flat at Wednesday's close after the Fed hike, EUR/CHF 0.929 (+0.3%)."
+  },
+  "top": [
+    {
+      "title": "The Fed raises rates unanimously and signals two more hikes in 2027, as US inflation holds at 3.7%",
+      "why": "Higher US rates for longer pull money toward the dollar and keep pressure on bonds, stocks and the franc.",
+      "fact": "The Federal Reserve voted 12–0 on Wednesday to raise its policy rate by a quarter point, and its new projections show two more hikes next year, despite open pressure from the White House for a cut. Thursday's November consumer price data showed prices down 0.1% on the month, mainly because gasoline fell almost 9%, but annual inflation stayed at 3.7% and core inflation rose to 2.9%. US stocks wobbled after the decision but closed little changed.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "says the real headline is that Trump's hand-picked chair, Kevin Warsh, ignored the White House, and expects money to keep chasing higher US yields while dollar-pegged central banks hike in lockstep."
+        }
+      ],
+      "claude": "A monthly fall driven by petrol is not the same as inflation being beaten: with core prices rising again, the Fed's two extra hikes look more likely than the cut the White House wants.",
+      "src": [
+        {
+          "t": "Semafor Flagship: US Fed hikes rates",
+          "u": "https://semafor.com/s/5nsvg4jcv7"
+        },
+        {
+          "t": "Reuters: Fed poised to unveil rate hike, updated projections",
+          "u": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/"
+        },
+        {
+          "t": "CBS News: U.S. inflation eased in November as energy costs drop",
+          "u": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+        },
+        {
+          "t": "Morningstar: November CPI report shows inflation at a 3.7% annual rate",
+          "u": "https://www.morningstar.com/economy/november-cpi-report-shows-inflation-37-annual-rate"
+        }
+      ]
+    },
+    {
+      "title": "Israel's Knesset votes tonight on Gadi Eisenkot's government, which would remove Netanyahu",
+      "why": "A new prime minister changes Israel's approach to Gaza, Iran and Lebanon, and ends Netanyahu's long hold on power.",
+      "fact": "The Knesset opened its session at 16:30 Zurich time, with about three hours of debate before the confidence vote on Eisenkot's government. Projections give him about 59 votes against 50, enough for a minority government relying on his own bloc, the ultra-Orthodox United Torah Judaism and the Arab party Ra'am; at least one UTJ member, Eliakim Stark, is expected to vote against. The result was not yet known when this edition closed.",
+      "claude": "A government that needs both an ultra-Orthodox and an Arab party to survive will struggle on the military draft and on Gaza, so tonight's win would be the start of its tests, not the end.",
+      "src": [
+        {
+          "t": "Times of Israel: Knesset set to approve Eisenkot's coalition",
+          "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+        },
+        {
+          "t": "Al Jazeera: Israel live, Eisenkot faces confidence vote",
+          "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
+        }
+      ]
+    },
+    {
+      "title": "The Federal Council divides up its departments after Chiesa's election, with the Economics Department open",
+      "why": "Who runs the Economics and Justice departments shapes Swiss trade, EU and asylum policy before the 2027 elections.",
+      "fact": "The Federal Council could decide on Thursday who takes Guy Parmelin's Economics Department (WBF). New member Marco Chiesa said he would take any department, while Defence Minister Martin Pfister wants to keep his; one option is a swap in which Beat Jans (SP) moves from Justice to Economics and Chiesa takes Justice and asylum. Watson and CH Media report that Chiesa does not want the Justice Department, and the NZZ reports that business associations are lobbying against an SP economics minister.",
+      "opinion": [
+        {
+          "who": "Political scientist Adrian Vatter (via SRF)",
+          "text": "says an SVP-led Justice Department would move asylum policy toward SVP positions, but would also put the party on the hook if asylum numbers rise."
+        }
+      ],
+      "src": [
+        {
+          "t": "SRF: Welches Departement bekommt Marco Chiesa?",
+          "u": "https://www.srf.ch/news/schweiz/departementsverteilung-welches-departement-bekommt-marco-chiesa-eine-auslegeordnung"
+        },
+        {
+          "t": "watson: Chiesa will offenbar nicht ins Justizdepartement",
+          "u": "https://watson.ch/schweiz/bundesrat/256714843-ausgerechnet-die-asylpolitik-chiesa-will-offenbar-nicht-ins-ejpd"
+        },
+        {
+          "t": "NZZ: Die Verbände wollen Beat Jans als Wirtschaftsminister verhindern",
+          "u": "https://www.nzz.ch/wirtschaft/nach-der-bundesratswahl-ist-vor-der-departementsverteilung-und-die-wirtschaftsverbaende-wollen-verhindern-dass-beat-jans-das-wirtschaftsdepartement-uebernimmt-ld.10087465"
+        }
+      ]
+    },
+    {
+      "title": "A wave of cyberattacks hits Taiwan's banks and forces LG Energy to halt all 15 battery plants",
+      "why": "Attacks now stop factories and drain bank accounts, not just leak data, and AI tools are making them cheaper.",
+      "fact": "South Korea's LG Energy Solution, a battery supplier to Tesla and GM, shut its entire global production network after a cyberattack on Sunday and has since restarted its plants. Taiwan's banking regulator has logged 61 major cyber incidents since October, including Android trojans disguised as video apps that intercepted two-factor text codes, and is fast-tracking the end of SMS authentication.",
+      "unc": "International Intrigue reports that at least seven US states took down their unemployment insurance portals over six days because of AI-enabled hacks, and that Singapore's Changi Airport is investigating a breach of up to 1.7 million passenger records.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "argues the incidents are not one coordinated campaign but the collision of a few big structural shifts, which is why they will not fade soon."
+        }
+      ],
+      "src": [
+        {
+          "t": "International Intrigue: Cache me if you can",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-abda56aef26eaacf"
+        },
+        {
+          "t": "The Record: LG Energy cyberattack forces factory shutdowns",
+          "u": "https://therecord.media/lg-energy-cyberattack-factories"
+        },
+        {
+          "t": "Transport Topics: LG Energy resumes most battery production after cyberattack",
+          "u": "https://www.ttnews.com/articles/lg-energy-cyberattack"
+        }
+      ]
+    },
+    {
+      "title": "Cannes mayor David Lisnard draws level with Marine Le Pen in polls for France's 2027 run-off",
+      "why": "A credible centre-right rival changes the odds of a eurosceptic French president, which matters for the EU and French debt.",
+      "fact": "New Odoxa and Ipsos polls show Lisnard, a conservative newcomer, tying or beating Le Pen in a hypothetical second round, although most polls still make her the likeliest winner. Le Pen told Le Grand Continent that France has the economic means to stand up to Brussels, which she accused of hypocrisy on the rule of law, even as its deficit and debt keep growing.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "argues Lisnard shows voters can get tough borders and law and order without the soft spot for Moscow that often comes with them."
+        }
+      ],
+      "claude": "Run-off polls 16 months out are weak predictors; the signal is that Le Pen's lead is no longer taken for granted by voters or by bond markets.",
+      "src": [
+        {
+          "t": "BBC: Lisnard rises in French presidential polls",
+          "u": "https://www.bbc.com/news/articles/cr930x87qz7go"
+        },
+        {
+          "t": "Semafor Flagship: Le Pen takes aim at Brussels",
+          "u": "https://semafor.com/s/xq4vkzar9e"
+        },
+        {
+          "t": "International Intrigue: Cache me if you can",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-abda56aef26eaacf"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia discloses widening probes and expects 'material' fines, as Huang faces Congress again",
+      "why": "The world's key AI chipmaker now carries legal risk that its customers and investors have to price in.",
+      "fact": "In its delayed quarterly filing, Nvidia said several federal agencies and state authorities are investigating its board's handling of CEO Jensen Huang, and that it expects material fines over possible export-control violations. Huang, whose salary has been cut to one dollar through 2028, faces another classified congressional hearing, and Senator Richard Blumenthal said his committee could subpoena the board. Interim CEO Colette Kress was paid $20.25 million, mostly in stock, for 11 days in the job.",
+      "opinion": [
+        {
+          "who": "Semafor's Reed Albergotti",
+          "text": "writes that Huang is learning Washington has a moat too, and he has yet to escape it."
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Huang faces fresh questions",
+          "u": "https://semafor.com/s/xq4vkzar9e"
+        },
+        {
+          "t": "Semafor Flagship: Nvidia board pressures expand",
+          "u": "https://semafor.com/s/5nsvg4jcv7"
+        },
+        {
+          "t": "International Intrigue: Cache me if you can",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-abda56aef26eaacf"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Energy: oil firms made a record windfall in 2026, and analysts expect a glut in 2027",
+      "fact": "Global oil and gas companies made more than $1 trillion in cash flow this year, driven mainly by the Iran war, according to Wood Mackenzie. Rystad Energy forecasts oversupply of up to 5 million barrels a day in 2027, and JPMorgan's Natasha Kaneva expects double-digit negative returns for oil-tracking index funds. US commanders urged tanker owners to take more risk crossing Hormuz, yet more tankers are turning away.",
+      "opinion": [
+        {
+          "who": "Semafor Energy",
+          "text": "argues the industry is unlikely to repeat this year's luck, with US shale having used up its stock of half-finished wells."
+        }
+      ],
+      "claude": "A glut forecast and a half-closed Hormuz pull in opposite directions; the forecast holds only if shipping through the strait does not get worse.",
+      "src": [
+        {
+          "t": "Semafor Energy: Utilities' new reality (Major oil windfall)",
+          "u": "https://semafor.com/s/9ktsq9zepg"
+        }
+      ]
+    },
+    "ai": {
+      "title": "The Rundown AI: OpenAI publishes its own numbers on ChatGPT's water and electricity use",
+      "fact": "OpenAI published a study estimating that a typical ChatGPT query uses about as much energy as a TV running for 15 seconds, and a sesame seed's worth of water at the data centre plus about a fifth of a teaspoon at power plants. Energy per query fell by about a quarter between March and July, and water by about half, mostly through software gains. The study covers only about a quarter of OpenAI's inference capacity and leaves out training; Semafor notes that a small group of power users pushes the averages up.",
+      "opinion": [
+        {
+          "who": "The Rundown AI",
+          "text": "says that if the labs' numbers hold, the water argument against AI is misinformed or misplaced, though anger is shifting to the data centres themselves."
+        }
+      ],
+      "claude": "A self-reported, one-month snapshot that excludes training cannot settle the debate. Per-query numbers can be tiny while the total still strains a single town's water supply, and that local cost is what voters are reacting to.",
+      "src": [
+        {
+          "t": "OpenAI: How much water and electricity does AI use?",
+          "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        },
+        {
+          "t": "The Rundown AI: OpenAI tries to settle the AI water debate",
+          "u": "https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "The Bitcoin Layer: was the heavy selling before the cryptography scare informed?",
+      "fact": "Bitcoin fell by about a third in a month, to a two-year low near $41,000 in early December, before rebounding toward $50,000, as AI labs and the NSA urged a fast move to post-quantum encryption. About 10% of all bitcoin sits in old wallets whose public keys are exposed.",
+      "unc": "The Bitcoin Layer cites a New York Times report that Anthropic first found a weakness in elliptic-curve cryptography in October and that OpenAI largely replicated it in November.",
+      "opinion": [
+        {
+          "who": "The Bitcoin Layer",
+          "text": "argues the unusual, persistent selling by US-based entities in recent weeks came from players who knew the cryptography news was coming."
+        }
+      ],
+      "claude": "Insider selling is hard to prove from flow data, and an Austrian reading points elsewhere too: rising Fed rates and tight liquidity drain speculative assets first. The real test for Bitcoin is whether its developers agree on how to move exposed coins.",
+      "src": [
+        {
+          "t": "The Bitcoin Layer: After The Dust Settles",
+          "u": "https://thebitcoinlayer.substack.com/p/after-the-dust-settles"
+        },
+        {
+          "t": "International Intrigue: Cache me if you can",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-abda56aef26eaacf"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "$20.25M",
+    "text": "Pay, mostly in stock, for Colette Kress's 11 days as Nvidia's interim CEO in November (International Intrigue)."
+  },
+  "podcast": {
+    "show": "All-In",
+    "episode": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy (5 Dec)",
+    "url": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+    "why": "A venture-capital view on two of today's stories, Nvidia's trouble in Washington and whether AI can break encryption; opinion, not reporting."
+  },
+  "thread": {
+    "slug": "fed-rates",
+    "title": "Fed, rates and the bond market",
+    "text": "The Fed hiked 12–0 and projects two more hikes in 2027; November CPI held at 3.7% with core up to 2.9%."
+  },
+  "pdf": "daily/2026-12-10.pdf"
+}
