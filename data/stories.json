@@ -149,12 +149,16 @@
       {
         "date": "2026-12-09",
         "text": "Marco Chiesa (SVP, TI) elected in the third ballot with 132 votes; Aeschi got 78; departments to be assigned this week."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Chiesa takes the Economics Department (WBF); Jans stays at Justice and asylum; the others keep their departments."
       }
     ],
     "region": "Switzerland",
     "status": "active",
     "title": "Bundesrat: Parmelin's successor",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "id": "bundesrat"
   },
   {
@@ -382,12 +386,16 @@
       {
         "date": "2026-12-02",
         "text": "Eisenkot struck a deal with Bennett's party and says he is closer than ever to a government before Sunday's deadline; Trump called him."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Eisenkot won the confidence vote 58–50 on 10 December and became prime minister; Netanyahu leads the opposition."
       }
     ],
     "region": "Middle East",
     "status": "active",
     "title": "Israel: election and coalition",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "id": "israel-coalition"
   },
   {

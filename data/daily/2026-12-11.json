@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-11",
+  "label": "Friday, 11 December 2026",
+  "btc": {},
+  "glance": {
+    "top": [
+      "Gadi Eisenkot wins the Knesset vote 58–50 and replaces Netanyahu as prime minister.",
+      "Wall Street falls about 3% as sticky inflation and AI-spending fears hit tech.",
+      "Marco Chiesa takes the Economics Department; Beat Jans stays at Justice and asylum.",
+      "Putin vows to press the war and warns Europe, as Russia's economy strains.",
+      "The IEA expects 2027 oil demand well below 2025; Brent falls sharply.",
+      "Canada launches its first foreign spy service; Germany's BND helps Kyiv target Russia."
+    ],
+    "markets": "SMI −0.7% at midday, S&P 500 −2.9% on Thursday, EUR/CHF 0.928 (−0.1%)."
+  },
+  "top": [
+    {
+      "title": "Gadi Eisenkot wins the Knesset vote 58–50 and replaces Netanyahu as Israel's prime minister",
+      "why": "A new government changes Israel's tone toward Washington, Gaza and Iran, and ends Netanyahu's long hold on power.",
+      "fact": "Former army chief Gadi Eisenkot won Thursday night's confidence vote 58–50 and became Israel's prime minister, promising a 'new chapter' and to 'heal the wounds' of the previous era. In his speech he said Israel's aims in Gaza and Iran were not yet met and told friends abroad, especially in the US, 'I hear your concerns'; Trump said he 'will do a great job'. His coalition stretches from the centre-left to the ultra-Orthodox, with outside support from the Arab party Ra'am, and Netanyahu now leads the opposition.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "expects little change in Israel's foreign posture because Eisenkot and Netanyahu think alike, but says Netanyahu's absence alone may let partners revive their outreach."
+        }
+      ],
+      "claude": "58 votes is short of a majority of the 120 seats, so the government relies on abstentions and Ra'am; its first real test will be the ultra-Orthodox draft, not foreign policy.",
+      "src": [
+        {
+          "t": "Semafor Flagship: A new era in Israel",
+          "u": "https://semafor.com/s/bvkp8s7saa"
+        },
+        {
+          "t": "NBC News: Gadi Eisenkot wins key vote as Israel's new leader",
+          "u": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
+        },
+        {
+          "t": "International Intrigue: No more Mr Nice Spy",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-d26ed57b5117dc8e"
+        }
+      ]
+    },
+    {
+      "title": "Wall Street falls about 3% as sticky inflation and AI-spending fears hit tech, and the rout spreads to Asia and Europe",
+      "why": "Higher rates for longer and doubts about the AI build-out hit the same stocks that carried the market for two years.",
+      "fact": "The S&P 500 fell 2.9%, the Nasdaq 3.0% and the Dow 3.1% on Thursday, after November inflation barely cooled and a day after the Fed hiked and signalled two more increases in 2027. A Nvidia-backed developer paused construction of a major data centre over financing, and most data centres proposed in Texas reportedly have no customers yet, feeding fears that debt-funded AI spending is running ahead of demand. The selling continued in Asia and Europe on Friday, the SMI was down 0.7% at midday, and Trump blamed the Fed for the fall.",
+      "opinion": [
+        {
+          "who": "Commerzbank's chief economist",
+          "text": "wrote that hyperscalers should raise capital spending less sharply than analysts expect: 'less is more'."
+        }
+      ],
+      "claude": "Two worries now feed each other: higher rates make the AI build-out dearer to finance, and a weaker AI story makes investors less willing to fund it at those rates.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Stocks tumble on inflation fears",
+          "u": "https://semafor.com/s/bvkp8s7saa"
+        },
+        {
+          "t": "Semafor Flagship: Markets tank as AI fears spread",
+          "u": "https://semafor.com/s/eqclte6a4d"
+        }
+      ]
+    },
+    {
+      "title": "Marco Chiesa becomes economics minister, while Beat Jans stays at Justice and keeps asylum",
+      "why": "The SVP now runs the department for trade and the EU deals, while asylum stays with the SP before the 2027 elections.",
+      "fact": "The Federal Council has allocated its departments after Marco Chiesa's election: the new SVP member takes over Guy Parmelin's Federal Department of Economic Affairs, Education and Research (WBF). Beat Jans (SP) stays at the Justice and Police Department, which includes asylum, and the other members keep their departments. Business groups had lobbied against Jans moving to the Economics Department, and Chiesa had reportedly not wanted Justice.",
+      "claude": "The SVP gets a department central to tariffs and the EU package without owning asylum, which it can keep criticising.",
+      "src": [
+        {
+          "t": "admin.ch: Bundesrat hat Departementsverteilung vorgenommen",
+          "u": "https://www.admin.ch/de/newnsb/qqeYrnTfgO5w"
+        },
+        {
+          "t": "NZZ: Marco Chiesa wird Wirtschaftsminister",
+          "u": "https://www.nzz.ch/schweiz/marco-chiesa-wird-wirtschaftsminister-ld.10088883"
+        },
+        {
+          "t": "Blick: Chiesa wird Wirtschaftsminister, Jans bleibt auf Asyl sitzen",
+          "u": "https://www.blick.ch/politik/bundesrat/chiesa-wird-wirtschaftsminister-jans-bleibt-auf-asyl-sitzen/ewtj5jx"
+        }
+      ]
+    },
+    {
+      "title": "Putin uses his annual press show to vow more war and warn Europe, as Russia runs short of fuel and money",
+      "why": "The Kremlin's line sets the tone before the G20 next week, where a Trump–Putin–Zelensky meeting has been floated.",
+      "fact": "In his four-hour annual press conference, Vladimir Putin repeated claims of territorial gains, called Russia's takeover of eastern Ukraine 'inevitable', pointed to his nuclear arsenal and promised to strengthen defences in Kaliningrad against what he called European aggression. At home, much of the country faces fuel shortages, the budget is stretched, and the central bank says growth could fall to zero while inflation speeds up.",
+      "opinion": [
+        {
+          "who": "The Economist (via Semafor)",
+          "text": "writes that in trying to destroy Ukraine, Putin has gravely wounded his own country."
+        }
+      ],
+      "claude": "The economic numbers matter most if they change what Moscow will accept at the table.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Putin strikes a bellicose tone",
+          "u": "https://semafor.com/s/eqclte6a4d"
+        },
+        {
+          "t": "Al Jazeera: Putin's year in review, key takeaways",
+          "u": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+        }
+      ]
+    },
+    {
+      "title": "The IEA expects oil demand in 2027 to stay well below 2025, and Brent falls sharply",
+      "why": "Lower oil demand eases inflation, but it hurts producers and shows how war and China's shift are changing the energy system.",
+      "fact": "The International Energy Agency said global oil demand next year will remain 'well below' 2025 levels, citing war-related supply disruptions in Ukraine and the Middle East, still-high prices and long-term changes in the energy system. A research institute linked to one of China's largest energy companies forecasts that Chinese oil consumption will likely peak before 2030. Brent fell about 7.7% from the previous close to around $83 a barrel by Friday midday.",
+      "claude": "Demand falling while Hormuz is still disrupted is the unusual part: the war itself is destroying demand, which is why prices can fall even without a peace deal.",
+      "src": [
+        {
+          "t": "Semafor Flagship: IEA sees falling global oil demand",
+          "u": "https://semafor.com/s/eqclte6a4d"
+        }
+      ]
+    },
+    {
+      "title": "Canada launches its first foreign spy service as Germany's BND reportedly helps Kyiv target sites inside Russia",
+      "why": "Middle powers are building their own intelligence instead of relying on a less predictable United States.",
+      "fact": "Prime Minister Mark Carney announced a new foreign intelligence service, codenamed Arcturus, which has been operating abroad for several months inside the domestic service CSIS, a break with Canada's long ban on overseas spying. German broadcasters WDR and ARD report that Germany's BND has set up a unit that gives Ukraine coordinates of military sites inside Russia, under a new intelligence law that takes effect on 1 January. Sweden and Japan have also formed new intelligence agencies.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "argues that Carney's real reason is that Canada can no longer outsource its eyes and ears to a neighbour that has spent two years insulting it."
+        }
+      ],
+      "unc": "The BND targeting unit rests on WDR and ARD reporting and has not been confirmed by Berlin.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Canada starts spying overseas",
+          "u": "https://semafor.com/s/bvkp8s7saa"
+        },
+        {
+          "t": "International Intrigue: No more Mr Nice Spy",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-d26ed57b5117dc8e"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Business: for the first time, KKR puts more money into the Gulf than it raises there",
+      "fact": "KKR's Raj Agrawal told Semafor in Abu Dhabi that the firm now invests more in Gulf deals than it raises from the region's sovereign funds, something 'nobody would have guessed' ten years ago. This year KKR teamed up with the Kuwait Investment Authority on a $10 billion AI infrastructure venture and joined Blackstone and Brookfield in a $16 billion deal for 49% of Kuwait's oil pipeline network, even as tankers are attacked in Hormuz and Houthis strike Riyadh.",
+      "opinion": [
+        {
+          "who": "Semafor Business",
+          "text": "argues that Gulf states, long the 'greater fool' writing cheques to Wall Street, now drive harder bargains and get investments that build their own economies, even at a moment of weakness."
+        }
+      ],
+      "claude": "It is a bet that the war stays confined to shipping lanes.",
+      "src": [
+        {
+          "t": "Semafor Business: Making a list",
+          "u": "https://semafor.com/s/rakih6k58f"
+        }
+      ]
+    },
+    "ai": {
+      "title": "The Rundown AI: Claude Duet leaves preview in 150+ countries, but not in Switzerland or the EU",
+      "fact": "Anthropic moved Claude Duet, its proactive agent that watches the inbox, calendar and chats and starts tasks unprompted, out of research preview for paid plans in more than 150 countries, with iPhone, Android, Mac and web apps and a $500 weekly credit before plan limits. Most of Europe, including the EU, the UK and Switzerland, is still excluded. The same day, TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, in a profile in which early backers and former staff voice regret.",
+      "opinion": [
+        {
+          "who": "The Rundown AI",
+          "text": "likes Duet as a daily driver but finds the separate app clunky and a needless step away from Anthropic's other tools."
+        }
+      ],
+      "claude": "For a reader in Switzerland this is still news from elsewhere, while Meta and OpenAI shipped similar agents in Europe first. An agent that acts on your mail unprompted is also a prime target for this week's kind of cyberattack.",
+      "src": [
+        {
+          "t": "The Rundown AI: Anthropic's Dario Amodei is TIME's Person of the Year",
+          "u": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year"
+        },
+        {
+          "t": "Anthropic: Claude Duet waitlist lifted",
+          "u": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        },
+        {
+          "t": "TIME: Person of the Year 2026, Dario Amodei",
+          "u": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "BlingBling: is the call to regulate AI really a plan to build a moat?",
+      "fact": "On Sunday Dario Amodei called for pacing frontier AI in democracies under strong regulation, backed by chip export controls and curbs on distillation to slow China. Anthropic reported about $17 billion of revenue in the third quarter.",
+      "opinion": [
+        {
+          "who": "BlingBling",
+          "text": "argues that Anthropic has no moat, carries heavy fixed compute commitments, and that state regulation would create an artificial moat by licensing a few labs and shutting out open-weight rivals; it compares the debate to the Pope's 1487 licensing of printed books and to the US fight over encryption in the 1990s."
+        }
+      ],
+      "claude": "Regulatory capture is a real pattern, but the argument would explain any safety call by any incumbent. The test is whether the proposed rules bind Anthropic as much as its rivals.",
+      "src": [
+        {
+          "t": "BlingBling: Gefährliches Wissen",
+          "u": "https://blingbling.substack.com/p/gefahrliches-wissen"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "$30bn",
+    "text": "Annual quantum computing revenue IBM says it could reach by 2036, more than 40% of its current sales (Semafor)."
+  },
+  "podcast": {
+    "show": "Grassl & Matei",
+    "episode": "#253 Israel nach Netanjahu: Was ändert sich jetzt? (11 Dec)",
+    "url": "https://podcasters.spotify.com/pod/show/grassl--matei/episodes/Israel-nach-Netanjahu-Was-ndert-sich-jetzt---Grassl--Matei-253-e3u1d5f",
+    "why": "Released today: what Eisenkot's government means for Gaza, Iran and Israel's ties with Europe and the US, in German."
+  },
+  "thread": {
+    "slug": "bundesrat",
+    "title": "Bundesrat: Parmelin's successor",
+    "text": "Chiesa takes the Economics Department (WBF); Jans stays at Justice and asylum."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship (11 Dec, morning)",
+      "u": "https://semafor.com/s/eqclte6a4d"
+    },
+    {
+      "t": "Semafor Flagship (11 Dec, Asia edition)",
+      "u": "https://semafor.com/s/bvkp8s7saa"
+    },
+    {
+      "t": "International Intrigue",
+      "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-d26ed57b5117dc8e"
+    },
+    {
+      "t": "Semafor Business",
+      "u": "https://semafor.com/s/rakih6k58f"
+    },
+    {
+      "t": "The Rundown AI",
+      "u": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year"
+    },
+    {
+      "t": "BlingBling",
+      "u": "https://blingbling.substack.com/p/gefahrliches-wissen"
+    }
+  ],
+  "pdf": "daily/2026-12-11.pdf"
+}
