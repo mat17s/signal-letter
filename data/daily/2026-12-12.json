@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-12",
+  "label": "Saturday, 12 December 2026",
+  "btc": {},
+  "glance": {
+    "top": [
+      "Trump says Putin agreed to New Year and Orthodox Christmas truces plus a 3,404-prisoner swap.",
+      "Broadcom jumps almost 9% on Friday, but the S&P 500 still ends the week down 3.2%.",
+      "Avalanche danger reaches level 4 of 5 along the Swiss, Austrian and Bavarian Alps.",
+      "Nvidia promises Congress to limit its top Vera Rubin chips and track chips sold abroad.",
+      "Saudi Crown Prince Mohammed bin Salman cancels his trip to next week's G20 in Miami.",
+      "A cyberattack hits Bedag, the canton of Bern's IT company; Kodak restarts microfilm production."
+    ],
+    "markets": "SMI −0.3% on Friday (−2.0% on the week), S&P 500 +0.3% (−3.2% on the week), EUR/CHF 0.9305 (+0.1%)."
+  },
+  "top": [
+    {
+      "title": "Trump says Putin agreed to holiday truces in Ukraine and a swap of 3,404 prisoners, but Christmas is still disputed",
+      "why": "It would be the first pause in the fighting after almost two years of US-led talks, and a test of whether a truce can turn into talks.",
+      "fact": "After a call with Vladimir Putin on Friday, Donald Trump said Russia had agreed to ceasefires from 31 December to 2 January and from 6 to 8 January, and to an exchange of 3,404 prisoners, 1,702 from each side, agreed in Abu Dhabi weeks ago but not yet carried out. Putin's adviser Yuri Ushakov said the proposal came from Putin. Trump also asked for a pause from 24 to 26 December, when Ukraine now marks Christmas; Moscow has not agreed to it. Volodymyr Zelensky backs the truce but wants those dates included, and after a 50-minute call with Trump said he hoped to avoid having to return to war after it. The announcement came hours after a car bomb in central Kyiv killed at least four people, including a Ukrainian general.",
+      "opinion": [
+        {
+          "who": "Axios",
+          "text": "reports, citing a Ukrainian source, that the Trump–Zelensky call was 'not easy', with Trump raising his voice at times."
+        }
+      ],
+      "claude": "The dates follow Russia's calendar, not Ukraine's, and it is still unclear whether long-range strikes are covered. The prisoner swap is the part that can be checked within days.",
+      "src": [
+        {
+          "t": "Axios: Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point",
+          "u": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
+        },
+        {
+          "t": "CBS News: Trump says Putin agreed to holiday ceasefire and prisoner swap",
+          "u": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+        },
+        {
+          "t": "Kyiv Independent: Zelensky, Trump hold phone call following holiday ceasefire announcement",
+          "u": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+        }
+      ]
+    },
+    {
+      "title": "Broadcom jumps almost 9% and the Nasdaq bounces, but Wall Street still ends its worst week in months",
+      "why": "One strong AI chip outlook calmed nerves for a day, but the Fed's hike and doubts about AI financing still dominate.",
+      "fact": "Broadcom rose 8.7% on Friday after an upbeat outlook for its AI chip sales, lifting the Nasdaq 1.1% and the S&P 500 0.3%, while the Dow slipped 0.3%. Over the week the S&P 500 lost 3.2%, the Dow 3.5% and the SMI 2.0%. Oil fell again as investors saw less risk of a wider Iran war after Israel's change of government: Brent closed near $83, down 8% on the day and 9.5% on the week, which pushed Chevron down 5.5% and lifted airline stocks.",
+      "opinion": [
+        {
+          "who": "KKR's Henry McVey (via Semafor Gulf)",
+          "text": "expects US crude to average $75 to $85 in 2027 as Gulf exports recover and pipelines bypass Hormuz, leaving a global surplus."
+        }
+      ],
+      "claude": "Cheaper oil is the one piece of good news for the inflation fight that made the Fed hike, so it matters more for next week's rate debate than one chipmaker's outlook.",
+      "src": [
+        {
+          "t": "The Motley Fool: Stock Market Today, Dec. 11: Broadcom jumps nearly 9% as Nasdaq bounces",
+          "u": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        },
+        {
+          "t": "CEO Economy: S&P 500 rises 0.28% Friday but posts 3.16% weekly loss",
+          "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+        },
+        {
+          "t": "Semafor Gulf: Oil prices in Eisenkot; KKR sees oil surplus through 2027",
+          "u": "https://semafor.com/s/3zfuj3gvrs"
+        }
+      ]
+    },
+    {
+      "title": "Avalanche danger reaches level 4 of 5 along the Alps after heavy snowfall",
+      "why": "It is the first big snow weekend of the season, and level 4 means large avalanches can be triggered easily off the marked runs.",
+      "fact": "After recent snowfall, the avalanche warning services of Switzerland, Austria and Bavaria raised the danger to level 4 ('high'), the second-highest of five, for Saturday in parts of the Alps. In Switzerland the warning comes from the SLF institute in Davos.",
+      "claude": "Level 4 is rare in early December; anyone heading off-piste this weekend should check the SLF bulletin or the White Risk app before going.",
+      "src": [
+        {
+          "t": "swissinfo (Keystone-SDA): Hohe Lawinengefahr in der Schweiz, Österreich und Bayern",
+          "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia promises Congress to limit its most advanced chips and to track every chip sold abroad",
+      "why": "The world's most valuable chipmaker is giving ground to Washington as Congress writes tougher export rules for the US and its allies.",
+      "fact": "Jensen Huang told a House panel on Thursday that Nvidia would limit sales of its most advanced Vera Rubin chips 'in coordination with the US government', track all chips that go overseas, keep ownership of its processors and require non-US cloud providers to disclose their customers. Commerce Secretary Howard Lutnick is next to testify on export controls. Congress has meanwhile added the MATCH Act to the 2027 defence bill: it would require allies to match US controls on chipmaking tools within 150 days, and the Dutch government says it threatens billions of ASML's sales in China.",
+      "opinion": [
+        {
+          "who": "Semafor Technology",
+          "text": "argues that Washington is using blunt instruments on tech policy, such as a bill to make Hugging Face identify users who download Chinese open-weight models."
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Technology: Nvidia's big promises",
+          "u": "https://semafor.com/s/4d43zhxyrk"
+        },
+        {
+          "t": "Wisevoter: Congress adds MATCH Act to defense bill",
+          "u": "https://wisevoter.com/world/2026/12/09/congress-match-act-chip-export-curbs"
+        },
+        {
+          "t": "NL Times: Dutch minister in U.S. for ultimate attempt to block Match Act",
+          "u": "https://nltimes.nl/2026/12/09/dutch-minister-us-ultimate-attempt-block-match-act-restrictions-asml"
+        }
+      ]
+    },
+    {
+      "title": "Saudi Arabia's crown prince cancels his trip to next week's G20 in Miami",
+      "why": "It removes his first planned face-to-face meeting with Trump, just as Riyadh wants more US help against the Houthis.",
+      "fact": "Mohammed bin Salman has dropped plans to attend the G20 leaders' meeting in Miami next week, and cancelled stops in Italy and Greece on the way, as first reported by Al-Monitor. Saudi Arabia faces repeated Houthi attacks on infrastructure and buildings in Riyadh, including deadly strikes on King Khalid airport in October. The crown prince often skips the G20 and sends Foreign Minister Prince Faisal bin Farhan instead.",
+      "opinion": [
+        {
+          "who": "Taufiq Rahim, 2040 Advisory (via Semafor Gulf)",
+          "text": "says the crown prince's only focus now is to win, 'either on the battlefield or at the negotiating table'."
+        }
+      ],
+      "unc": "The cancellation rests on people familiar with the plans; Riyadh has not announced it.",
+      "src": [
+        {
+          "t": "Semafor Gulf: MBS to skip G20",
+          "u": "https://semafor.com/s/3zfuj3gvrs"
+        }
+      ]
+    },
+    {
+      "title": "A cyberattack hits Bern's state IT company, as firms turn back to tape and microfilm for safety",
+      "why": "The wave of cyberattacks has reached Swiss public IT, and companies are rediscovering offline storage as a last line of defence.",
+      "fact": "Bedag Informatik, the IT company owned by the canton of Bern, was hit by a cyberattack on its administrative systems on Thursday; most public services kept running. In the US, Kodak said it will resume making microfilm, a month after Fujifilm said it would raise output of magnetic tape, as organisations look for offline copies of critical data that an attack cannot reach.",
+      "claude": "Old media are not nostalgia here: data that is not connected cannot be encrypted by ransomware.",
+      "src": [
+        {
+          "t": "swissinfo (Keystone-SDA): Berner Bedag Informatik Opfer eines Cyberangriffs",
+          "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+        },
+        {
+          "t": "Semafor Technology: Artificial Flavor (Kodak microfilm)",
+          "u": "https://semafor.com/s/4d43zhxyrk"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Business: an investor who stayed out of the data-centre rush sets new terms",
+      "fact": "In Semafor's year-end views series, Sadek Wahba of I Squared Capital recalls that in October 2025 he declined to join the rush into AI data centres. This week Nscale paused construction of a large campus in West Virginia until it secures financing, despite a $45 billion offtake contract with Anthropic.",
+      "opinion": [
+        {
+          "who": "Sadek Wahba, I Squared Capital",
+          "text": "argues that a single-tenant campus built for one generation of chips fails the basic infrastructure tests, and that 'a signed customer is not a funded building'; his firm now builds smaller shared sites closer to users."
+        }
+      ],
+      "claude": "This is the lender's view of this week's sell-off: the question is no longer whether AI demand exists, but who carries the risk if it moves to another chip or another site.",
+      "src": [
+        {
+          "t": "Semafor Business: Views from the edge",
+          "u": "https://semafor.com/s/r0c33qor8z"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Simon Willison: critical holes in orjson stay unpatched, and the maintainer is not responding",
+      "fact": "Security firm Trail of Bits reported critical vulnerabilities in orjson, a widely used fast JSON library for Python, and could not get the maintainer to release a fix. Simon Willison advises anyone who parses untrusted JSON with it to remove orjson or switch to the meteorjson fork.",
+      "claude": "This is the kind of gap that AI-driven bug hunting now finds faster than volunteers can fix: one unpaid maintainer, millions of installs. Tools that can find bugs need funded people or agents that can ship the patch, or every disclosure becomes a roadmap for attackers.",
+      "src": [
+        {
+          "t": "Simon Willison: Unpatched critical vulnerabilities in orjson",
+          "u": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "Doomberg: the MATCH Act would restart the trade war, and maybe that is the point",
+      "fact": "Dutch Prime Minister Rob Jetten called the US MATCH Act 'exceptionally unwise and unnecessary'; the bill would push allies that make chipmaking tools, above all ASML, to match US export controls on China.",
+      "opinion": [
+        {
+          "who": "Doomberg",
+          "text": "argues the bill would surely reignite the US–China trade war with far-reaching side effects, and treats it as a test of its long-shot theory that US labs have cracked recursive self-improvement and Washington is now pulling up the ladder on China."
+        }
+      ],
+      "claude": "The trade-war cost is real: forcing allies to copy US rules is a state reaching across borders to pick winners. The AI theory is speculation, though; the Nvidia smuggling scandal alone explains why Congress is acting now.",
+      "src": [
+        {
+          "t": "Doomberg: MATCH Kings",
+          "u": "https://newsletter.doomberg.com/p/match-kings"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "7 million",
+    "text": "Passengers Dubai International expects in December, its busiest month since the Iran war began but still almost 20% below a year ago (Semafor Gulf)."
+  },
+  "podcast": {
+    "show": "Glenn Diesen",
+    "episode": "With John Mearsheimer: will Ukraine realise the West led it down the primrose path? (9 Dec)",
+    "url": "https://mearsheimer.substack.com/p/will-ukraine-realize-the-west-has",
+    "why": "A realist view of how Ukrainians may see the West once the war freezes, timely with the holiday truce; a contested opinion, worth hearing as one."
+  },
+  "thread": {
+    "slug": "bundesrat",
+    "title": "Bundesrat: Parmelin's successor",
+    "text": "Daniel Jositsch plans a parliamentary initiative next week to ban the party 'ticket' system in Federal Council elections."
+  },
+  "sources": [
+    {
+      "t": "Semafor Gulf (11 Dec)",
+      "u": "https://semafor.com/s/3zfuj3gvrs"
+    },
+    {
+      "t": "Semafor Technology (11 Dec)",
+      "u": "https://semafor.com/s/4d43zhxyrk"
+    },
+    {
+      "t": "Semafor Business (12 Dec)",
+      "u": "https://semafor.com/s/r0c33qor8z"
+    },
+    {
+      "t": "Doomberg",
+      "u": "https://newsletter.doomberg.com/p/match-kings"
+    },
+    {
+      "t": "Simon Willison",
+      "u": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+    },
+    {
+      "t": "swissinfo news in brief",
+      "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+    }
+  ],
+  "pdf": "daily/2026-12-12.pdf"
+}
