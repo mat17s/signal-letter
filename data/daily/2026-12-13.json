@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-13",
+  "label": "Sunday, 13 December 2026",
+  "btc": {},
+  "top": [
+    {
+      "title": "Blasts at an explosives factory near Belgrade kill at least 13 and injure more than 1,700",
+      "why": "It is one of Europe's deadliest industrial disasters in years, at a plant that supplies arms, and Belgrade has not ruled out sabotage.",
+      "fact": "A series of explosions at an explosives factory in Barič, just outside Belgrade, killed at least 11 people and injured more than 1,700, Serbian officials said, and the nearby town was evacuated. By Sunday the death toll had risen to 13, and Serbia stepped up security at its military facilities. Officials have not ruled out sabotage. Serbia has declared national mourning, and Swiss President Guy Parmelin offered Switzerland's support.",
+      "claude": "Until investigators say otherwise, the sabotage question stays open, and it matters: Serbia's arms plants supply buyers on several sides of today's wars.",
+      "src": [
+        {
+          "t": "Washington Post: Blast at explosives factory in Serbia kills at least 11, injures more than 1,700",
+          "u": "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/"
+        },
+        {
+          "t": "CBC News: Serbia increases security at military facilities as death toll rises to 13",
+          "u": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608"
+        },
+        {
+          "t": "swissinfo (Keystone-SDA): Parmelin bietet Serbien Unterstützung an",
+          "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+        }
+      ]
+    },
+    {
+      "title": "Xi Jinping flies to Miami for the G20 at Trump's Doral resort, with dinner planned for Tuesday",
+      "why": "It is the fourth Trump–Xi meeting this year, and the trade truce between the two biggest economies runs out on 10 January.",
+      "fact": "Xi left Beijing on Sunday with Foreign Minister Wang Yi, Vice Premier He Lifeng and Cai Qi, Xinhua said. The G20 leaders meet on Monday and Tuesday at Trump National Doral, and Trump will host Xi for dinner there on Tuesday evening; Xi stays in the US until Wednesday. A senior US official told reporters the White House expects no major announcements. Trump says the trade truce will be extended, but Beijing has not confirmed it, and chip export limits remain unresolved.",
+      "opinion": [
+        {
+          "who": "Ilaria Mazzocco, analyst (via Khaama Press)",
+          "text": "says that 'most of the structural issues have not been resolved'."
+        }
+      ],
+      "claude": "With the MATCH Act now in the defence bill, Trump has less to offer on chips than at earlier summits. The likely result is a tariff truce extended for a few months, and anything on technology would be the surprise.",
+      "src": [
+        {
+          "t": "Khaama Press: Xi Jinping heads to G20 summit in Miami at Trump's invite",
+          "u": "https://www.khaama.com/xi-jinping-g20-summit-miami/"
+        },
+        {
+          "t": "Euronews: Latest news bulletin, 13 December (G20 preparations in Miami)",
+          "u": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening"
+        }
+      ]
+    },
+    {
+      "title": "Belgium's government falls as the king accepts Bart De Wever's resignation over the budget",
+      "why": "One of the EU's most indebted countries now has no government able to cut its deficit, just as defence costs rise.",
+      "fact": "Prime Minister Bart De Wever resigned on Saturday after another round of budget talks broke down, and King Philippe, who had rejected an earlier offer to quit and given him until year-end, accepted it this time. The government stays on as caretaker. The coalition could not agree how to cut €10 billion from the deficit by 2029; the European Commission expects Belgian debt to reach about 110% of GDP this year. It is not yet clear whether new elections will follow; forming De Wever's coalition took seven months.",
+      "claude": "Belgium joins France on the list of eurozone countries where politics, not markets, is blocking budget repair. That makes the EU's debt rules and higher defence spending even harder to square.",
+      "src": [
+        {
+          "t": "Euronews: Belgian government collapses as king accepts PM Bart De Wever's resignation",
+          "u": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
+        },
+        {
+          "t": "Al Jazeera: Belgian government collapses as king accepts prime minister's resignation",
+          "u": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+        }
+      ]
+    },
+    {
+      "title": "France's Greens back Jean-Luc Mélenchon for president, raising the odds of a Le Pen–Mélenchon run-off",
+      "why": "The left now has one strong candidate four months before the vote, which squeezes the centre further.",
+      "fact": "About 67% of Green party members approved a pact with Mélenchon's France Unbowed: Green leader Marine Tondelier, polling at 1–2%, withdraws from the race, the Greens get 95 constituencies at the next legislative election and ministers in a France Unbowed government. Polls have Marine Le Pen ahead with Mélenchon narrowly second. Mélenchon, 75, said 'a path to possible victory has opened up'; the deal is a blow to the centre-left candidate Raphaël Glucksmann.",
+      "claude": "A run-off between the hard left and the far right is the outcome French bond investors fear most, because both promise more spending. Last week centre-right Lisnard tied Le Pen in run-off polls; the left's unity makes it harder for him to reach the second round.",
+      "src": [
+        {
+          "t": "Euronews: French Greens back hard-left Mélenchon in presidential race",
+          "u": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race"
+        },
+        {
+          "t": "WSOC TV (AP): France's Green party backs Jean-Luc Mélenchon in presidential election",
+          "u": "https://www.wsoctv.com/news/world/frances-greens-back/XG2UWJYZRU7LVJXM5JXEA2NPOE/"
+        }
+      ]
+    },
+    {
+      "title": "Swiss public transport switches to its new timetable today, with a weekend night train to Chur and higher fares",
+      "why": "It changes everyday trips for millions, and ticket prices rise at the same time.",
+      "fact": "The new timetable starts on Sunday 13 December. Thurbo's S3 now runs hourly from Weinfelden via St. Gallen to Bregenz, a new weekend night train links Zurich and Chur, and new-generation night trains serve Zurich–Amsterdam. The daily train from Zurich to the south now ends in Bologna, and a planned second Zurich–Venice link was dropped; TGVs between Lausanne/Geneva and Paris return from April 2027. Tickets also get more expensive with the change.",
+      "src": [
+        {
+          "t": "blue News: Here's what's changing with the SBB schedule change on December 13",
+          "u": "https://www.bluewin.ch/en/news/switzerland/here-s-what-s-changing-with-the-sbb-schedule-change-on-december-13-li.3696935"
+        },
+        {
+          "t": "swissinfo (Keystone-SDA): Das ändert sich mit dem neuen ÖV-Fahrplan am 13. Dezember",
+          "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+        }
+      ]
+    },
+    {
+      "title": "After the Fed's hike, part of the US yield curve inverts for the first time in two years",
+      "why": "Bond investors are betting that the Fed will have to reverse course, the opposite of its own forecast.",
+      "fact": "The Fed raised its rate by a quarter point to 4.00–4.25% on Wednesday in a unanimous vote, and its median official now sees rates at 4.6% at the end of 2027, implying two more hikes. The US 10-year yield still fell 14 basis points over the week to about 4.88%. On Friday the 5-year Treasury yield closed just below the 2-year, the first such inversion in about two years, and the Fed said it would start adding cash back into the banking system.",
+      "opinion": [
+        {
+          "who": "James Lavish, The Informationist",
+          "text": "argues that bond investors are telling the Fed it is making a policy error by hiking into weakening data."
+        }
+      ],
+      "src": [
+        {
+          "t": "The Informationist: Is the Fed hiking into a recession?",
+          "u": "https://www.jameslavish.com/p/is-the-fed-hiking-into-a-recession"
+        },
+        {
+          "t": "The Weekly Signal W50: Money & Macro (Fed decision and yields)",
+          "u": "https://mat17s.github.io/signal-letter/"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "NZZ am Sonntag: the SVP plans to use the Economics ministry for its own priorities",
+      "fact": "SVP president Marcel Dettling told the NZZ am Sonntag he is pleased the Economics department (WBF) stays in SVP hands after Marco Chiesa took it over. He said immigration, asylum and sound public finances remain the party's top priorities.",
+      "claude": "The WBF runs trade policy and the EU file, including the bilateral package. With an SVP minister there, the Federal Council's main negotiator on the EU deal belongs to the party that fights it, which is the real story behind Dettling's satisfaction.",
+      "src": [
+        {
+          "t": "swissinfo (Keystone-SDA, citing NZZ am Sonntag): SVP-Präsident erfreut über Wirtschaftsdepartement in SVP-Hand",
+          "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Simon Willison: OpenAI's GPT-6.3 Astra is 'a really good one', and the 3x usage boost matters most",
+      "fact": "OpenAI released GPT-6.3 Astra, likely its last flagship model of 2026. It takes audio directly in the API, adds a video understanding tool and a 'persistent reasoning' mode that can work towards a goal for up to 24 hours. OpenAI says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at about a tenth of Fable's cost per task, while Artificial Analysis still puts Fable 5.2 one point ahead. ChatGPT paid plans get three times the usage.",
+      "opinion": [
+        {
+          "who": "Simon Willison",
+          "text": "calls the usage increase 'a really big deal' and found the model strong in his own tests, apart from a drawing glitch."
+        }
+      ],
+      "claude": "The race at the top is now about cost per task, not raw scores: a one-point lead that needs many more tokens is a weak lead. For users, cheaper and longer-running agents matter more than another benchmark win, and the 24-hour reasoning mode is the feature to watch.",
+      "src": [
+        {
+          "t": "Simon Willison: GPT-6.3 Astra",
+          "u": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "The Informationist: the Fed hikes with one hand and adds cash with the other",
+      "fact": "Two days after raising rates, the Fed said on Friday it would start adding cash to the banking system again, while Washington faces a funding deadline and a new debt-ceiling fight. November home sales came in at 3.49 million against 3.65 million expected.",
+      "opinion": [
+        {
+          "who": "James Lavish, The Informationist",
+          "text": "argues the Fed is fixated on inflation, a lagging indicator, and that adding liquidity right after a hike shows it is trapped between fighting prices and keeping a heavily indebted system funded."
+        }
+      ],
+      "claude": "The cash injection is mostly technical plumbing to keep money markets calm, not a quiet pivot. But Lavish's broader point holds up: with inflation at 3.7% and real wages falling, either the hikes stop soon or something in credit gives way first.",
+      "src": [
+        {
+          "t": "The Informationist: Is the Fed hiking into a recession?",
+          "u": "https://www.jameslavish.com/p/is-the-fed-hiking-into-a-recession"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "67%",
+    "text": "Share of French Green party members who voted to back Jean-Luc Mélenchon for president in 2027 (Euronews)."
+  },
+  "podcast": {
+    "show": "The Spectator: Americano",
+    "episode": "Freddy Gray debates John Mearsheimer on the Ukraine war (8 Dec)",
+    "url": "https://mearsheimer.substack.com/p/debating-the-ukraine-war",
+    "why": "A real debate rather than an interview: a European host pushes back on Mearsheimer's realist view, as the holiday truce is tested."
+  },
+  "thread": {
+    "slug": "us-tariffs",
+    "title": "US tariffs on China, Japan, India and the EU",
+    "text": "Xi left for the G20 in Miami on Sunday; Trump hosts him for dinner on Tuesday, and the trade truce expires on 10 January."
+  },
+  "glance": {
+    "top": [
+      "Explosions at a factory near Belgrade kill at least 13 and injure 1,700+.",
+      "Xi flies to Miami for the G20; dinner with Trump on Tuesday.",
+      "Belgium's government falls as the king accepts De Wever's resignation.",
+      "French Greens back Mélenchon, who now runs second to Le Pen.",
+      "Switzerland's new transport timetable starts today, with higher fares.",
+      "Part of the US yield curve inverts after the Fed's latest hike."
+    ],
+    "markets": "Friday close: SMI −0.3% (−2.0% on the week), S&P 500 +0.3% (−3.2% on the week), EUR/CHF 0.9305 (+0.1%)."
+  },
+  "sources": [
+    {
+      "t": "The Informationist",
+      "u": "https://www.jameslavish.com/p/is-the-fed-hiking-into-a-recession"
+    },
+    {
+      "t": "Simon Willison",
+      "u": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+      "t": "swissinfo news in brief",
+      "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+    },
+    {
+      "t": "Euronews",
+      "u": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race"
+    },
+    {
+      "t": "Khaama Press",
+      "u": "https://www.khaama.com/xi-jinping-g20-summit-miami/"
+    }
+  ],
+  "pdf": "daily/2026-12-13.pdf"
+}

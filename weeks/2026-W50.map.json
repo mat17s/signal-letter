@@ -1,0 +1,75 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "head": "Fed hikes, more to come",
+   "place": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "to": "money-fed"
+  },
+  {
+   "n": 2,
+   "head": "Wall Street's worst week in months",
+   "place": "New York",
+   "lat": 40.71,
+   "lon": -74.01,
+   "to": "money-markets"
+  },
+  {
+   "n": 3,
+   "head": "Eisenkot replaces Netanyahu",
+   "place": "Jerusalem",
+   "lat": 31.77,
+   "lon": 35.21,
+   "to": "geo-israel"
+  },
+  {
+   "n": 4,
+   "head": "Holiday truces in Ukraine",
+   "place": "Kyiv",
+   "lat": 50.45,
+   "lon": 30.52,
+   "to": "geo-ukraine"
+  },
+  {
+   "n": 5,
+   "head": "AI hacking wave",
+   "to": "geo-cyber"
+  },
+  {
+   "n": 6,
+   "head": "Chip war written into law",
+   "place": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "to": "geo-chips"
+  },
+  {
+   "n": 7,
+   "head": "Chiesa takes Economics; SNB holds",
+   "place": "Bern",
+   "lat": 46.95,
+   "lon": 7.45,
+   "to": "ch-bundesrat"
+  },
+  {
+   "n": 8,
+   "head": "First AfD state premier",
+   "place": "Magdeburg",
+   "lat": 52.13,
+   "lon": 11.63,
+   "to": "tour-europe"
+  },
+  {
+   "n": 9,
+   "head": "Bitcoin back from $41,000",
+   "to": "btc-price"
+  },
+  {
+   "n": 10,
+   "head": "Oil falls almost 10%",
+   "to": "money-oil"
+  }
+ ]
+}

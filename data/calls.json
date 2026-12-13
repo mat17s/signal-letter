@@ -83,11 +83,21 @@
     "id": "economists-snb-june"
   },
   {
+    "check": "2027-12-31",
+    "claim": "Two more quarter-point hikes in 2027, policy rate near 4.6% by year-end.",
+    "made": "2026-12-09",
+    "source": "FOMC projections, 9 Dec 2026",
+    "status": "open",
+    "who": "Federal Reserve (median dot)",
+    "id": "fed-dots-2027"
+  },
+  {
     "check": "2026-12-17",
     "claim": "About an 85% chance the Fed hikes in December.",
     "made": "2026-10-30",
+    "result": "The Fed raised rates by 25 bp on 9 December, 12–0.",
     "source": "Rio Times, 30 Oct",
-    "status": "open",
+    "status": "right",
     "who": "Fed funds futures",
     "id": "futures-dec-hike"
   },
@@ -99,6 +109,15 @@
     "status": "open",
     "who": "Goldman Sachs",
     "id": "goldman-anthropic-600bn"
+  },
+  {
+    "check": "2037-03-31",
+    "claim": "Quantum computing revenue of up to $30 billion a year by 2036.",
+    "made": "2026-12-10",
+    "source": "Semafor Flagship",
+    "status": "open",
+    "who": "IBM",
+    "id": "ibm-quantum-30bn"
   },
   {
     "check": "2030-12-31",
@@ -140,8 +159,9 @@
     "check": "2026-12-09",
     "claim": "About a 90% chance the Fed hikes 25 bp on 9 December.",
     "made": "2026-11-20",
+    "result": "The Fed raised rates by 25 bp to 4.00–4.25% on 9 December.",
     "source": "via Capp Notes, 20 Nov",
-    "status": "open",
+    "status": "right",
     "who": "Kalshi traders",
     "id": "kalshi-dec-hike-90"
   },
@@ -159,10 +179,20 @@
     "check": "2026-12-10",
     "claim": "The Fed hikes on 9 December but softens its guidance (a 'dovish hike').",
     "made": "2026-11-29",
+    "result": "The Fed hiked but turned more hawkish: the median 2027 dot rose to 4.6% from 4.1%, i.e. two more hikes.",
     "source": "The Informationist, 29 Nov",
-    "status": "open",
+    "status": "wrong",
     "who": "James Lavish",
     "id": "lavish-dovish-hike"
+  },
+  {
+    "check": "2028-01-31",
+    "claim": "US crude averages $75–85 a barrel in 2027 as Gulf exports recover.",
+    "made": "2026-12-11",
+    "source": "Semafor Gulf",
+    "status": "open",
+    "who": "Henry McVey (KKR)",
+    "id": "mcvey-crude-2027"
   },
   {
     "check": "2027-04-30",

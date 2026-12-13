@@ -12,12 +12,17 @@
       {
         "date": "2026-12-08",
         "text": "NATO's Rutte warns the alliance's encryption could be broken sooner than expected, as hacks hit the US State Department, Australia Post and Greece's tax portal."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Week: hacks hit LG Energy (all 15 plants), Australia Post, Greece and Taiwan's banks; Anthropic banned Claude use for breaking cryptography; Microsoft asked for a federal 'stop button'; Bern's Bedag was hit.",
+        "week": "2026-W50"
       }
     ],
     "region": "Tech",
     "status": "active",
     "title": "AI and encryption",
-    "updated": "2026-12-08",
+    "updated": "2026-12-13",
     "id": "ai-encryption"
   },
   {
@@ -111,12 +116,17 @@
       {
         "date": "2026-12-07",
         "text": "Nvidia filed a late 10-Q notice and admitted material weaknesses in its controls; it plans to file by 9 December, and the shares fell 7.8% on Friday."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Week: Nvidia disclosed widening probes and expected 'material' fines, promised to track every chip; Nscale paused a campus despite a $45bn Anthropic contract; S&P 500 −3.2%, Broadcom +8.7% Friday.",
+        "week": "2026-W50"
       }
     ],
     "region": "Markets",
     "status": "active",
     "title": "AI trade and Anthropic IPO",
-    "updated": "2026-12-07",
+    "updated": "2026-12-13",
     "id": "ai-trade"
   },
   {
@@ -157,12 +167,17 @@
       {
         "date": "2026-12-12",
         "text": "Daniel Jositsch plans a parliamentary initiative next week to ban the party 'ticket' system in Federal Council elections."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Chiesa elected 9 Dec with 132 votes in the third ballot and takes the Economics department (WBF); Jans stays at Justice.",
+        "week": "2026-W50"
       }
     ],
     "region": "Switzerland",
     "status": "active",
     "title": "Bundesrat: Parmelin's successor",
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "id": "bundesrat"
   },
   {
@@ -212,12 +227,17 @@
       {
         "date": "2026-12-10",
         "text": "The Fed hiked 12–0 and projects two more hikes in 2027; November CPI held at 3.7% with core up to 2.9%."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Week: Fed +25 bp to 4.00–4.25% (12–0), median 2027 dot 4.6%; CPI 3.7%; US 10-year −14 bp to 4.88%; 5-year closed below 2-year on Friday.",
+        "week": "2026-W50"
       }
     ],
     "region": "USA",
     "status": "active",
     "title": "Fed, rates and the bond market",
-    "updated": "2026-12-10",
+    "updated": "2026-12-13",
     "id": "fed-rates"
   },
   {
@@ -250,12 +270,17 @@
         "date": "2026-11-29",
         "text": "S&P cut France's outlook to negative on 27 Nov, so all three big agencies now warn of a downgrade; debt is 119% of GDP.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Lisnard ties or beats Le Pen in new run-off polls; French bonds rallied on his budget-cut plans.",
+        "week": "2026-W50"
       }
     ],
     "region": "Europe",
     "status": "active",
     "title": "France: unrest and debt",
-    "updated": "2026-11-29",
+    "updated": "2026-12-13",
     "id": "france-debt"
   },
   {
@@ -345,12 +370,17 @@
         "date": "2026-11-29",
         "text": "Week: US disabled the Pacific Archer (six disabled, 158 turned back); Iran rations power and cuts subsidies; officials expect the war to last through 2027.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Week: Eisenkot became Israel's PM saying Iran aims are unmet; Brent −9.5% to ~$83; IEA sees 2027 demand below 2025; tankers still avoid Hormuz; MBS reportedly skips the G20.",
+        "week": "2026-W50"
       }
     ],
     "region": "Middle East",
     "status": "active",
     "title": "Iran war & Hormuz",
-    "updated": "2026-11-29",
+    "updated": "2026-12-13",
     "id": "iran-war"
   },
   {
@@ -394,12 +424,17 @@
       {
         "date": "2026-12-11",
         "text": "Eisenkot won the confidence vote 58–50 on 10 December and became prime minister; Netanyahu leads the opposition."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Eisenkot sworn in after the 58–50 vote; first speech: 'I hear your concerns' to partners abroad; Netanyahu leads the opposition.",
+        "week": "2026-W50"
       }
     ],
     "region": "Middle East",
     "status": "active",
     "title": "Israel: election and coalition",
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "id": "israel-coalition"
   },
   {
@@ -437,12 +472,17 @@
         "date": "2026-11-29",
         "text": "Strategy bought 457 BTC and $211.8m of its STRC preferred and raised the buyback cap to $4bn; MSCI's deletion takes effect after the close on 30 Nov.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Strategy bought 500 BTC ($24.1m) and spent $292.7m buying back STRC; BTC per diluted share −0.88%; Strive (44,210 BTC) is now No. 2.",
+        "week": "2026-W50"
       }
     ],
     "region": "Bitcoin",
     "status": "active",
     "title": "Strategy vs MSCI",
-    "updated": "2026-11-29",
+    "updated": "2026-12-13",
     "id": "strategy-msci"
   },
   {
@@ -471,12 +511,17 @@
         "date": "2026-11-29",
         "text": "No new Swiss Bitcoin rule or BBIT trading news found in this week's sources.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "No new Swiss Bitcoin rule or ETF news found this week.",
+        "week": "2026-W50"
       }
     ],
     "region": "Switzerland",
     "status": "active",
     "title": "Bitcoin in Switzerland",
-    "updated": "2026-11-29",
+    "updated": "2026-12-13",
     "id": "swiss-bitcoin-etf"
   },
   {
@@ -546,12 +591,17 @@
         "date": "2026-11-29",
         "text": "Ukraine struck Russian ships off Libya and in the Gulf of Finland; a US group agreed to buy Lukoil's foreign assets for $10bn; Zelensky will turn to the new Congress if no deal by year-end.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Trump says Putin agreed to truces on 31 Dec–2 Jan and 6–8 Jan and a 3,404-prisoner swap; 24–26 Dec disputed; Rubio called Zelensky 'ungrateful'; Kyiv car bomb killed a general.",
+        "week": "2026-W50"
       }
     ],
     "region": "Europe",
     "status": "active",
     "title": "Ukraine: peace talks",
-    "updated": "2026-11-29",
+    "updated": "2026-12-13",
     "id": "ukraine-talks"
   },
   {
@@ -579,12 +629,17 @@
         "date": "2026-11-29",
         "text": "The incoming Democratic Congress is becoming a lever: Zelensky plans to turn to it, and Democrats called for a probe of the Lukoil deal.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Senate passed a stopgap 82–14 to 19 March; AOC will run for Schumer's Senate seat in 2028 rather than for president.",
+        "week": "2026-W50"
       }
     ],
     "region": "Americas",
     "status": "active",
     "title": "US midterms",
-    "updated": "2026-11-29",
+    "updated": "2026-12-13",
     "id": "us-midterms"
   },
   {
@@ -601,12 +656,21 @@
         "date": "2026-11-29",
         "text": "Announced Wednesday: duties on China, Japan, India, the EU and others from January, based on an overcapacity finding; partners and Beijing reject it.",
         "week": "2026-W48"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Trump says the China truce will be extended at the G20 (Xi attending); Congress added the MATCH Act to the defence bill; the House voted to ban Chinese cars until 2042.",
+        "week": "2026-W50"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Xi left for the G20 in Miami on Sunday; Trump hosts him for dinner on Tuesday, and the trade truce expires on 10 January."
       }
     ],
     "region": "World",
     "status": "active",
     "title": "US tariffs on China, Japan, India and the EU",
-    "updated": "2026-11-29",
+    "updated": "2026-12-13",
     "id": "us-tariffs"
   }
 ]
