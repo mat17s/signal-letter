@@ -665,12 +665,16 @@
       {
         "date": "2026-12-13",
         "text": "Xi left for the G20 in Miami on Sunday; Trump hosts him for dinner on Tuesday, and the trade truce expires on 10 January."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "The G20 opened in Miami; the White House expects no big announcements from Tuesday's Trump–Xi dinner, and the truce runs out on 10 January."
       }
     ],
     "region": "World",
     "status": "active",
     "title": "US tariffs on China, Japan, India and the EU",
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "id": "us-tariffs"
   }
 ]

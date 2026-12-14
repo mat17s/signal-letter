@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-14",
+  "label": "Monday, 14 December 2026",
+  "btc": {},
+  "glance": {
+    "top": [
+      "G20 leaders meet at Trump's Doral resort in Miami; Ukraine and South Africa are left out.",
+      "Serbia's plant blast toll reaches 14 as suspicion of Russian sabotage grows.",
+      "Cyberattacks knock unemployment portals offline in at least 17 US states.",
+      "Netanyahu supporters protest Israel's new PM Eisenkot as the EU weighs a reset.",
+      "Oracle reports tonight after the WSJ says OpenAI is behind its revenue plan.",
+      "Helsana says outpatient doctors' costs are up more than 8% this year."
+    ],
+    "markets": "Midday: SMI −0.1% (14,849), S&P 500 +0.3% at Friday's close, EUR/CHF 0.9304."
+  },
+  "top": [
+    {
+      "title": "G20 opens at Trump's Doral resort in Miami with Russia in the room and Ukraine and South Africa shut out",
+      "why": "The summit shows who Washington rewards and who it sidelines, and it frames Tuesday's Trump–Xi dinner.",
+      "fact": "World leaders gather today and tomorrow at Trump National Doral in Miami. Russia is represented by Foreign Minister Lavrov, with Putin allowed to join remotely, while Ukraine is not invited and South Africa, a full G20 member, was disinvited after disputes with Washington. The agenda covers AI rules, trade and the wars, and the UK wants a US–China deal on AI oversight. The White House says to expect no major announcements from Trump's dinner with Xi on Tuesday.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "argues Miami looks less like a forum for consensus and more like a stage for Washington to reward friends and sideline critics."
+        }
+      ],
+      "claude": "The guest list matters more than the communiqué. Inviting Moscow while excluding Kyiv and Pretoria tells other members that access now depends on standing with this White House, and that weakens the G20 as a neutral forum.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Divided G20 meets in Miami",
+          "u": "https://semafor.com/s/9bdmibrl60"
+        },
+        {
+          "t": "CBS News Miami: Trump opens G20 summit in South Florida as world leaders arrive",
+          "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+        },
+        {
+          "t": "International Intrigue: Sabotage in Serbia?",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-566a3d2ef9c8bd03"
+        }
+      ]
+    },
+    {
+      "title": "Serbia's TNT plant disaster: death toll rises to 14 as Belgrade refuses to rule out Russian sabotage",
+      "why": "The plant was one of Europe's last two TNT makers and fed arms headed for Ukraine.",
+      "fact": "The explosions at the state-owned Prva Iskra plant in Barič early on Saturday killed at least 14 people and injured about 1,700; Serbia has declared three days of mourning. The plant boss says the blast began in a drying area, and the plant had deadly accidents in 1996 and 2006. A second Serbian facility caught fire on the same day. Investigators cannot yet enter the site.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "lists four red flags for sabotage: Serbia had quietly resumed arms exports to Ukraine weeks earlier after Russian intelligence publicly warned it, a pattern of blasts elsewhere in Europe, the political timing, and a Russian diplomat linked to similar blasts in Bulgaria posted to Belgrade in October."
+        }
+      ],
+      "unc": "The posting of that diplomat is reported only by International Intrigue.",
+      "claude": "Both theories fit the evidence so far. A plant that dries recycled explosives is accident-prone, but the timing is hard to ignore. Either way, the loss of capacity hurts Ukraine's shell supply more than any single strike could.",
+      "src": [
+        {
+          "t": "International Intrigue: Sabotage in Serbia?",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-566a3d2ef9c8bd03"
+        },
+        {
+          "t": "Semafor Flagship: Serbia blast highlights defense dilemma",
+          "u": "https://semafor.com/s/e8tf86i5pc"
+        }
+      ]
+    },
+    {
+      "title": "Cyberattacks take unemployment portals offline in at least 17 US states; Maryland declares an emergency",
+      "why": "It is the first cyber state of emergency in the US and comes amid fears of AI-assisted hacking.",
+      "fact": "Suspected cyberattacks hit unemployment and payroll systems in at least 17 states, and several portals were taken offline. Maryland's governor declared the first cyber-related state of emergency after three separate incidents. A separate possible attack disabled nine state health insurance marketplaces during peak enrolment.",
+      "opinion": [
+        {
+          "who": "former head of US government cyber efforts (to CNBC)",
+          "text": "calls the threat level 'not catastrophic, but life-disrupting', for now."
+        }
+      ],
+      "claude": "States run critical services on thinner budgets than banks or big firms, which makes them the soft target. If AI tools lower the cost of attacks, expect more of these, and pressure on Washington to fund state defences.",
+      "src": [
+        {
+          "t": "FOX 5 DC: Cyberattacks strike at least 17 states' unemployment systems",
+          "u": "https://www.fox5dc.com/news/cyberattacks-strike-least-17-states-unemployment-systems-several-taken-offline"
+        },
+        {
+          "t": "The National Desk: Cyberattacks hit at least 17 state unemployment systems",
+          "u": "https://thenationaldesk.com/news/americas-news-now/cyberattacks-hit-at-least-17-state-unemployment-systems-forcing-portals-offline"
+        },
+        {
+          "t": "Semafor Flagship: Cyberattacks disrupt US public services",
+          "u": "https://semafor.com/s/e8tf86i5pc"
+        }
+      ]
+    },
+    {
+      "title": "Netanyahu backs street protests against Israel's new PM Eisenkot as the EU discusses resetting ties",
+      "why": "The new government's first test is at home, just as it tries to repair ties with Europe and Washington.",
+      "fact": "Thousands of right-wing protesters rallied in Tel Aviv over the weekend against Gadi Eisenkot's new government; some blocked a highway and chanted 'death to Arabs'. Netanyahu called for the protests and posted 'we've only just begun'. EU foreign ministers meet today on resetting relations, Eisenkot hosts the EU's foreign policy chief on Tuesday and visits Washington next week. Foreign Minister Yair Lapid has promised a tougher line on settler violence but still rules out a Palestinian state soon.",
+      "claude": "Eisenkot's coalition runs from the left to the ultra-Orthodox and depends on Arab party support, which is exactly what Netanyahu attacks. A change of tone may win quick goodwill in Brussels; holding the coalition together is the harder part.",
+      "src": [
+        {
+          "t": "Semafor Flagship: New Israeli leader confronts protests; Israel readies charm offensive",
+          "u": "https://semafor.com/s/9bdmibrl60"
+        },
+        {
+          "t": "The Guardian: Violence and chants of 'death to Arabs' at Israeli anti-government protest",
+          "u": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
+        }
+      ]
+    },
+    {
+      "title": "Oracle reports tonight, after the WSJ says OpenAI, its biggest customer, is behind on revenue",
+      "why": "About half of Oracle's order backlog depends on OpenAI, so the results test the whole AI spending boom.",
+      "fact": "Oracle publishes quarterly results after the US close. The Wall Street Journal reported on Friday that OpenAI missed its fourth-quarter revenue plan in November, and that GitHub, Jane Street and OpenRouter cut spending on the top tier of its previous model by 95%. Oracle's capital spending has exceeded its operating cash flow for six quarters, and chip-backed AI debt deals have passed $200 billion.",
+      "opinion": [
+        {
+          "who": "Milwood Hobbs Jr., Oaktree (to Semafor)",
+          "text": "warns that lenders are repeating in AI the concentration that hurt them in software loans."
+        }
+      ],
+      "claude": "Oracle is the most leveraged of the big cloud builders and the most exposed to one customer. A weak outlook tonight would hit AI credit more than AI stocks.",
+      "src": [
+        {
+          "t": "Semafor Business: Oracle's gut check; History repeats as lenders pile into AI",
+          "u": "https://semafor.com/s/75nplrgxba"
+        },
+        {
+          "t": "The Rundown AI (citing WSJ): OpenAI behind its Q4 revenue plan",
+          "u": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd"
+        },
+        {
+          "t": "Semafor Flagship: Chip-backed AI debt grows",
+          "u": "https://semafor.com/s/9bdmibrl60"
+        }
+      ]
+    },
+    {
+      "title": "Helsana: doctors' outpatient costs are up more than 8% this year, pointing to higher premiums",
+      "why": "Outpatient costs drive Swiss health premiums, the cost households complain about most.",
+      "fact": "Health insurer Helsana has recorded a rise of more than 8% so far in 2026 in costs for outpatient treatment in doctors' practices, CEO Roman Sonderegger told SRF's 'Schweiz heute'. He said total cost growth across all outpatient care is not yet clear.",
+      "claude": "One insurer's figure is not the whole market, but Helsana is among the largest. If other insurers see the same, the premium round next autumn will be another steep one.",
+      "src": [
+        {
+          "t": "swissinfo (Keystone-SDA): Helsana meldet über acht Prozent höhere Arztkosten",
+          "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Business: AI may turn out to be a 'so-so technology' that costs jobs without making things cheaper",
+      "fact": "Semafor's business desk takes up economist Adam Ozimek's warning of a third AI scenario and Daron Acemoğlu's term 'so-so technologies': tools good enough to replace workers but not to transform the economy. Its example is self-checkout, which cut cashier jobs but did not make groceries cheaper.",
+      "opinion": [
+        {
+          "who": "Semafor Business",
+          "text": "argues banks may need fewer junior bankers yet keep fees high, and that hundreds of billions invested in such tools would give the worst of both worlds: job losses, no broad gains, and a bubble."
+        }
+      ],
+      "claude": "The test is prices. If AI lowers the cost of services such as legal or financial advice, it is transformative; if firms only pocket the savings, the 'so-so' camp is right. So far the evidence is mixed.",
+      "src": [
+        {
+          "t": "Semafor Business: So-so technologies",
+          "u": "https://semafor.com/s/75nplrgxba"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Anthropic updates its risk report and says the danger from a misaligned model has risen",
+      "fact": "Anthropic published an updated risk report saying the risk from a misaligned AI system has increased, linked to how much more capable its 'Model 7' is than its August systems. It follows the company's recent raising of its risk assessment level, as calls for AI regulation grow in Washington and London.",
+      "claude": "It is unusual for a lab to publish that its own newest model raises the risk, and that is worth more than a benchmark. The open question is what follows: slower releases, stronger safeguards, or simply more disclosure. The report gives regulators a ready-made argument.",
+      "src": [
+        {
+          "t": "Anthropic: Risk report updates",
+          "u": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "t": "The Rundown AI: Everything else in AI today",
+          "u": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "Lyn Alden: US deficits are locked in, and the state is buying into companies",
+      "fact": "Lyn Alden's December newsletter notes US public debt above $40 trillion and deficits of about 6% of GDP during an expansion. After its hike, the Fed eased bank capital rules and expanded its balance sheet by about $10 billion, and Washington now holds stakes or governance rights in about 20 companies, such as Intel and U.S. Steel.",
+      "opinion": [
+        {
+          "who": "Lyn Alden",
+          "text": "argues neither party will cut Social Security, Medicare, defence or interest, so large deficits continue in almost every scenario, the 'gradual print' is back, and state capitalism will outlast any election."
+        }
+      ],
+      "claude": "From an Austrian view this is the classic path: deficits financed by money creation and politics steering capital. The counter-argument is that a 6% deficit can shrink with strong growth and that state stakes are still small next to the market. Neither looks likely soon.",
+      "src": [
+        {
+          "t": "Lyn Alden: December 2026 newsletter, The Rise of State Capitalism",
+          "u": "https://www.lynalden.com/december-2026-newsletter/"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "$3.5bn",
+    "text": "What Netflix is paying for the US rights to the 2030 and 2034 men's World Cups (Semafor)."
+  },
+  "podcast": {
+    "show": "Grassl & Matei",
+    "episode": "#253 Israel nach Netanjahu: Was ändert sich jetzt? (11 Dec)",
+    "url": "https://podcasters.spotify.com/pod/show/grassl--matei/episodes/Israel-nach-Netanjahu-Was-ndert-sich-jetzt---Grassl--Matei-253-e3u1d5f",
+    "why": "A German-language look at how long Eisenkot's government may last and what it means for Gaza and Iran, as protests begin."
+  },
+  "thread": {
+    "slug": "us-tariffs",
+    "title": "US tariffs on China, Japan, India and the EU",
+    "text": "The G20 opened in Miami; the White House expects no big announcements from Tuesday's Trump–Xi dinner, and the truce runs out on 10 January."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship",
+      "u": "https://semafor.com/s/9bdmibrl60"
+    },
+    {
+      "t": "International Intrigue",
+      "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-566a3d2ef9c8bd03"
+    },
+    {
+      "t": "Semafor Business",
+      "u": "https://semafor.com/s/75nplrgxba"
+    },
+    {
+      "t": "The Rundown AI",
+      "u": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd"
+    },
+    {
+      "t": "Lyn Alden",
+      "u": "https://www.lynalden.com/december-2026-newsletter/"
+    },
+    {
+      "t": "swissinfo news in brief",
+      "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+    }
+  ],
+  "pdf": "daily/2026-12-14.pdf"
+}
