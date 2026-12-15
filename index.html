@@ -486,8 +486,8 @@ function route() {
   const h = (location.hash || '').slice(1);
   const m = h.match(/^w(\d{4})-(\d{1,2})$/);
   if (m) { const id = m[1] + '-W' + m[2].padStart(2, '0'); if (S.weeks.find(w => w.id === id)) return openWeek(id, true); }
-  const d = h.match(/^d(\d{4}-\d{2}-\d{2})$/);
-  if (d) { S.wantDay = d[1]; return show('daily', {noHash: true}); }
+  const d = h.match(/^d(\d{4}-\d{2}-\d{2})(?:-([1-6]))?$/);
+  if (d) { S.wantDay = d[1]; S.wantStory = d[2] ? +d[2] : null; return show('daily', {noHash: true}); }
   if (['daily','weekly'].includes(h)) return show(h, {noHash: true});
   show(store.get('sig.view') === 'weekly' ? 'weekly' : 'daily', {noHash: true});
 }
@@ -663,6 +663,7 @@ function renderDaily() {
       ${d.thread ? `<div class="b-row"><span class="k">Story thread</span><div><h3>${esc(d.thread.title)}</h3><p>${esc(d.thread.text)}</p></div></div>` : ''}
     </div></section>
     ${pool.length ? `<div class="dsec">${sourceBox(pool, 'All sources today')}</div>` : ''}`;
+  if (S.wantStory) { const n = S.wantStory; S.wantStory = null; setTimeout(() => { const t = document.getElementById('d-top-' + n); if (t) t.scrollIntoView({block: 'start'}); }, 60); }
   document.querySelectorAll('#d-body [data-jump]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const t = document.getElementById(a.dataset.jump); if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'}); }));
 }
 $('#d-prev').addEventListener('click', () => { if (S.dayIdx < S.dailies.length - 1) { S.dayIdx++; renderDaily(); setHash(); } });

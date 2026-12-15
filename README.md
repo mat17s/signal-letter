@@ -10,7 +10,7 @@ News only. No portfolio, account or budget data ever goes into this repository.
 Everything is plain files; pushing to `main` updates the site within a minute or two.
 
 **The Daily (every evening)**
-1. `data/daily/YYYY-MM-DD.json` — the day's edition (same fields as the Daily on claude.ai: `date`, `label`, `top`, `reads`, `number`, `podcast`, `thread`, `sources`, `pdf`).
+1. `data/daily/YYYY-MM-DD.json` — the day's edition (same fields as the Daily on claude.ai: `date`, `label`, `top`, `reads`, `number`, `podcast`, `thread`, `sources`, `pdf`, `glance`). `glance.heads` holds six short headlines (36 characters at most, one per Top 6 story) that the iPhone widget shows; story links use `#dYYYY-MM-DD-N` (N = 1–6).
 2. Add the date to `data/daily/index.json` (`{"dates": [...]}`).
 3. `daily/YYYY-MM-DD.pdf` — the PDF of the edition.
 4. `data/markets.json` — latest market snapshot (`asOf`, `label`, `items`).
