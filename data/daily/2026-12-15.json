@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-15",
+  "label": "Tuesday, 15 December 2026",
+  "btc": {},
+  "glance": {
+    "heads": [
+      "G20 ends; Trump and Xi dine tonight",
+      "UK blames Russia for grid attack",
+      "Weak China data, yields at lows",
+      "Nvidia halts China chip sales",
+      "Oracle beats, warns of build delays",
+      "Nationalrat eases EU free-movement"
+    ],
+    "top": [
+      "G20 closes in Miami after Europeans confront Putin; Trump dines with Xi tonight.",
+      "The UK says Russia almost certainly ran a June cyberattack on its energy grid.",
+      "Weak Chinese retail and investment data push bond yields to record lows.",
+      "Nvidia reportedly stops China chip sales and gives Amazon a year to pay.",
+      "Oracle beats forecasts but warns data-centre construction will hit bumps.",
+      "The National Council softens the Council of States' free-movement line in the EU package."
+    ],
+    "markets": "Midday: SMI flat (14,833), S&P 500 −1.2% at Monday's close, EUR/CHF 0.9325."
+  },
+  "top": [
+    {
+      "title": "G20 wraps up in Miami after European leaders confront Putin on screen; Trump hosts Xi for dinner tonight",
+      "why": "The summit produced little on paper, so the Trump–Xi dinner and its AI and trade talk are what count.",
+      "fact": "On the first day at Trump's Doral resort, European leaders used Russia's presence to attack the war in Ukraine: Italy's Meloni told a video-linked Putin the best thing Moscow could do for growth and peace was to end it, the UK's Andy Burnham called Putin the one person who could stop it, and Germany's leader accused Foreign Minister Lavrov of sacrificing Russian soldiers. Putin praised Trump and said Russia had not invaded Ukraine. The US and India signed a long-awaited trade deal. The summit ends today, followed by Trump's dinner with Xi Jinping, where AI rules are expected to dominate; few officials expect movement on AI guardrails.",
+      "opinion": [
+        {
+          "who": "Semafor (citing an expert)",
+          "text": "argues the summit's real value is rapport between leaders, since the alternatives of frosty silence or open confrontation are worse."
+        }
+      ],
+      "claude": "Light deliverables are normal for a G20; what matters is whether tonight's dinner extends the trade truce that expires on 10 January. European diplomats already look to Britain's G20 in 2027 for any AI progress, which says how little they expect from Miami.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Western leaders censure Russia at G20",
+          "u": "https://semafor.com/s/pcvai6t703"
+        },
+        {
+          "t": "Semafor Flagship: AI regulation on the menu",
+          "u": "https://semafor.com/s/grxsghbf0g"
+        },
+        {
+          "t": "The Guardian: European leaders at G20 summit confront Vladimir Putin over Ukraine",
+          "u": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine"
+        },
+        {
+          "t": "Al Jazeera: Trump says Putin to join G20 via video",
+          "u": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+        }
+      ]
+    },
+    {
+      "title": "UK says Russia was 'almost certainly' behind a June cyberattack on its energy grid as sabotage fears grow after Serbia",
+      "why": "It adds to a run of hybrid attacks on European infrastructure while Europe's ammunition stocks are thin.",
+      "fact": "Prime Minister Andy Burnham said Britain is almost certain Russia carried out a June cyberattack on its energy infrastructure; the Kremlin denied it. Serbia's new government has tightened security at military and defence sites after Saturday's explosion at the Prva Iskra plant, and has said sabotage is possible without naming anyone. The plant made explosives for shells, mines and drones, already a bottleneck for Europe's defence industry. At the same time, the UK is in talks with NATO to relax its defence spending requirements.",
+      "claude": "The two halves of this story pull against each other: governments describe a hybrid war against Europe while the UK seeks room on its NATO spending target. Attribution of the Serbian blast is still open, so treat the Russia link there as suspicion, not finding.",
+      "src": [
+        {
+          "t": "Semafor Flagship: UK blames Russia for cyberattack",
+          "u": "https://semafor.com/s/pcvai6t703"
+        },
+        {
+          "t": "Semafor Flagship: Serbia blast hits EU defenses",
+          "u": "https://semafor.com/s/grxsghbf0g"
+        }
+      ],
+      "unc": "The UK attribution is reported here only via Semafor; no second outlet checked before press time."
+    },
+    {
+      "title": "China's November data disappoints and its bond yields fall to record lows",
+      "why": "A weaker China explains Xi's open-markets pitch in Miami and points to more stimulus next year.",
+      "fact": "Retail sales came in weaker than expected and industrial production grew 4.6% against an expected 5%. Fixed-asset investment shrank 8.9% in the first 11 months from a year earlier, and real-estate investment kept falling. Chinese government bond yields hit record lows. ING's China economist expects growth near the bottom of the 4.5–5% target and more policy support in 2027.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "argues that with the home economy sputtering, exports are Xi's lifeline, and foreign buyers are increasingly unhappy about absorbing China's surplus."
+        }
+      ],
+      "claude": "Falling yields here signal fear of deflation, not confidence. A country exporting its way out of a slump runs straight into the tariff fight that tonight's dinner is meant to calm.",
+      "src": [
+        {
+          "t": "Semafor Flagship: China yields hit record low",
+          "u": "https://semafor.com/s/grxsghbf0g"
+        },
+        {
+          "t": "International Intrigue (citing CNBC): China, disappointing numbers",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b34b69fb44fad815"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia reportedly halts sales of its permitted chips to China and gives Amazon up to a year to pay",
+      "why": "The biggest AI chipmaker is turning from China towards US customers, and paying to keep them.",
+      "fact": "Nvidia has told Chinese customers it is suspending shipments of the less advanced AI chips Washington allows it to sell there, according to reports cited by Semafor; it had already paused H200 shipments in November. At home it is offering Amazon up to a year to pay for tens of billions of dollars of chips and Meta a 90-day payment period, as competition grows. Nvidia's shares have given up the gains made since its CEO returned.",
+      "claude": "Vendor financing at this scale is a sign of a buyer's market for chips, not a seller's one. Combined with the $200 billion of chip-backed AI debt, it ties more of the AI boom's risk to Nvidia's own balance sheet.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Nvidia turns away from China",
+          "u": "https://semafor.com/s/grxsghbf0g"
+        },
+        {
+          "t": "Semafor Business: Nvidia BNPL",
+          "u": "https://semafor.com/s/3mxs3tkw1h"
+        },
+        {
+          "t": "Business Today: Nvidia's China chip business hits pause (18 Nov)",
+          "u": "https://www.businesstoday.in/technology/news/story/nvidias-2-4-billion-china-chip-business-hits-pause-interim-ceo-confirms-shipment-halt-568089-2026-11-18"
+        }
+      ],
+      "unc": "Today's suspension of the lower-end chips is so far reported via Semafor only."
+    },
+    {
+      "title": "Oracle beats forecasts but warns that AI data centres will not all be built on time",
+      "why": "Investors had treated Oracle as the test of the AI spending boom; the risk has moved from demand to construction.",
+      "fact": "Oracle's quarterly results came in better than expected. Co-CEO Clay Magouyrk said demand is no longer the biggest risk; whether compute actually gets built is, and the company never expected all its large sites to happen 'without any bumps'. Delays at its New Mexico data centre had already unsettled markets. Separately, a lockup on Anthropic shares ends today, letting early investors sell up to 303 million shares; Morgan Stanley projects Anthropic could lose $20 billion next year and break even in 2028.",
+      "opinion": [
+        {
+          "who": "Société Générale and Morgan Stanley strategists",
+          "text": "expect double-digit US stock gains in 2027 and say the market correction is in its final inning."
+        }
+      ],
+      "claude": "The bank forecasts lean on the AI build-out continuing, while Oracle itself now names permits and moratoriums as the risk. Goldman's lower US growth forecast, citing a fading AI investment boost, is the useful counterweight.",
+      "src": [
+        {
+          "t": "Semafor Business: Oracle warns of 'bumps along the way'",
+          "u": "https://semafor.com/s/3mxs3tkw1h"
+        },
+        {
+          "t": "Semafor Flagship: Banks optimistic about 2027; Banks bullish on Anthropic",
+          "u": "https://semafor.com/s/pcvai6t703"
+        }
+      ]
+    },
+    {
+      "title": "EU package: the National Council softens the Council of States' line on free movement",
+      "why": "Free movement is the most contested part of the Swiss–EU treaty package heading for a vote.",
+      "fact": "The National Council approved changes to free-movement and residence rules in the EU treaty package, reversing the stricter line taken by the Council of States. It rejected provisions that would conflict with the free-movement agreement with the EU. The bill now goes back to the Council of States to settle the differences.",
+      "claude": "Rules that clash with the agreement would have handed Brussels an argument to question the whole package, so the larger chamber chose the safer route. The fight over immigration will return in the popular vote.",
+      "src": [
+        {
+          "t": "swissinfo (Keystone-SDA): Nationalrat korrigiert bei Personenverkehr den Kurs des Ständerates",
+          "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+        },
+        {
+          "t": "SRF: Nationalrat vor Monsterdebatte, das Wichtigste zum Vertragspaket",
+          "u": "https://srf.ch/news/schweiz/nationalrat-vor-monsterdebatte-bilaterale-iii-das-wichtigste-zum-vertragspaket-schweiz-eu"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "International Intrigue: water, an exiled leader and drones push India and Bangladesh towards a crisis",
+      "fact": "The 1996 Ganges Water Treaty, which guarantees Bangladesh a share of the river's dry-season flow, lapsed last weekend without renewal or talks. Bangladesh's government wants India to extradite former PM Sheikh Hasina to face the death penalty over the deaths of about 1,400 protesters; she says she will return this month. Dhaka summoned India's envoy over suspected drones, and on Saturday its jets downed an unidentified object.",
+      "opinion": [
+        {
+          "who": "International Intrigue",
+          "text": "argues India is using its upstream leverage to let Dhaka's desperation build, a dangerous game with a swing neighbour of 180 million."
+        }
+      ],
+      "claude": "Water treaties usually outlast political quarrels; letting this one lapse turns a diplomatic chill into a livelihood issue for millions. Watch whether Hasina actually returns.",
+      "src": [
+        {
+          "t": "International Intrigue: Delhi-cate situation",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b34b69fb44fad815"
+        }
+      ]
+    },
+    "ai": {
+      "title": "DeepSeek's cheap new open model nears Opus 5.5 just as Congress targets open models",
+      "fact": "DeepSeek released V4.1 Flash, an MIT-licensed model its own tests put within a few points of Claude Opus 5.5 on coding and computer-use tasks but well behind in maths and science, with API output at about $0.60 per million tokens. DeepSeek said it was trained on both Nvidia and Huawei chips. A new House bill would require Hugging Face to identify who downloads such models.",
+      "claude": "The benchmarks are DeepSeek's own, so wait for independent tests; but a near-frontier model at a thirtieth of the price is exactly the pricing threat Morgan Stanley's bear case for Anthropic describes. Know-your-customer rules for downloads would be hard to enforce on files already mirrored worldwide.",
+      "src": [
+        {
+          "t": "The Rundown AI: DeepSeek levels up as Congress eyes open models",
+          "u": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice"
+        },
+        {
+          "t": "Hugging Face: DeepSeek-V4.1-Flash",
+          "u": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "The Bitcoin Layer: debt is outgrowing the liquidity needed to refinance it",
+      "fact": "Citing Michael Howell, The Bitcoin Layer writes that global debt due for rollover will reach about $52.6 trillion in 2027, roughly 80% above 2019, about $1 trillion a week. Its US debt-to-liquidity ratio has been topping out over the past year.",
+      "opinion": [
+        {
+          "who": "The Bitcoin Layer",
+          "text": "argues liquidity is not growing fast enough to ease funding pressure and has moved to 'financial crisis watch' for the next two years."
+        }
+      ],
+      "claude": "From an Austrian view this is the debt trap that cheap money builds: refinancing needs new credit, and the alternative is default or printing. The counter-argument is that central banks have repeatedly supplied liquidity when funding cracked, so a squeeze may mean more money creation rather than a crash.",
+      "src": [
+        {
+          "t": "The Bitcoin Layer: The Most Important Ratio, Debt-to-Liquidity",
+          "u": "https://thebitcoinlayer.substack.com/p/the-most-important-ratio-debt-to"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "36 t",
+    "text": "Gold the Reserve Bank of Australia has sold, nearly half its holdings and its first sale since 1997 (International Intrigue, citing Mining.com)."
+  },
+  "podcast": {
+    "show": "Semafor: Compound Interest",
+    "episode": "LSEG CEO David Schwimmer on data, AI and the London market (15 Dec)",
+    "why": "Schwimmer argues AI models will be commoditised and predicts 'significant value destruction' in the hyperscalers' capex race.",
+    "url": "https://semafor.com/s/l971gh54h5"
+  },
+  "thread": {
+    "slug": "us-tariffs",
+    "title": "US tariffs on China, Japan, India and the EU",
+    "text": "The US and India signed a trade deal at the G20; Trump hosts Xi for dinner tonight, with the truce due to run out on 10 January."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship",
+      "u": "https://semafor.com/s/grxsghbf0g"
+    },
+    {
+      "t": "Semafor Flagship (Asia edition)",
+      "u": "https://semafor.com/s/pcvai6t703"
+    },
+    {
+      "t": "Semafor Business",
+      "u": "https://semafor.com/s/3mxs3tkw1h"
+    },
+    {
+      "t": "International Intrigue",
+      "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b34b69fb44fad815"
+    },
+    {
+      "t": "The Rundown AI",
+      "u": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice"
+    },
+    {
+      "t": "The Bitcoin Layer",
+      "u": "https://thebitcoinlayer.substack.com/p/the-most-important-ratio-debt-to"
+    },
+    {
+      "t": "swissinfo news in brief",
+      "u": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+    }
+  ],
+  "pdf": "daily/2026-12-15.pdf"
+}

@@ -669,12 +669,16 @@
       {
         "date": "2026-12-14",
         "text": "The G20 opened in Miami; the White House expects no big announcements from Tuesday's Trump–Xi dinner, and the truce runs out on 10 January."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "The US and India signed a trade deal at the G20; Trump hosts Xi for dinner tonight, with the truce due to run out on 10 January."
       }
     ],
     "region": "World",
     "status": "active",
     "title": "US tariffs on China, Japan, India and the EU",
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "id": "us-tariffs"
   }
 ]
