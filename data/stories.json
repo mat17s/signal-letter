@@ -673,12 +673,16 @@
       {
         "date": "2026-12-15",
         "text": "The US and India signed a trade deal at the G20; Trump hosts Xi for dinner tonight, with the truce due to run out on 10 January."
+      },
+      {
+        "date": "2026-12-16",
+        "text": "After the Trump–Xi dinner, the US trade representative spoke positively about extending the truce that expires on 10 January; no formal extension yet."
       }
     ],
     "region": "World",
     "status": "active",
     "title": "US tariffs on China, Japan, India and the EU",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "id": "us-tariffs"
   }
 ]
