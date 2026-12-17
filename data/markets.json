@@ -1,87 +1,87 @@
 {
-  "asOf": "2026-12-16T11:15:00Z",
+  "asOf": "2026-12-17T11:12:00Z",
   "intraday": true,
   "items": [
     {
       "ccy": "pts",
-      "d1": -1.3,
+      "d1": 1.17,
       "key": "SPX",
       "name": "S&P 500",
-      "price": 6893.46,
-      "w1": -2.44
+      "price": 6974.08,
+      "w1": -1.3
     },
     {
       "ccy": "pts",
-      "d1": -0.87,
+      "d1": 1.48,
       "key": "NDQ",
       "name": "Nasdaq",
-      "price": 23106.43,
-      "w1": -2.04
+      "price": 23448.5,
+      "w1": -0.59
     },
     {
       "ccy": "pts",
-      "d1": -1.62,
+      "d1": 0.43,
       "key": "DJI",
       "name": "Dow Jones",
-      "price": 47713.51,
-      "w1": -2.61
+      "price": 47916.42,
+      "w1": -2.2
     },
     {
       "ccy": "pts",
-      "d1": -0.62,
+      "d1": 0.09,
       "key": "SMI",
       "name": "SMI",
-      "price": 14662,
-      "w1": -1.39
+      "price": 14657,
+      "w1": -1.42
     },
     {
       "ccy": "USD",
-      "d1": -3.34,
+      "d1": 3.95,
       "key": "BTC",
       "name": "Bitcoin",
-      "price": 43853,
-      "w1": -9.66
+      "price": 45621,
+      "w1": -5.41
     },
     {
       "ccy": "USD",
-      "d1": -1.2,
+      "d1": 0.77,
       "key": "XAU",
       "name": "Gold",
-      "price": 3651,
-      "w1": -2.47
+      "price": 3679.61,
+      "w1": -1.71
     },
     {
       "ccy": "USD",
-      "d1": 1,
+      "d1": 1.6,
       "key": "BRENT",
       "name": "Brent",
-      "price": 84,
-      "w1": -0.91
+      "price": 87.56,
+      "w1": 3.29
     },
     {
-      "d1bp": 0,
+      "d1bp": 5,
       "key": "US10Y",
       "name": "US 10-year",
-      "price": 4.843,
+      "price": 4.943,
       "unit": "%",
-      "w1bp": -4
+      "w1bp": 6
     },
     {
       "ccy": "",
-      "d1": 0,
+      "d1": -0.13,
       "key": "EURCHF",
       "name": "EUR/CHF",
-      "price": 0.9332,
-      "w1": 0.25
+      "price": 0.9299,
+      "w1": -0.1
     },
     {
       "ccy": "",
-      "d1": 0.46,
+      "d1": -0.49,
       "key": "USDCHF",
       "name": "USD/CHF",
-      "price": 0.8713,
-      "w1": 0.71
+      "price": 0.8682,
+      "w1": 0.36
     }
   ],
-  "label": "Wed 16 Dec, 12:15 · intraday (US indices: Tuesday's close)"
+  "label": "Thu 17 Dec, 12:12 · intraday"
 }

@@ -375,12 +375,16 @@
         "date": "2026-12-13",
         "text": "Week: Eisenkot became Israel's PM saying Iran aims are unmet; Brent −9.5% to ~$83; IEA sees 2027 demand below 2025; tankers still avoid Hormuz; MBS reportedly skips the G20.",
         "week": "2026-W50"
+      },
+      {
+        "date": "2026-12-17",
+        "text": "Iran launched new tanker strikes in Hormuz and began targeting transfer tankers in the Gulf of Oman, even as Middle East oil shipments neared pre-war levels."
       }
     ],
     "region": "Middle East",
     "status": "active",
     "title": "Iran war & Hormuz",
-    "updated": "2026-12-13",
+    "updated": "2026-12-17",
     "id": "iran-war"
   },
   {
