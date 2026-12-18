@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-18",
+  "label": "Friday, 18 December 2026",
+  "top": [
+    {
+      "title": "Congress overrides Trump's veto and the second Epstein files bill becomes law, the first such defeat for him in years",
+      "why": "A Republican Congress overruling its own president in one day shows how far his grip on the party has slipped.",
+      "fact": "Hours after President Trump vetoed the Epstein Files Transparency Act II at Wednesday's midnight deadline, the House voted to override on Thursday morning and the Senate followed 98 to 1, so the bill is now law. It forces the Justice Department to release more records on the late Jeffrey Epstein and lets people sue to enforce it. Trump had argued the bill would harm victims and witnesses.",
+      "opinion": [
+        {
+          "who": "A Republican congressman quoted by Semafor",
+          "text": "said Trump's iron grip on the party is over."
+        }
+      ],
+      "claude": "Yesterday's Daily expected the override; the scale is the news. Veto overrides are rare, and a near-unanimous one from his own party, weeks before Democrats take the House, makes further defections easier.",
+      "src": [
+        {
+          "t": "Forbes: Epstein files bill will become law as Senate overrides Trump's veto 98-1",
+          "u": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+        },
+        {
+          "t": "NBC News: Congress overrides Trump's veto of the Epstein files enforcement bill",
+          "u": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        },
+        {
+          "t": "Semafor Flagship: US lawmakers defy Trump",
+          "u": "https://semafor.com/s/czj9zaqjjz"
+        }
+      ]
+    },
+    {
+      "title": "Lutnick blames fellow cabinet members for the Nvidia chip scandal and promises a 'kill switch' rule for chips smuggled to China",
+      "why": "The scandal now reaches the Treasury and the trade office, and chipmakers may be made to police their own exports.",
+      "fact": "In an hours-long Senate Banking Committee hearing on Thursday, Commerce Secretary Howard Lutnick defended his export-control record and pointed at the Treasury secretary and the US trade representative over how Nvidia chips reached China; senators now plan to call both. Lutnick said Commerce is drafting a rule, expected within a month, that would make chipmakers build in location checks so export-restricted chips shut down if they turn up in China. He also said he expects former Megaspeed executive Alice Huang to be indicted, a claim the attorney general later distanced himself from. Trump defended Lutnick.",
+      "opinion": [
+        {
+          "who": "The Rundown AI",
+          "text": "warns a kill switch could scare off foreign buyers and speed up China's push for its own chips."
+        }
+      ],
+      "claude": "Blaming colleagues in public is a sign Lutnick sees his job at risk. The kill-switch idea is the lasting part: if it becomes rule, every advanced US chip sold abroad carries a remote off button, which buyers in allied countries will notice too.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Lutnick defends record in fiery Senate hearing",
+          "u": "https://semafor.com/s/w02dj5s0l0"
+        },
+        {
+          "t": "TechCrunch: Lutnick says he will require tech to brick chips smuggled into China",
+          "u": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        },
+        {
+          "t": "The Rundown AI: U.S. plans 'kill switch' for AI chips smuggled to China",
+          "u": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets"
+        }
+      ]
+    },
+    {
+      "title": "The ECB raises rates but the Bank of England unexpectedly holds, breaking the Fed's picture of 'synchronous tightening'",
+      "why": "Central banks are no longer moving together, which shifts currencies, including the franc.",
+      "fact": "The European Central Bank raised rates by a quarter point on Thursday, its third hike of the year, while the Bank of England surprised markets by holding. ECB President Christine Lagarde spoke of a cloud of uncertainty and said the shock from high energy prices had been worse than expected. The Bank of Japan announced its own decision on Friday, and markets price another Fed hike in January.",
+      "opinion": [
+        {
+          "who": "Morgan Stanley's chief global economist",
+          "text": "writes that inflation is the biggest question mark for the world economy in 2027 (via Semafor)."
+        }
+      ],
+      "claude": "For Switzerland the ECB hike matters more than the BoE pause: a narrower rate gap with the euro takes some pressure off the franc, which EUR/CHF near 0.93 shows has been heavy. The SNB has less reason to act before March.",
+      "src": [
+        {
+          "t": "CNBC: European Central Bank follows Fed with rate hike after surprise UK hold",
+          "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        },
+        {
+          "t": "Reuters via Yahoo Finance: BoE rate pause, ECB hike open door to policy divergence from Fed",
+          "u": "https://finance.yahoo.com/economy/policy/articles/boe-rate-pause-ecb-hike-173309819.html"
+        },
+        {
+          "t": "Semafor Flagship: Central banks face 'cloud of uncertainty'",
+          "u": "https://semafor.com/s/w02dj5s0l0"
+        }
+      ]
+    },
+    {
+      "title": "The EU fines TikTok a record $2 billion for an 'addictive' design that harms young users",
+      "why": "Europe's tech rules now carry fines in the billions, and the crackdown is not only aimed at US firms.",
+      "fact": "The European Union fined TikTok about $2 billion on Thursday under its Digital Services Act, the largest penalty under the law so far, saying the app's design harms young people; one EU official compared it to a slot machine. The Commission had first found TikTok's addictive design in breach of the act earlier this year and demanded changes. Brussels has also said Meta does too little against scams on Facebook and Instagram.",
+      "claude": "The fine itself so far comes from one newsletter, so the amount is unconfirmed; the earlier finding is on the Commission's own site. Fining a Chinese-owned app helps Brussels answer Washington's charge that EU tech rules target American companies.",
+      "unc": true,
+      "src": [
+        {
+          "t": "Semafor Flagship: TikTok faces record EU fine",
+          "u": "https://semafor.com/s/w02dj5s0l0"
+        },
+        {
+          "t": "European Commission: TikTok's addictive design in breach of the Digital Services Act (preliminary findings)",
+          "u": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act"
+        }
+      ]
+    },
+    {
+      "title": "Germany and Japan speed up rearmament: $22 billion more in German purchases, and Tokyo's biggest security overhaul in decades",
+      "why": "Two post-war pacifist powers are loosening their limits because they trust the US backstop less.",
+      "fact": "German lawmakers on Wednesday approved about $22 billion in further defence purchases and have been speeding up procurement. On Friday Japan unveiled what Nikkei called its most significant national security overhaul in decades, which raises the prospect of nuclear-powered submarines, a week after announcing a record defence budget. Both cite threats from Russia and China.",
+      "claude": "Europe's largest economy and Asia's oldest US ally moving at once is the real signal. For Switzerland it means more pressure to explain what its neutrality contributes to European security.",
+      "unc": true,
+      "src": [
+        {
+          "t": "Semafor Flagship: Germany and Japan overhaul defense",
+          "u": "https://semafor.com/s/czj9zaqjjz"
+        }
+      ]
+    },
+    {
+      "title": "The ICC unseals arrest warrants for senior Venezuelan officials from the Maduro era",
+      "why": "International justice adds pressure on Caracas while Washington focuses on oil.",
+      "fact": "The International Criminal Court unsealed warrants for senior Venezuelan officials accused of crimes against humanity under former President Nicolás Maduro. Venezuela's caretaker administration freed more than 1,000 political prisoners this week under US pressure. Opposition leader María Corina Machado wants a nationwide vote in 2027, though the country lacks trusted electoral infrastructure.",
+      "opinion": [
+        {
+          "who": "A reporter quoted by Semafor",
+          "text": "says Machado and the White House are on completely opposite paths, with Washington more interested in raising crude output."
+        }
+      ],
+      "unc": true,
+      "src": [
+        {
+          "t": "Semafor Flagship: ICC targets Venezuelan officials",
+          "u": "https://semafor.com/s/czj9zaqjjz"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Africa: MTN admits its Iranian partner bought restricted US technology",
+      "fact": "South Africa's MTN, Africa's biggest mobile operator, said documents going back to 2005 show that Irancell, in which it owns 49%, bought US-controlled technology through third parties without Washington's approval. MTN handed the papers to the US Justice Department, which is investigating its past dealings in Iran and Afghanistan; it has not been charged. The admission comes as Pretoria's foreign minister says South Africa's ambassador sent Washington sweeping trade offers without ministers knowing.",
+      "opinion": [
+        {
+          "who": "John Katsos, American University of Sharjah",
+          "text": "credits MTN for disclosing but says a company in a sanctioned market should know its own dealings before a prosecutor asks."
+        }
+      ],
+      "claude": "This is the same fight as the Nvidia hearing seen from the other side: US export controls reach any company that touches American technology, and a 20-year-old paper trail can still become a bargaining chip in a strained relationship.",
+      "src": [
+        {
+          "t": "Semafor Africa: MTN admits Iran sanctions dealings",
+          "u": "https://semafor.com/s/4bvlsrsme5"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Anthropic publishes 270 biology 'conjectures' found by Claude agents and offers grants to test them",
+      "fact": "Anthropic released an open catalogue of 270 candidate discoveries in molecular biology that Claude agents surfaced from public DNA data in about two months. Agents generated about 2.3 million raw leads and other agents critiqued them and checked the literature; the finalists include a possible new family of DNA-cutting enzymes and a hint that a common mouse cancer model may really be four unrelated tumours. Anthropic says its lab has early support for four and offers $120,000 in cash plus $100,000 in Claude credits per conjecture to researchers who test them.",
+      "opinion": [
+        {
+          "who": "The Rundown AI",
+          "text": "argues biology is the next big test for AI after this year's breakthroughs in maths."
+        }
+      ],
+      "claude": "The honest number here is four out of 270 with early support. Conjectures are cheap; experiments are not. Paying outsiders to test them is the right design, because the value will be measured by how many survive the lab, and I would watch for the misses being published as openly as the hits.",
+      "src": [
+        {
+          "t": "Anthropic: Claude conjectures catalogue",
+          "u": "https://conjectures.claude.com/"
+        },
+        {
+          "t": "The Rundown AI: Claude digs up biology's hidden secrets",
+          "u": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "BlingBling: Bitcoin can survive the quantum scare, but trust in money is never a permanent state",
+      "fact": "Bitcoin has fallen from about $80,000 in October to roughly $44,600 after a chain of warnings: NIST plans to retire RSA and elliptic-curve methods by 2030, the NSA warned on 2 December that AI firms had found weaknesses in established cryptography, and Anthropic and OpenAI confirmed such findings on 5 December. There is no evidence Bitcoin's secp256k1 signatures have been broken, and developers are working on quantum-safe address proposals.",
+      "opinion": [
+        {
+          "who": "BlingBling (Philipp Pieper)",
+          "text": "expects Bitcoin to adopt quantum-safe addresses within months and recover once a roadmap is credible, but argues that a decentralised network that cannot update by decree will struggle in an endless race between codemakers and codebreakers, and that money is worth only what people trust it to hold."
+        }
+      ],
+      "claude": "The Austrian point is sound: value is subjective, so lost trust is a real loss, not just noise. But the race cuts both ways. Banks and states also have to migrate their cryptography, and slow, consensus-driven change has protected Bitcoin from rushed mistakes before.",
+      "src": [
+        {
+          "t": "BlingBling: In ewiger Sicherheit?",
+          "u": "https://blingbling.substack.com/p/in-ewiger-sicherheit"
+        }
+      ]
+    }
+  },
+  "btc": {},
+  "number": {
+    "value": "98–1",
+    "text": "The Senate vote that overrode Trump's veto of the Epstein files bill (Forbes)."
+  },
+  "podcast": {
+    "show": "The Bitcoin Layer",
+    "episode": "Year-end conversation with Checkonchain (18 Dec)",
+    "why": "A sober on-chain look at one of Bitcoin's deepest capitulations, credit stress and the outlook for 2027.",
+    "url": "https://thebitcoinlayer.substack.com/"
+  },
+  "thread": {
+    "slug": "fed-rates",
+    "title": "Fed, rates and the bond market",
+    "text": "The ECB hiked while the Bank of England held, ending the run of synchronised hikes after the Fed's move."
+  },
+  "glance": {
+    "top": [
+      "Congress overrides Trump's veto; the Epstein files bill becomes law.",
+      "Lutnick blames colleagues and plans a kill switch for smuggled chips.",
+      "The ECB raises rates; the Bank of England unexpectedly holds.",
+      "The EU fines TikTok a record $2 billion over addictive design.",
+      "Germany and Japan accelerate defence spending and security reforms.",
+      "The ICC unseals warrants for Maduro-era Venezuelan officials."
+    ],
+    "heads": [
+      "Congress overrides Epstein veto",
+      "Lutnick plans chip kill switch",
+      "ECB hikes, Bank of England holds",
+      "EU fines TikTok record $2bn",
+      "Germany and Japan speed up arms",
+      "ICC warrants for Venezuela aides"
+    ],
+    "markets": "Midday: SMI +0.4% (14,730), S&P 500 +3.0% at Thursday's close, EUR/CHF 0.9285."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship",
+      "u": "https://semafor.com/s/czj9zaqjjz"
+    },
+    {
+      "t": "Semafor Flagship (Asia edition)",
+      "u": "https://semafor.com/s/w02dj5s0l0"
+    },
+    {
+      "t": "Semafor Africa",
+      "u": "https://semafor.com/s/4vwpu5xvxj"
+    },
+    {
+      "t": "The Rundown AI",
+      "u": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets"
+    },
+    {
+      "t": "BlingBling",
+      "u": "https://blingbling.substack.com/p/in-ewiger-sicherheit"
+    },
+    {
+      "t": "Forbes",
+      "u": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+    },
+    {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+      "t": "TechCrunch",
+      "u": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    }
+  ],
+  "pdf": "daily/2026-12-18.pdf"
+}

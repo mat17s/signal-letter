@@ -1,7 +1,6 @@
 {
-  "date": "2026-12-17",
-  "label": "Thursday, 17 December 2026",
   "btc": {},
+  "date": "2026-12-17",
   "glance": {
     "heads": [
       "Lutnick faces Senate on Nvidia chips",
@@ -11,6 +10,7 @@
       "Trump vetoes 2nd Epstein files bill",
       "UN chief race deadlocked"
     ],
+    "markets": "Midday: SMI +0.1% (14,657), S&P 500 +1.2% at Wednesday's close, EUR/CHF 0.9299.",
     "top": [
       "Commerce Secretary Lutnick testifies to the Senate over lax chip controls on China.",
       "The ECB and Bank of England were set for quarter-point hikes; Japan follows Friday.",
@@ -18,159 +18,30 @@
       "Iran strikes more tankers in Hormuz and now targets transfer ships off Oman.",
       "Trump vetoes the Epstein Files Transparency Act II; the House moves to override.",
       "The Security Council is deadlocked on a successor to Guterres, whose term ends 31 December."
-    ],
-    "markets": "Midday: SMI +0.1% (14,657), S&P 500 +1.2% at Wednesday's close, EUR/CHF 0.9299."
+    ]
   },
-  "top": [
-    {
-      "title": "Howard Lutnick faces the US Senate as the Nvidia scandal moves from the chipmaker to Trump's cabinet",
-      "why": "The question is now who in Washington let Nvidia chips reach China, not only what Nvidia did.",
-      "fact": "US Commerce Secretary Howard Lutnick was due before the Senate Banking Committee at 9:00 Washington time (15:00 Zurich) after a subpoena, facing questions over why his department did not blacklist the reseller Megaspeed earlier and when he learned that Nvidia technology was unlawfully reaching China. Lutnick has called the accusations of lax export enforcement 'bogus'. Republican lawmakers also want to look at the Treasury's role, and Democrats take control of Congress in January, so more hearings are likely.",
-      "opinion": [
-        {
-          "who": "International Intrigue",
-          "text": "expects a hearing full of 'do not recall' answers."
-        }
-      ],
-      "claude": "Huang's public claims of closeness to Lutnick are what make this political: the more the scandal is about enforcement, the harder it is for the White House to treat it as one company's problem.",
-      "src": [
-        {
-          "t": "Semafor Flagship: Lutnick faces the US Senate",
-          "u": "https://semafor.com/s/d2kw03itef"
-        },
-        {
-          "t": "International Intrigue: Strip tease (Cameo of the day)",
-          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-08c5dbccac8e4e2e"
-        }
-      ]
-    },
-    {
-      "title": "The ECB and the Bank of England were set to raise rates by a quarter point today, with the Bank of Japan to follow on Friday",
-      "why": "Three hikes in 36 hours after the Fed's: the world's big central banks are tightening together, but not for long.",
-      "fact": "Economists widely expected quarter-point hikes from the European Central Bank and the Bank of England on Thursday, after a similar move by the US Federal Reserve, with the Bank of Japan due on Friday; for the ECB it would be the third hike of the year. All four face inflation above target. Traders bet on at least three more Fed hikes by next summer, while weaker growth in the UK and the eurozone points to an earlier pause there.",
-      "claude": "For Switzerland the gap matters more than the hikes: if the ECB pauses while the Fed keeps going, the franc's strength against the euro is likely to last into 2027.",
-      "src": [
-        {
-          "t": "Semafor Flagship: Central banks turn hawkish",
-          "u": "https://semafor.com/s/st6tej44pq"
-        },
-        {
-          "t": "Khaleej Times: ECB set to close tumultuous year with third rate hike",
-          "u": "https://www.khaleejtimes.com/business/ecb-set-to-close-tumultuous-year-with-third-rate-hike-2"
-        }
-      ]
-    },
-    {
-      "title": "China's 10-year bond yield falls below 1.5% for the first time as investors price a deeper slowdown",
-      "why": "A record-low yield while the rest of the world hikes rates says China is fighting deflation, not inflation.",
-      "fact": "China's 10-year government bond yield dipped below 1.5% for the first time on record. Fixed-asset investment over the first 11 months contracted at the fastest pace since the pandemic, and Bank of America's global fund manager survey listed a Chinese recession as a top tail risk for the first time in almost 11 years, although only about 2% of managers rank it first. Luxury sales in China have also slumped; LVMH has about 400 fewer shops there than two years ago.",
-      "opinion": [
-        {
-          "who": "International Intrigue",
-          "text": "argues China cannot export its way out of a domestic deflationary spiral forever."
-        }
-      ],
-      "claude": "Falling Chinese yields while Western ones rise mean more cheap Chinese exports to Europe, the same pressure behind Germany's car-plant closures.",
-      "src": [
-        {
-          "t": "Semafor Flagship: China's economic slowdown",
-          "u": "https://semafor.com/s/294kc9t22d"
-        },
-        {
-          "t": "Bloomberg: China recession risk is back on BofA's radar",
-          "u": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade"
-        }
-      ]
-    },
-    {
-      "title": "Iran launches a new round of attacks on tankers in the Strait of Hormuz and widens its campaign to the Gulf of Oman",
-      "why": "Oil flows have nearly recovered, so new strikes test how long the workarounds hold; Brent is near $88.",
-      "fact": "Iran attacked tankers in the Strait of Hormuz on Wednesday and has begun targeting transfer tankers in the Gulf of Oman. Middle East oil shipments had been nearing pre-war levels in recent weeks as exporters found workarounds, after the war at first cost Gulf exporters up to $2 billion a day by some estimates. Israel's new prime minister Gadi Eisenkot has signalled openness to diplomacy with Iran, but no end to the war is in sight.",
-      "claude": "The details of Wednesday's strikes come from one outlet so far, so treat the scale as unconfirmed; the trend, attacks moving further from Hormuz to where tankers transfer cargo, is the part to watch.",
-      "unc": true,
-      "src": [
-        {
-          "t": "Semafor Flagship (Asia edition): Iran strikes tankers in Hormuz",
-          "u": "https://semafor.com/s/gekxiz1np2"
-        }
-      ]
-    },
-    {
-      "title": "Trump vetoes the second Epstein files bill at the midnight deadline; House Speaker Johnson schedules an override vote",
-      "why": "A veto against a bipartisan majority tests how much control Trump still has over his own party.",
-      "fact": "President Trump vetoed the bipartisan Epstein Files Transparency Act II, which would have forced the Justice Department to release more Epstein records, saying it would harm innocent victims and witnesses. House Speaker Mike Johnson fast-tracked a vote to override the veto for Thursday morning; the bill had passed with veto-proof majorities.",
-      "opinion": [
-        {
-          "who": "International Intrigue",
-          "text": "calls it 'toxic' and says it shows how little fear Trump still commands on Capitol Hill."
-        }
-      ],
-      "claude": "If the override passes, as the original margins suggest, it would be one of the rare times Congress overrides Trump.",
-      "src": [
-        {
-          "t": "White House: Congressional bill H.R. 185 vetoed",
-          "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
-        },
-        {
-          "t": "NBC News: New Epstein files bill",
-          "u": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
-        }
-      ]
-    },
-    {
-      "title": "The UN Security Council is deadlocked over who succeeds António Guterres, two weeks before his term ends",
-      "why": "The UN could start 2027 without a chosen leader, with Sudan at the centre of the fight.",
-      "fact": "The latest Security Council straw poll left the race for UN secretary-general deadlocked. The UK is blocking the UAE's Lana Nusseibeh, who was the public face of her country's engagement in Sudan, where the UAE is accused of backing a militia blamed for atrocities, while the US and Russia are vetoing Costa Rica's Rebeca Grynspan, the front-runner. Guterres's term ends on 31 December.",
-      "opinion": [
-        {
-          "who": "International Intrigue",
-          "text": "suspects China also opposes Nusseibeh but is happy to let London take the heat as the only veto."
-        }
-      ],
-      "src": [
-        {
-          "t": "Semafor Flagship: UN stalemate over Sudan allegations",
-          "u": "https://semafor.com/s/7ylrsqwlju"
-        },
-        {
-          "t": "The Guardian: Prospect of leaderless UN exposes deep divisions",
-          "u": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures"
-        }
-      ]
-    }
-  ],
+  "label": "Thursday, 17 December 2026",
+  "number": {
+    "text": "China's 10-year government bond yield fell below this level for the first time on record (Semafor).",
+    "value": "1.5%"
+  },
+  "pdf": "daily/2026-12-17.pdf",
+  "podcast": {
+    "episode": "Interview with Neema Parvini on elite theory (16 Dec)",
+    "show": "Peter McCormack",
+    "url": "https://petermccormack.substack.com/p/the-permanent-state",
+    "why": "Elite theory explained: how entrenched elites are built and why replacing them takes more than elections."
+  },
   "reads": {
-    "mainstream": {
-      "title": "International Intrigue: Transnistria re-elects a pro-Moscow leader and is broke the next day",
-      "fact": "Transnistria, the breakaway strip between Moldova and Ukraine that no UN member recognises, elected deputy prime minister Neagu as president on Sunday, keeping its pro-Moscow line. A day later it declared a 30-day economic emergency: since Ukraine sealed the border and ended Russian gas transit, its economy has shrunk by nearly 20%, and Moldova is ending its VAT-free status step by step, adding raw materials and oil next month and gas and electricity by April. Sixteen countries, Moldova among them, have demanded that Russia withdraw its remaining 1,500 troops.",
-      "opinion": [
-        {
-          "who": "International Intrigue",
-          "text": "cites a poll in which half of Transnistrians now back reintegration with Moldova and asks whether Europe's oldest frozen conflict is starting to thaw."
-        }
-      ],
-      "claude": "This is the quiet side of the Ukraine war: Russia's reach shrinks where it cannot supply, and a peaceful reintegration would ease Moldova's EU path.",
-      "src": [
-        {
-          "t": "International Intrigue: Strip tease",
-          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-08c5dbccac8e4e2e"
-        },
-        {
-          "t": "Zona de Securitate: Support for reintegration grows in Transnistria (poll)",
-          "u": "https://zonadesecuritate.md/sondaj-sprijinul-pentru-reintegrare-creste-in-regiunea-transnistreana-fiecare-al-doilea-locuitor-ar-vota-pentru/"
-        }
-      ]
-    },
     "ai": {
-      "title": "Four US states sue OpenAI, Anthropic, Google and others to freeze 'high-risk AI' until outside monitors approve it",
+      "claude": "The suit turns the labs' own safety warnings into legal evidence, a real test of whether they were meant. But a US court cannot stop releases abroad, which undercuts the plaintiffs' own argument that slowing US labs slows China.",
       "fact": "Attorneys general from four states sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese labs in federal court in Rhode Island, asking for a halt to the training and release of the most dangerous models until independent monitors deem them safe. They want labs to spend at most 10% of compute on advancing AI and at least 10% on safety, and they quote the labs' own warnings, including Dario Amodei's support for court orders on risky models, as evidence. Kentucky's attorney general said the target is not the chat tools most people use.",
       "opinion": [
         {
-          "who": "The Rundown AI",
-          "text": "says the labs asked to be regulated and now face rules written by someone else."
+          "text": "says the labs asked to be regulated and now face rules written by someone else.",
+          "who": "The Rundown AI"
         }
       ],
-      "claude": "The suit turns the labs' own safety warnings into legal evidence, a real test of whether they were meant. But a US court cannot stop releases abroad, which undercuts the plaintiffs' own argument that slowing US labs slows China.",
       "src": [
         {
           "t": "The Rundown AI: Four states sue AI labs over safety risks",
@@ -184,40 +55,47 @@
           "t": "NPR: State lawsuits on AI safety",
           "u": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
         }
-      ]
+      ],
+      "title": "Four US states sue OpenAI, Anthropic, Google and others to freeze 'high-risk AI' until outside monitors approve it"
     },
     "austrian": {
-      "title": "Doomberg: the Iran war is costing Qatar its place in the LNG market, and US exporters are taking it",
+      "claude": "Austrian logic fits here: buyers pay for reliability, and a force majeure is remembered for years. But LNG contracts run for decades and Qatar's gas is among the cheapest to produce, so once the shooting stops, price may win back much of what reliability lost.",
       "fact": "QatarEnergy had about 10 Bcf/d of LNG export capacity at the end of 2025 and was investing to raise it by 85% by 2030. Since the war began, Iranian missiles have damaged Ras Laffan, exports have only recovered to about half of pre-war levels, the company has declared force majeure on long-term contracts, and its expansion has been delayed.",
       "opinion": [
         {
-          "who": "Doomberg",
-          "text": "argues that US Gulf Coast exporters, whose new capacity came online just as Qatar's went dark, are taking the market for good, which is why Qatar is pushing so hard to mediate an end to the war."
+          "text": "argues that US Gulf Coast exporters, whose new capacity came online just as Qatar's went dark, are taking the market for good, which is why Qatar is pushing so hard to mediate an end to the war.",
+          "who": "Doomberg"
         }
       ],
-      "claude": "Austrian logic fits here: buyers pay for reliability, and a force majeure is remembered for years. But LNG contracts run for decades and Qatar's gas is among the cheapest to produce, so once the shooting stops, price may win back much of what reliability lost.",
       "src": [
         {
           "t": "Doomberg: Collateral Damage",
           "u": "https://newsletter.doomberg.com/p/collateral-damage"
         }
-      ]
+      ],
+      "title": "Doomberg: the Iran war is costing Qatar its place in the LNG market, and US exporters are taking it"
+    },
+    "mainstream": {
+      "claude": "This is the quiet side of the Ukraine war: Russia's reach shrinks where it cannot supply, and a peaceful reintegration would ease Moldova's EU path.",
+      "fact": "Transnistria, the breakaway strip between Moldova and Ukraine that no UN member recognises, elected deputy prime minister Neagu as president on Sunday, keeping its pro-Moscow line. A day later it declared a 30-day economic emergency: since Ukraine sealed the border and ended Russian gas transit, its economy has shrunk by nearly 20%, and Moldova is ending its VAT-free status step by step, adding raw materials and oil next month and gas and electricity by April. Sixteen countries, Moldova among them, have demanded that Russia withdraw its remaining 1,500 troops.",
+      "opinion": [
+        {
+          "text": "cites a poll in which half of Transnistrians now back reintegration with Moldova and asks whether Europe's oldest frozen conflict is starting to thaw.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "International Intrigue: Strip tease",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-08c5dbccac8e4e2e"
+        },
+        {
+          "t": "Zona de Securitate: Support for reintegration grows in Transnistria (poll)",
+          "u": "https://zonadesecuritate.md/sondaj-sprijinul-pentru-reintegrare-creste-in-regiunea-transnistreana-fiecare-al-doilea-locuitor-ar-vota-pentru/"
+        }
+      ],
+      "title": "International Intrigue: Transnistria re-elects a pro-Moscow leader and is broke the next day"
     }
-  },
-  "number": {
-    "value": "1.5%",
-    "text": "China's 10-year government bond yield fell below this level for the first time on record (Semafor)."
-  },
-  "podcast": {
-    "show": "Peter McCormack",
-    "episode": "Interview with Neema Parvini on elite theory (16 Dec)",
-    "url": "https://petermccormack.substack.com/p/the-permanent-state",
-    "why": "Elite theory explained: how entrenched elites are built and why replacing them takes more than elections."
-  },
-  "thread": {
-    "slug": "iran-war",
-    "title": "Iran war & Hormuz",
-    "text": "Iran launched new tanker strikes in Hormuz and began targeting transfer tankers in the Gulf of Oman, even as Middle East oil shipments neared pre-war levels."
   },
   "sources": [
     {
@@ -245,5 +123,127 @@
       "u": "https://petermccormack.substack.com/p/the-permanent-state"
     }
   ],
-  "pdf": "daily/2026-12-17.pdf"
+  "thread": {
+    "slug": "iran-war",
+    "text": "Iran launched new tanker strikes in Hormuz and began targeting transfer tankers in the Gulf of Oman, even as Middle East oil shipments neared pre-war levels.",
+    "title": "Iran war & Hormuz"
+  },
+  "top": [
+    {
+      "claude": "Huang's public claims of closeness to Lutnick are what make this political: the more the scandal is about enforcement, the harder it is for the White House to treat it as one company's problem.",
+      "fact": "US Commerce Secretary Howard Lutnick was due before the Senate Banking Committee at 9:00 Washington time (15:00 Zurich) after a subpoena, facing questions over why his department did not blacklist the reseller Megaspeed earlier and when he learned that Nvidia technology was unlawfully reaching China. Lutnick has called the accusations of lax export enforcement 'bogus'. Republican lawmakers also want to look at the Treasury's role, and Democrats take control of Congress in January, so more hearings are likely.",
+      "opinion": [
+        {
+          "text": "expects a hearing full of 'do not recall' answers.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Lutnick faces the US Senate",
+          "u": "https://semafor.com/s/d2kw03itef"
+        },
+        {
+          "t": "International Intrigue: Strip tease (Cameo of the day)",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-08c5dbccac8e4e2e"
+        }
+      ],
+      "title": "Howard Lutnick faces the US Senate as the Nvidia scandal moves from the chipmaker to Trump's cabinet",
+      "why": "The question is now who in Washington let Nvidia chips reach China, not only what Nvidia did."
+    },
+    {
+      "claude": "For Switzerland the gap matters more than the hikes: if the ECB pauses while the Fed keeps going, the franc's strength against the euro is likely to last into 2027.",
+      "fact": "Economists widely expected quarter-point hikes from the European Central Bank and the Bank of England on Thursday, after a similar move by the US Federal Reserve, with the Bank of Japan due on Friday; for the ECB it would be the third hike of the year. All four face inflation above target. Traders bet on at least three more Fed hikes by next summer, while weaker growth in the UK and the eurozone points to an earlier pause there.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Central banks turn hawkish",
+          "u": "https://semafor.com/s/st6tej44pq"
+        },
+        {
+          "t": "Khaleej Times: ECB set to close tumultuous year with third rate hike",
+          "u": "https://www.khaleejtimes.com/business/ecb-set-to-close-tumultuous-year-with-third-rate-hike-2"
+        }
+      ],
+      "title": "The ECB and the Bank of England were set to raise rates by a quarter point today, with the Bank of Japan to follow on Friday",
+      "why": "Three hikes in 36 hours after the Fed's: the world's big central banks are tightening together, but not for long."
+    },
+    {
+      "claude": "Falling Chinese yields while Western ones rise mean more cheap Chinese exports to Europe, the same pressure behind Germany's car-plant closures.",
+      "fact": "China's 10-year government bond yield dipped below 1.5% for the first time on record. Fixed-asset investment over the first 11 months contracted at the fastest pace since the pandemic, and Bank of America's global fund manager survey listed a Chinese recession as a top tail risk for the first time in almost 11 years, although only about 2% of managers rank it first. Luxury sales in China have also slumped; LVMH has about 400 fewer shops there than two years ago.",
+      "opinion": [
+        {
+          "text": "argues China cannot export its way out of a domestic deflationary spiral forever.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: China's economic slowdown",
+          "u": "https://semafor.com/s/294kc9t22d"
+        },
+        {
+          "t": "Bloomberg: China recession risk is back on BofA's radar",
+          "u": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade"
+        }
+      ],
+      "title": "China's 10-year bond yield falls below 1.5% for the first time as investors price a deeper slowdown",
+      "why": "A record-low yield while the rest of the world hikes rates says China is fighting deflation, not inflation."
+    },
+    {
+      "claude": "The details of Wednesday's strikes come from one outlet so far, so treat the scale as unconfirmed; the trend, attacks moving further from Hormuz to where tankers transfer cargo, is the part to watch.",
+      "fact": "Iran attacked tankers in the Strait of Hormuz on Wednesday and has begun targeting transfer tankers in the Gulf of Oman. Middle East oil shipments had been nearing pre-war levels in recent weeks as exporters found workarounds, after the war at first cost Gulf exporters up to $2 billion a day by some estimates. Israel's new prime minister Gadi Eisenkot has signalled openness to diplomacy with Iran, but no end to the war is in sight.",
+      "src": [
+        {
+          "t": "Semafor Flagship (Asia edition): Iran strikes tankers in Hormuz",
+          "u": "https://semafor.com/s/gekxiz1np2"
+        }
+      ],
+      "title": "Iran launches a new round of attacks on tankers in the Strait of Hormuz and widens its campaign to the Gulf of Oman",
+      "unc": true,
+      "why": "Oil flows have nearly recovered, so new strikes test how long the workarounds hold; Brent is near $88."
+    },
+    {
+      "claude": "If the override passes, as the original margins suggest, it would be one of the rare times Congress overrides Trump.",
+      "fact": "President Trump vetoed the bipartisan Epstein Files Transparency Act II, which would have forced the Justice Department to release more Epstein records, saying it would harm innocent victims and witnesses. House Speaker Mike Johnson fast-tracked a vote to override the veto for Thursday morning; the bill had passed with veto-proof majorities.",
+      "opinion": [
+        {
+          "text": "calls it 'toxic' and says it shows how little fear Trump still commands on Capitol Hill.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "White House: Congressional bill H.R. 185 vetoed",
+          "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+        },
+        {
+          "t": "NBC News: New Epstein files bill",
+          "u": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+        }
+      ],
+      "title": "Trump vetoes the second Epstein files bill at the midnight deadline; House Speaker Johnson schedules an override vote",
+      "why": "A veto against a bipartisan majority tests how much control Trump still has over his own party."
+    },
+    {
+      "fact": "The latest Security Council straw poll left the race for UN secretary-general deadlocked. The UK is blocking the UAE's Lana Nusseibeh, who was the public face of her country's engagement in Sudan, where the UAE is accused of backing a militia blamed for atrocities, while the US and Russia are vetoing Costa Rica's Rebeca Grynspan, the front-runner. Guterres's term ends on 31 December.",
+      "opinion": [
+        {
+          "text": "suspects China also opposes Nusseibeh but is happy to let London take the heat as the only veto.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: UN stalemate over Sudan allegations",
+          "u": "https://semafor.com/s/7ylrsqwlju"
+        },
+        {
+          "t": "The Guardian: Prospect of leaderless UN exposes deep divisions",
+          "u": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures"
+        }
+      ],
+      "title": "The UN Security Council is deadlocked over who succeeds António Guterres, two weeks before his term ends",
+      "why": "The UN could start 2027 without a chosen leader, with Sudan at the centre of the fight."
+    }
+  ]
 }

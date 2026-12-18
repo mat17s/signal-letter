@@ -1,7 +1,6 @@
 {
-  "date": "2026-12-16",
-  "label": "Wednesday, 16 December 2026",
   "btc": {},
+  "date": "2026-12-16",
   "glance": {
     "heads": [
       "G20 ends with a thin declaration",
@@ -11,6 +10,7 @@
       "Dow wipes out its 2026 gains",
       "Modi in Brussels to close EU deal"
     ],
+    "markets": "Midday: SMI −0.6% (14,662), S&P 500 −1.3% at Tuesday's close, EUR/CHF 0.9332.",
     "top": [
       "The Miami G20 ends without Ukraine or climate in its text; Lula refuses to sign.",
       "Jensen Huang reportedly admits more affairs with foreign nationals; Nvidia is down by half.",
@@ -18,169 +18,24 @@
       "Washington renews a $20 billion swap line for Argentina after a new IMF loan.",
       "The Dow erases its 2026 gains as sticky inflation revives rate-hike fears.",
       "Modi ends a world trade tour in Brussels as India opens its first rare-earth magnet plant."
-    ],
-    "markets": "Midday: SMI −0.6% (14,662), S&P 500 −1.3% at Tuesday's close, EUR/CHF 0.9332."
+    ]
   },
-  "top": [
-    {
-      "title": "The Miami G20 ends with a thin declaration that leaves out Ukraine and climate; Lula refuses to sign",
-      "why": "The summit showed the limits of US convening power, and the US–China truce is the only real deliverable to watch.",
-      "fact": "The G20 at Trump's Doral resort closed with a declaration that does not mention the wars in Ukraine and Iran or climate change, the first omission of climate in 18 years. Brazil's Lula was the only leader who refused to sign it, which under consensus rules turns it into a chair's statement. Canada, Mexico and Brazil used the summit to launch a trade group of their own built around WTO rules. Trump rejected any international body to regulate AI and said he would discuss 'potential guardrails' with Xi instead; after their dinner, the US trade representative spoke positively about extending the tariff truce that runs out on 10 January.",
-      "opinion": [
-        {
-          "who": "Semafor's Andy Browne",
-          "text": "argues the global economy is more out of balance than at any time since 2008, yet the G20 can no longer agree that coordinated action is needed."
-        }
-      ],
-      "claude": "A truce extension would be welcome but is not a settlement: chips, rare earths and the proposed Chinese-car ban all remain open. The middle-power trade group matters more as a signal than as trade, since Canada and Mexico still send most exports to the US.",
-      "src": [
-        {
-          "t": "Semafor Flagship: Fractured G20 meeting concludes; US and China extend trade truce",
-          "u": "https://semafor.com/s/doztu0nlsj"
-        },
-        {
-          "t": "Semafor Flagship (Asia): Trump rejects calls for global AI body",
-          "u": "https://semafor.com/s/6j6h3tof8b"
-        },
-        {
-          "t": "International Intrigue: Summit feels off",
-          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b7d04e9effe667d7"
-        },
-        {
-          "t": "Rio Times: Lula ready to reject US G20 summit text",
-          "u": "https://www.riotimesonline.com/lula-ready-reject-us-g20-summit-text/"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia's Jensen Huang reportedly admits more affairs with foreign nationals as New York's attorney general opens a probe",
-      "why": "The world's key AI chipmaker now faces months of political scrutiny on top of a halved share price.",
-      "fact": "In a closed-door congressional hearing, Huang reportedly admitted to affairs with at least two more foreign women, raising questions about discrepancies in his earlier testimony under oath. New York's attorney general is investigating what Nvidia's board and executives knew about his affairs and his dealings with a woman US officials suspect of links to Chinese intelligence. Nvidia's market value has roughly halved from its October peak, a loss of about $2.9 trillion, and the shares now trade below where they were before Huang returned as CEO.",
-      "opinion": [
-        {
-          "who": "JPMorgan analysts",
-          "text": "expect 'months of scrutiny and headline risk' once the incoming Democrat-led Congress sits."
-        }
-      ],
-      "claude": "The business case and the governance case have separated: demand for Nvidia chips is not the issue, trust in its leadership is.",
-      "src": [
-        {
-          "t": "Semafor Flagship: Huang admits to more affairs",
-          "u": "https://semafor.com/s/doztu0nlsj"
-        },
-        {
-          "t": "International Intrigue (citing NYT): Serial offender",
-          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b7d04e9effe667d7"
-        },
-        {
-          "t": "The Standard (HK): Huang reveals timeline of affair",
-          "u": "https://www.thestandard.com.hk/world/article/350424/Jensen-Huang-reveals-timeline-of-sexual-affair-with-Alice-Huang-admits-relationship-with-Nvidia-exec"
-        }
-      ]
-    },
-    {
-      "title": "Russia and Ukraine begin their largest prisoner swap in Belarus as US AI labs expose a Russian recruiting ring",
-      "why": "Prisoner swaps are the one lane where Kyiv and Moscow still cooperate while Russia scours the world for soldiers.",
-      "fact": "US envoys Witkoff and Kushner are in Belarus to oversee the largest prisoner exchange of the war, with about 1,702 soldiers to be freed by each side in stages across the Belarus–Ukraine border, according to CNN as cited by International Intrigue. Anthropic, OpenAI and Meta said they had disrupted a Russian operation that used AI to lure men from Africa and Latin America to fight against Ukraine. At the G20, Germany's Merz confronted Russia's Lavrov over Russian losses he put at about 700,000.",
-      "unc": "The AI labs' disclosure is reported here via Semafor only; earlier reports (Politico, Sept.) described similar Russian recruiting through Western platforms.",
-      "opinion": [
-        {
-          "who": "International Intrigue",
-          "text": "argues the swap hints at nothing bigger: the envoys get a win and Lukashenko gets a chance to court sanctions relief."
-        }
-      ],
-      "claude": "The recruiting ring and the casualty figures point the same way: Russia's limiting factor is men, not money.",
-      "src": [
-        {
-          "t": "International Intrigue (citing CNN): Belarus, prisoner exchange",
-          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b7d04e9effe667d7"
-        },
-        {
-          "t": "Semafor Flagship (Asia): AI labs reveal Russian recruiting operation",
-          "u": "https://semafor.com/s/6j6h3tof8b"
-        },
-        {
-          "t": "Liga.net (citing Politico): Western platforms help Russia recruit foreigners",
-          "u": "https://news.liga.net/en/amp/war/news/politico-western-platforms-are-helping-russia-recruit-foreigners-to-fight-in-the-war-against-ukraine"
-        }
-      ]
-    },
-    {
-      "title": "US Treasury renews a $20 billion swap line for Argentina days after a new IMF loan",
-      "why": "Washington is again backing Milei financially ahead of his 2027 re-election bid, as his economy slips into recession.",
-      "fact": "Treasury Secretary Scott Bessent renewed a $20 billion currency swap line with Argentina, just after the IMF announced almost $1 billion in financing for Buenos Aires. Treasury already stepped in last year to support the peso before the midterm elections. Argentina's economy fell into a technical recession last quarter and Milei's approval has dropped as voters tire of austerity.",
-      "unc": "The renewal is reported via Semafor's Flagship and Business briefings; no second outlet confirmed it before press time.",
-      "claude": "A swap line is a backstop, not growth: it buys calm for the peso but does nothing for the recession that is eroding Milei's support. US backing for one candidate's currency also makes the 2027 vote partly a referendum on Washington.",
-      "src": [
-        {
-          "t": "Semafor Flagship: US renews Argentine swap line",
-          "u": "https://semafor.com/s/doztu0nlsj"
-        },
-        {
-          "t": "Semafor Business: Bessent renews $20 billion Argentina debt swap line",
-          "u": "https://semafor.com/s/7ypwxjf9nc"
-        }
-      ]
-    },
-    {
-      "title": "The Dow erases all of its 2026 gains as sticky inflation revives talk of US rate hikes",
-      "why": "Markets are no longer pricing rate cuts but the risk of hikes, which hits stocks, gold and Bitcoin together.",
-      "fact": "The Dow Jones has fallen about 6% over four sessions and turned negative for the year, as sticky inflation keeps US rate hikes in view. At Tuesday's close the Dow was down 1.6% on the day and the S&P 500 1.3%; on Wednesday morning the SMI was down 0.6%, gold 1.2% and Bitcoin 3.3%, while the US 10-year yield held near 4.84%.",
-      "claude": "When stocks, gold and Bitcoin fall together, the driver is the price of money, not any one asset's story. The next US inflation figures will show whether this is a lasting turn.",
-      "src": [
-        {
-          "t": "International Intrigue (citing NBR): Dow turns negative for 2026",
-          "u": "https://www.nbr.co.nz/morning-brew/dow-turns-negative-for-2026-as-prices-keep-us-rate-hikes-in-view/"
-        },
-        {
-          "t": "The Signal-Letter markets table (12:15 CET)",
-          "u": "https://mat17s.github.io/signal-letter/"
-        }
-      ]
-    },
-    {
-      "title": "Modi ends a world trade tour in Brussels as India opens its first rare-earth magnet plant",
-      "why": "India is turning from trade blocker to deal-maker and is building its own supply chains away from China.",
-      "fact": "Prime Minister Modi was due in Brussels to finalise another trade deal and dine with EU leaders, ending a globe-spanning tour after the US–India deal signed at the G20. India has also opened its first commercial plant for sintered rare-earth magnets, used in everything from phones to weapons, to reduce reliance on China; full capacity is not expected until 2029 and India still imports much of the feedstock.",
-      "claude": "US tariffs did what years of talks did not: they pushed India to sign deals. For Europe and Switzerland an EU–India pact raises the bar for access to the market Bern also negotiated with.",
-      "src": [
-        {
-          "t": "Semafor Flagship: Modi ends global trade blitz",
-          "u": "https://semafor.com/s/doztu0nlsj"
-        },
-        {
-          "t": "Al Jazeera: India opens rare-earth magnet facility",
-          "u": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters"
-        },
-        {
-          "t": "International Intrigue: India, opposites attract",
-          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b7d04e9effe667d7"
-        }
-      ]
-    }
-  ],
+  "label": "Wednesday, 16 December 2026",
+  "number": {
+    "text": "Armed conflicts in 2025, roughly double the 1990s annual average, according to the International Institute for Strategic Studies (via Semafor).",
+    "value": "140"
+  },
+  "pdf": "daily/2026-12-16.pdf",
+  "podcast": {
+    "episode": "Pat Gelsinger on China, the AI race and self-policing AI (16 Dec)",
+    "show": "Semafor: Future Proof",
+    "url": "https://semafor.com/s/gx6hc4wywk",
+    "why": "The former Intel CEO calls the labs' case for government regulation a 'bogus argument' and says the US should stay paranoid about China."
+  },
   "reads": {
-    "mainstream": {
-      "title": "Semafor Business: the 'Buy America' trade is souring as funds bring their money home",
-      "fact": "Denmark's largest pension fund is selling US stocks and buying domestic shares, China Investment Corp. is pulling back its commitments to Wall Street managers, and Saudi Arabia's PIF has signed deals with fund managers to support its local property market. The UAE is demanding tougher terms from Western financial firms so that its own economy benefits from the money it hands them.",
-      "opinion": [
-        {
-          "who": "Semafor Business",
-          "text": "frames it as 'country-first' capital replacing the habit of parking savings in US markets."
-        }
-      ],
-      "claude": "For a Swiss investor this matters because US stocks have been the default home for global savings; if sovereign and pension money keeps drifting home, the US premium narrows even without a crash.",
-      "src": [
-        {
-          "t": "Semafor Business: 'Buy America' trade trap",
-          "u": "https://semafor.com/s/7ypwxjf9nc"
-        }
-      ]
-    },
     "ai": {
-      "title": "Anthropic says about 43,000 Claude agents now run at once inside the company, eight for every employee",
-      "fact": "Anthropic published data showing about 43,000 Claude agents running simultaneously on its most-used internal platform against roughly 5,300 employees. Agent working time has risen about 500-fold since autumn 2025, its heaviest users run 50 or more agents at once (up from 7 in March), and coding agents land a first code change in about three days against about 16 for a typical 2025 new hire. OpenAI separately reported that agents now produce about three-quarters of its business customers' AI output.",
       "claude": "These are the company's own numbers about its own product, so treat them as a direction, not a benchmark. The more useful contrast is OpenAI's data: even top corporate users barely touch plugins or computer use, so the gap between AI labs and everyone else is widening, not closing.",
+      "fact": "Anthropic published data showing about 43,000 Claude agents running simultaneously on its most-used internal platform against roughly 5,300 employees. Agent working time has risen about 500-fold since autumn 2025, its heaviest users run 50 or more agents at once (up from 7 in March), and coding agents land a first code change in about three days against about 16 for a typical 2025 new hire. OpenAI separately reported that agents now produce about three-quarters of its business customers' AI output.",
       "src": [
         {
           "t": "Anthropic: Scaling agents",
@@ -194,40 +49,43 @@
           "t": "OpenAI: Enterprise AI data",
           "u": "https://openai.com/signals/enterprise-data/"
         }
-      ]
+      ],
+      "title": "Anthropic says about 43,000 Claude agents now run at once inside the company, eight for every employee"
     },
     "austrian": {
-      "title": "Leon Wankum: tokenising real estate makes it easier to trade, not more abundant",
+      "claude": "The scarcity point is sound: splitting a building into a million tokens adds no flats. The counter-argument is that cheap money and tight zoning, not the lack of a better savings asset, drive house prices, and that tokenisation can also fund new construction, which Wankum concedes.",
       "fact": "In The Bitcoin Newsletter (#45), real-estate investor Leon Wankum examines tokenised property: tokens are digital claims that still depend on land registries, courts and platform operators, because a blockchain cannot verify that a building exists or that a claim is enforceable.",
       "opinion": [
         {
-          "who": "Leon Wankum",
-          "text": "argues that housing carries a monetary premium because people use it to store savings; tokenisation draws even more capital into a scarce asset and pushes prices up, while Bitcoin removes the reason to save in property."
+          "text": "argues that housing carries a monetary premium because people use it to store savings; tokenisation draws even more capital into a scarce asset and pushes prices up, while Bitcoin removes the reason to save in property.",
+          "who": "Leon Wankum"
         }
       ],
-      "claude": "The scarcity point is sound: splitting a building into a million tokens adds no flats. The counter-argument is that cheap money and tight zoning, not the lack of a better savings asset, drive house prices, and that tokenisation can also fund new construction, which Wankum concedes.",
       "src": [
         {
           "t": "The Bitcoin Newsletter: Tokenization and Real Estate, The Monetary Dimension",
           "u": "https://leonwankum.substack.com/p/tokenization-and-real-estate"
         }
-      ]
+      ],
+      "title": "Leon Wankum: tokenising real estate makes it easier to trade, not more abundant"
+    },
+    "mainstream": {
+      "claude": "For a Swiss investor this matters because US stocks have been the default home for global savings; if sovereign and pension money keeps drifting home, the US premium narrows even without a crash.",
+      "fact": "Denmark's largest pension fund is selling US stocks and buying domestic shares, China Investment Corp. is pulling back its commitments to Wall Street managers, and Saudi Arabia's PIF has signed deals with fund managers to support its local property market. The UAE is demanding tougher terms from Western financial firms so that its own economy benefits from the money it hands them.",
+      "opinion": [
+        {
+          "text": "frames it as 'country-first' capital replacing the habit of parking savings in US markets.",
+          "who": "Semafor Business"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Business: 'Buy America' trade trap",
+          "u": "https://semafor.com/s/7ypwxjf9nc"
+        }
+      ],
+      "title": "Semafor Business: the 'Buy America' trade is souring as funds bring their money home"
     }
-  },
-  "number": {
-    "value": "140",
-    "text": "Armed conflicts in 2025, roughly double the 1990s annual average, according to the International Institute for Strategic Studies (via Semafor)."
-  },
-  "podcast": {
-    "show": "Semafor: Future Proof",
-    "episode": "Pat Gelsinger on China, the AI race and self-policing AI (16 Dec)",
-    "url": "https://semafor.com/s/gx6hc4wywk",
-    "why": "The former Intel CEO calls the labs' case for government regulation a 'bogus argument' and says the US should stay paranoid about China."
-  },
-  "thread": {
-    "slug": "us-tariffs",
-    "title": "US tariffs on China, Japan, India and the EU",
-    "text": "After the Trump–Xi dinner, the US trade representative spoke positively about extending the truce that expires on 10 January; no formal extension yet."
   },
   "sources": [
     {
@@ -255,5 +113,147 @@
       "u": "https://leonwankum.substack.com/p/tokenization-and-real-estate"
     }
   ],
-  "pdf": "daily/2026-12-16.pdf"
+  "thread": {
+    "slug": "us-tariffs",
+    "text": "After the Trump–Xi dinner, the US trade representative spoke positively about extending the truce that expires on 10 January; no formal extension yet.",
+    "title": "US tariffs on China, Japan, India and the EU"
+  },
+  "top": [
+    {
+      "claude": "A truce extension would be welcome but is not a settlement: chips, rare earths and the proposed Chinese-car ban all remain open. The middle-power trade group matters more as a signal than as trade, since Canada and Mexico still send most exports to the US.",
+      "fact": "The G20 at Trump's Doral resort closed with a declaration that does not mention the wars in Ukraine and Iran or climate change, the first omission of climate in 18 years. Brazil's Lula was the only leader who refused to sign it, which under consensus rules turns it into a chair's statement. Canada, Mexico and Brazil used the summit to launch a trade group of their own built around WTO rules. Trump rejected any international body to regulate AI and said he would discuss 'potential guardrails' with Xi instead; after their dinner, the US trade representative spoke positively about extending the tariff truce that runs out on 10 January.",
+      "opinion": [
+        {
+          "text": "argues the global economy is more out of balance than at any time since 2008, yet the G20 can no longer agree that coordinated action is needed.",
+          "who": "Semafor's Andy Browne"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Fractured G20 meeting concludes; US and China extend trade truce",
+          "u": "https://semafor.com/s/doztu0nlsj"
+        },
+        {
+          "t": "Semafor Flagship (Asia): Trump rejects calls for global AI body",
+          "u": "https://semafor.com/s/6j6h3tof8b"
+        },
+        {
+          "t": "International Intrigue: Summit feels off",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b7d04e9effe667d7"
+        },
+        {
+          "t": "Rio Times: Lula ready to reject US G20 summit text",
+          "u": "https://www.riotimesonline.com/lula-ready-reject-us-g20-summit-text/"
+        }
+      ],
+      "title": "The Miami G20 ends with a thin declaration that leaves out Ukraine and climate; Lula refuses to sign",
+      "why": "The summit showed the limits of US convening power, and the US–China truce is the only real deliverable to watch."
+    },
+    {
+      "claude": "The business case and the governance case have separated: demand for Nvidia chips is not the issue, trust in its leadership is.",
+      "fact": "In a closed-door congressional hearing, Huang reportedly admitted to affairs with at least two more foreign women, raising questions about discrepancies in his earlier testimony under oath. New York's attorney general is investigating what Nvidia's board and executives knew about his affairs and his dealings with a woman US officials suspect of links to Chinese intelligence. Nvidia's market value has roughly halved from its October peak, a loss of about $2.9 trillion, and the shares now trade below where they were before Huang returned as CEO.",
+      "opinion": [
+        {
+          "text": "expect 'months of scrutiny and headline risk' once the incoming Democrat-led Congress sits.",
+          "who": "JPMorgan analysts"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Flagship: Huang admits to more affairs",
+          "u": "https://semafor.com/s/doztu0nlsj"
+        },
+        {
+          "t": "International Intrigue (citing NYT): Serial offender",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b7d04e9effe667d7"
+        },
+        {
+          "t": "The Standard (HK): Huang reveals timeline of affair",
+          "u": "https://www.thestandard.com.hk/world/article/350424/Jensen-Huang-reveals-timeline-of-sexual-affair-with-Alice-Huang-admits-relationship-with-Nvidia-exec"
+        }
+      ],
+      "title": "Nvidia's Jensen Huang reportedly admits more affairs with foreign nationals as New York's attorney general opens a probe",
+      "why": "The world's key AI chipmaker now faces months of political scrutiny on top of a halved share price."
+    },
+    {
+      "claude": "The recruiting ring and the casualty figures point the same way: Russia's limiting factor is men, not money.",
+      "fact": "US envoys Witkoff and Kushner are in Belarus to oversee the largest prisoner exchange of the war, with about 1,702 soldiers to be freed by each side in stages across the Belarus–Ukraine border, according to CNN as cited by International Intrigue. Anthropic, OpenAI and Meta said they had disrupted a Russian operation that used AI to lure men from Africa and Latin America to fight against Ukraine. At the G20, Germany's Merz confronted Russia's Lavrov over Russian losses he put at about 700,000.",
+      "opinion": [
+        {
+          "text": "argues the swap hints at nothing bigger: the envoys get a win and Lukashenko gets a chance to court sanctions relief.",
+          "who": "International Intrigue"
+        }
+      ],
+      "src": [
+        {
+          "t": "International Intrigue (citing CNN): Belarus, prisoner exchange",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b7d04e9effe667d7"
+        },
+        {
+          "t": "Semafor Flagship (Asia): AI labs reveal Russian recruiting operation",
+          "u": "https://semafor.com/s/6j6h3tof8b"
+        },
+        {
+          "t": "Liga.net (citing Politico): Western platforms help Russia recruit foreigners",
+          "u": "https://news.liga.net/en/amp/war/news/politico-western-platforms-are-helping-russia-recruit-foreigners-to-fight-in-the-war-against-ukraine"
+        }
+      ],
+      "title": "Russia and Ukraine begin their largest prisoner swap in Belarus as US AI labs expose a Russian recruiting ring",
+      "unc": "The AI labs' disclosure is reported here via Semafor only; earlier reports (Politico, Sept.) described similar Russian recruiting through Western platforms.",
+      "why": "Prisoner swaps are the one lane where Kyiv and Moscow still cooperate while Russia scours the world for soldiers."
+    },
+    {
+      "claude": "A swap line is a backstop, not growth: it buys calm for the peso but does nothing for the recession that is eroding Milei's support. US backing for one candidate's currency also makes the 2027 vote partly a referendum on Washington.",
+      "fact": "Treasury Secretary Scott Bessent renewed a $20 billion currency swap line with Argentina, just after the IMF announced almost $1 billion in financing for Buenos Aires. Treasury already stepped in last year to support the peso before the midterm elections. Argentina's economy fell into a technical recession last quarter and Milei's approval has dropped as voters tire of austerity.",
+      "src": [
+        {
+          "t": "Semafor Flagship: US renews Argentine swap line",
+          "u": "https://semafor.com/s/doztu0nlsj"
+        },
+        {
+          "t": "Semafor Business: Bessent renews $20 billion Argentina debt swap line",
+          "u": "https://semafor.com/s/7ypwxjf9nc"
+        }
+      ],
+      "title": "US Treasury renews a $20 billion swap line for Argentina days after a new IMF loan",
+      "unc": "The renewal is reported via Semafor's Flagship and Business briefings; no second outlet confirmed it before press time.",
+      "why": "Washington is again backing Milei financially ahead of his 2027 re-election bid, as his economy slips into recession."
+    },
+    {
+      "claude": "When stocks, gold and Bitcoin fall together, the driver is the price of money, not any one asset's story. The next US inflation figures will show whether this is a lasting turn.",
+      "fact": "The Dow Jones has fallen about 6% over four sessions and turned negative for the year, as sticky inflation keeps US rate hikes in view. At Tuesday's close the Dow was down 1.6% on the day and the S&P 500 1.3%; on Wednesday morning the SMI was down 0.6%, gold 1.2% and Bitcoin 3.3%, while the US 10-year yield held near 4.84%.",
+      "src": [
+        {
+          "t": "International Intrigue (citing NBR): Dow turns negative for 2026",
+          "u": "https://www.nbr.co.nz/morning-brew/dow-turns-negative-for-2026-as-prices-keep-us-rate-hikes-in-view/"
+        },
+        {
+          "t": "The Signal-Letter markets table (12:15 CET)",
+          "u": "https://mat17s.github.io/signal-letter/"
+        }
+      ],
+      "title": "The Dow erases all of its 2026 gains as sticky inflation revives talk of US rate hikes",
+      "why": "Markets are no longer pricing rate cuts but the risk of hikes, which hits stocks, gold and Bitcoin together."
+    },
+    {
+      "claude": "US tariffs did what years of talks did not: they pushed India to sign deals. For Europe and Switzerland an EU–India pact raises the bar for access to the market Bern also negotiated with.",
+      "fact": "Prime Minister Modi was due in Brussels to finalise another trade deal and dine with EU leaders, ending a globe-spanning tour after the US–India deal signed at the G20. India has also opened its first commercial plant for sintered rare-earth magnets, used in everything from phones to weapons, to reduce reliance on China; full capacity is not expected until 2029 and India still imports much of the feedstock.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Modi ends global trade blitz",
+          "u": "https://semafor.com/s/doztu0nlsj"
+        },
+        {
+          "t": "Al Jazeera: India opens rare-earth magnet facility",
+          "u": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters"
+        },
+        {
+          "t": "International Intrigue: India, opposites attract",
+          "u": "https://archives.internationalintrigue.io/p/free-premium-newsletter-may-2026-b7d04e9effe667d7"
+        }
+      ],
+      "title": "Modi ends a world trade tour in Brussels as India opens its first rare-earth magnet plant",
+      "why": "India is turning from trade blocker to deal-maker and is building its own supply chains away from China."
+    }
+  ]
 }

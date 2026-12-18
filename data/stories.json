@@ -232,12 +232,16 @@
         "date": "2026-12-13",
         "text": "Week: Fed +25 bp to 4.00–4.25% (12–0), median 2027 dot 4.6%; CPI 3.7%; US 10-year −14 bp to 4.88%; 5-year closed below 2-year on Friday.",
         "week": "2026-W50"
+      },
+      {
+        "date": "2026-12-18",
+        "text": "The ECB hiked by a quarter point while the Bank of England unexpectedly held, ending the run of synchronised hikes after the Fed's; Lagarde warned of a cloud of uncertainty."
       }
     ],
     "region": "USA",
     "status": "active",
     "title": "Fed, rates and the bond market",
-    "updated": "2026-12-13",
+    "updated": "2026-12-18",
     "id": "fed-rates"
   },
   {
