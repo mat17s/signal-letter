@@ -279,12 +279,16 @@
         "date": "2026-12-13",
         "text": "Lisnard ties or beats Le Pen in new run-off polls; French bonds rallied on his budget-cut plans.",
         "week": "2026-W50"
+      },
+      {
+        "date": "2026-12-19",
+        "text": "The 2027 state and social security budgets are adopted after Lecornu survived the final no-confidence votes, with 70,000 police deployed for protests."
       }
     ],
     "region": "Europe",
     "status": "active",
     "title": "France: unrest and debt",
-    "updated": "2026-12-13",
+    "updated": "2026-12-19",
     "id": "france-debt"
   },
   {
