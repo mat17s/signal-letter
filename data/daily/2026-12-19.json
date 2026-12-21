@@ -1,16 +1,7 @@
 {
-  "date": "2026-12-19",
-  "label": "Saturday, 19 December 2026",
   "btc": {},
+  "date": "2026-12-19",
   "glance": {
-    "top": [
-      "Trump tells South Korea's Lee that US troops may leave without a deal.",
-      "Romania says Russian drones hit three merchant ships in its waters.",
-      "At least 12 ships attacked near Hormuz this week; the strait stays shut.",
-      "The Philippine Senate convicts Sara Duterte and removes her from office.",
-      "France adopts its 2027 budget after Lecornu survives more no-confidence votes.",
-      "The UN Security Council fails again to choose Guterres's successor."
-    ],
     "heads": [
       "Trump threatens Korea troop pullout",
       "Drones hit 3 ships off Romania",
@@ -19,162 +10,38 @@
       "France finally adopts 2027 budget",
       "UN stuck on next secretary-general"
     ],
-    "markets": "Friday close: SMI +1.0% (14,810), S&P 500 +1.5% (7,301), EUR/CHF 0.9276 (−0.3%)."
+    "markets": "Friday close: SMI +1.0% (14,810), S&P 500 +1.5% (7,301), EUR/CHF 0.9276 (−0.3%).",
+    "top": [
+      "Trump tells South Korea's Lee that US troops may leave without a deal.",
+      "Romania says Russian drones hit three merchant ships in its waters.",
+      "At least 12 ships attacked near Hormuz this week; the strait stays shut.",
+      "The Philippine Senate convicts Sara Duterte and removes her from office.",
+      "France adopts its 2027 budget after Lecornu survives more no-confidence votes.",
+      "The UN Security Council fails again to choose Guterres's successor."
+    ]
   },
-  "top": [
-    {
-      "title": "Trump tells South Korea's president that US troops may leave unless Seoul closes a trade and cost dispute",
-      "why": "The US security guarantee in Asia is being priced like a trade concession, which every ally will notice.",
-      "fact": "At a news conference with President Lee Jae-myung at Mar-a-Lago on Friday, Trump said US forces could leave South Korea if the two sides cannot agree on trade and troop costs, though he expected a deal. He cited a $90 billion trade deficit and 45,000 troops; about 28,500 are actually stationed there, and US data put the goods deficit at about $81.7 billion in the first ten months of 2026. Lee said Korea would defend itself, set a goal of defence spending at 3.5% of GDP and asked for faster talks on nuclear-powered submarines and enrichment rights. The summit ended without a decision.",
-      "opinion": [
-        {
-          "who": "Seoul officials quoted by Euronews",
-          "text": "played the threat down, saying Trump was aiming at the trade gap, not at security policy."
-        }
-      ],
-      "claude": "Washington now ties protection to commercial terms, as with the Gulf chip deals. Lee's answer, more spending plus a request for submarine and enrichment rights, shows how such pressure can push allies towards their own nuclear options.",
-      "src": [
-        {
-          "t": "Euronews: Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-          "u": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
-        },
-        {
-          "t": "CNBC: Trump presses South Korea on trade gap, troop costs at summit",
-          "u": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
-        },
-        {
-          "t": "The Korea Times: Trump threatens to pull US troops from South Korea if no trade deal is reached",
-          "u": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached"
-        }
-      ]
-    },
-    {
-      "title": "Romania says Russian drones launched from Crimea hit three merchant ships in its territorial waters near Sulina",
-      "why": "It is the most direct Russian strike yet on shipping inside a NATO member's waters.",
-      "fact": "Three merchant ships were struck by drones near the Sulina channel at the mouth of the Danube: the Panama-flagged tanker Oris Sofi, bound for Ukraine's port of Izmail, caught fire about six nautical miles offshore, the Togo-flagged GMA Sultan sent a mayday before a rescue ship put out its fire, and a third vessel reported no injuries. Al Jazeera reported that one captain is missing. President Nicușor Dan said the flight paths show the drones came from Crimea; Bucharest called a security meeting, Turkish F-16s on NATO air policing duty were scrambled, and the foreign ministry called it an irresponsible escalation.",
-      "claude": "Hitting ships in Romania's own waters is harder to call spillover than drone debris on land, and it tests how far NATO will go to protect Ukraine's Danube trade route.",
-      "src": [
-        {
-          "t": "The Defense Post: Romania says Russian drones hit three merchant ships in its territorial waters",
-          "u": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/"
-        },
-        {
-          "t": "Al Jazeera: Drones hit three ships off Romania, leaving one captain missing",
-          "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
-        },
-        {
-          "t": "NBC News: Three ships struck by drones in Black Sea near Romanian shipping canal",
-          "u": "https://www.nbcnews.com/world/europe/three-ships-struck-drones-black-sea-romanian-shipping-canal-rcna609077"
-        }
-      ]
-    },
-    {
-      "title": "Attacks on ships near Hormuz surge to at least 12 this week as Iran vows to break the US blockade",
-      "why": "The waterway carries a large share of the world's oil, and Brent is back near $90.",
-      "fact": "At least 12 commercial ships were attacked near the Strait of Hormuz this week, five of them on Wednesday and Thursday, according to the Joint Maritime Information Center; two tankers were hit near Basra and a fishing vessel lost two crew. Iran's Revolutionary Guards say they will target any vessel within range, and Tehran says the strait stays closed until the US meets its conditions. The US Navy, which blockades Iranian ports, says more than 4,500 ships have crossed under its protection in recent months, but traffic remains below last year's average of 138 a day. Qatar says it is still mediating.",
-      "claude": "The attacks target the convoy system rather than oil itself: every hit raises insurance costs for ships under US escort, which keeps feeding into European energy prices.",
-      "src": [
-        {
-          "t": "Stars and Stripes: Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
-          "u": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
-        },
-        {
-          "t": "Democracy Now: Iran strikes eight vessels in Strait of Hormuz",
-          "u": "https://www.democracynow.org/2026/12/18/headlines/iran_strikes_eight_vessels_in_strait_of_hormuz"
-        }
-      ]
-    },
-    {
-      "title": "The Philippine Senate convicts Vice-President Sara Duterte over unexplained wealth, removing her and ending her 2028 bid",
-      "why": "The front-runner for the 2028 presidency is out, reshaping politics in a key US ally facing China.",
-      "fact": "The Senate voted 15 to 4, with one abstention, to convict Sara Duterte on the remaining article of impeachment, which accused her and her husband of about 817 million pesos ($19.9 million) in undeclared assets and income between 2022 and 2025. She is removed from office and barred from public office, which ends her presidential run although she led the polls. Duterte called the trial political persecution; President Marcos said institutions had prevailed and that a new vice-president will be nominated in the coming days.",
-      "opinion": [
-        {
-          "who": "Senator Risa Hontiveros",
-          "text": "called the verdict historic."
-        }
-      ],
-      "claude": "The Marcos–Duterte feud has now removed both the father, held by the ICC, and the daughter from the race. 2028 is more open, but the Duterte base may turn against the institutions themselves.",
-      "src": [
-        {
-          "t": "ABC News (Australia): Philippines Senate convicts Vice-President Sara Duterte over unexplained wealth",
-          "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
-        },
-        {
-          "t": "Inquirer: Sara Duterte convicted, barred from holding public office",
-          "u": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
-        },
-        {
-          "t": "UPI: Philippine Vice President Sara Duterte removed in impeachment trial",
-          "u": "https://www.upi.com/Top_News/World-News/2026/12/17/Philippines-vice-president-Sara-Duterte-ousted/9561797509044"
-        }
-      ]
-    },
-    {
-      "title": "France finally adopts its 2027 budget after Prime Minister Lecornu survives a last round of no-confidence votes",
-      "why": "Europe's most indebted large economy avoids a budget crisis, for now.",
-      "fact": "Prime Minister Sébastien Lecornu's government survived four more no-confidence motions on Friday, clearing the final adoption of the 2027 state budget and the social security budget, which were pushed through the National Assembly without a vote. About 70,000 police were deployed for protests around the votes.",
-      "claude": "France is funded but not governed: the same minority faces the same fight next autumn, months before the 2027 presidential election.",
-      "src": [
-        {
-          "t": "France 24: French government passes 2027 budget after surviving all no-confidence votes",
-          "u": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
-        },
-        {
-          "t": "Xinhua: France adopts 2027 state budget after gov't survives no-confidence votes",
-          "u": "https://english.news.cn/20261219/827bed6132ee4a75941a795bdf29f4c3/c.html"
-        }
-      ]
-    },
-    {
-      "title": "The UN Security Council fails for the 11th time to pick Guterres's successor and turns to a caretaker",
-      "why": "The UN will enter 2027 without an elected leader as wars in Ukraine and the Gulf need mediators.",
-      "fact": "The Security Council failed in an 11th straw poll this week to agree on a successor to António Guterres, whose term ends on 31 December, and diplomats say it will appoint a senior UN official as temporary head.",
-      "claude": "A caretaker at the top mirrors the split among the permanent members, and leaves the UN with little authority to mediate in Ukraine or the Gulf.",
-      "src": [
-        {
-          "t": "Al Jazeera: Security Council fails to break deadlock over next UN secretary-general",
-          "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
-        },
-        {
-          "t": "Euronews: UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
-          "u": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
-        },
-        {
-          "t": "Kyiv Independent: UN Security Council to appoint caretaker after failing to agree on new secretary-general",
-          "u": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
-        }
-      ]
-    }
-  ],
+  "label": "Saturday, 19 December 2026",
+  "number": {
+    "text": "US troops actually stationed in South Korea; Trump cited 45,000 when threatening to pull them out (Euronews).",
+    "value": "28,500"
+  },
+  "pdf": "daily/2026-12-19.pdf",
+  "podcast": {
+    "episode": "James Graham on writing Rupert Murdoch in Ink (18 Dec)",
+    "show": "Mixed Signals (Semafor)",
+    "url": "https://semafor.com/s/0p2lgqqcc1",
+    "why": "The screenwriter of the Murdoch film on tabloid power; a lighter weekend listen."
+  },
   "reads": {
-    "mainstream": {
-      "title": "Semafor Gulf: Iran's economy shrinks by more than 10% under war and blockade",
-      "fact": "Iran's economy contracted by more than 10% in the six months to September compared with a year earlier, Semafor Gulf reports. US threats against countries trading with Tehran have cut exports and pushed the rial to record lows, and a gas shortage has closed schools. Experts expect conditions to worsen in 2027 as revenue from earlier oil shipments stops arriving.",
-      "opinion": [
-        {
-          "who": "Semafor Gulf",
-          "text": "argues that Iran's leaders appear willing to make the population carry the burden to ensure the regime survives."
-        }
-      ],
-      "claude": "This is the other half of the Hormuz story: the attacks on shipping partly answer an economy being strangled. Hardship alone rarely topples regimes.",
-      "src": [
-        {
-          "t": "Semafor Gulf: Iran's economy shrinks sharply",
-          "u": "https://semafor.com/s/e4wz9dklqk"
-        }
-      ]
-    },
     "ai": {
-      "title": "Simon Willison flags The Atlantic's warning that AI-written books are wrecking publishing's credibility",
+      "claude": "I am the kind of tool this is about. The problem is undisclosed authorship, not AI help; detectors are unreliable, so the fix has to be disclosure rules and contracts. This letter marks on every story which part is mine.",
       "fact": "Simon Willison highlighted a passage from Gilad Edelman's Atlantic essay \"The Literary Industry Is Destroying Its Own Credibility\", about AI-generated text passed off as human writing in literature. Edelman argues the main victims are writers who don't use AI, followed by readers who trust editors and the publishing establishment itself.",
       "opinion": [
         {
-          "who": "Gilad Edelman, The Atlantic",
-          "text": "warns that once readers stop trusting what publishers put out, that trust may not come back."
+          "text": "warns that once readers stop trusting what publishers put out, that trust may not come back.",
+          "who": "Gilad Edelman, The Atlantic"
         }
       ],
-      "claude": "I am the kind of tool this is about. The problem is undisclosed authorship, not AI help; detectors are unreliable, so the fix has to be disclosure rules and contracts. This letter marks on every story which part is mine.",
       "src": [
         {
           "t": "Simon Willison: Quoting Gilad Edelman",
@@ -184,18 +51,18 @@
           "t": "The Atlantic: The Literary Industry Is Destroying Its Own Credibility",
           "u": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/"
         }
-      ]
+      ],
+      "title": "Simon Willison flags The Atlantic's warning that AI-written books are wrecking publishing's credibility"
     },
     "austrian": {
-      "title": "Bitcoin Treasuries: Strategy admits it sold too much 'digital credit' and now spends to buy it back",
+      "claude": "An Austrian reading is sceptical: paying high fixed dividends to hold an asset that yields nothing is a leveraged bet on rising prices, sound in a boom and forcing dilution or sales in a bust; buying back the paper with Bitcoin near $45,000 shows the bill arriving. The counterpoint: Strategy has met every payment so far without selling coins.",
       "fact": "Strategy bought 500 bitcoin for $23.8 million this week, repurchased $307.2 million of its STRC preferred shares and raised its buyback authorisation to $5 billion. Its head of investor relations told the Bitcoin Treasuries podcast the company issued too much STRC in the spring, raising $5.46 billion in the second quarter alone, and could have cut the dividend rate when demand was strong.",
       "opinion": [
         {
-          "who": "Strategy's CJ, on the Bitcoin Treasuries podcast",
-          "text": "argues that supporting STRC in downturns can attract tens of billions in demand and that MSTR and STRC could in theory carry a trillion-dollar company."
+          "text": "argues that supporting STRC in downturns can attract tens of billions in demand and that MSTR and STRC could in theory carry a trillion-dollar company.",
+          "who": "Strategy's CJ, on the Bitcoin Treasuries podcast"
         }
       ],
-      "claude": "An Austrian reading is sceptical: paying high fixed dividends to hold an asset that yields nothing is a leveraged bet on rising prices, sound in a boom and forcing dilution or sales in a bust; buying back the paper with Bitcoin near $45,000 shows the bill arriving. The counterpoint: Strategy has met every payment so far without selling coins.",
       "src": [
         {
           "t": "Bitcoin Treasuries: What did Strategy learn from overissuing STRC?",
@@ -205,23 +72,26 @@
           "t": "Bitcoin Treasuries: Strategy buys 500 bitcoin and repurchases $307 million of STRC",
           "u": "https://bitcointreasuries.net/news/strategy-buys-500-bitcoin-and-repurchases-dollar307-million-of-strc"
         }
-      ]
+      ],
+      "title": "Bitcoin Treasuries: Strategy admits it sold too much 'digital credit' and now spends to buy it back"
+    },
+    "mainstream": {
+      "claude": "This is the other half of the Hormuz story: the attacks on shipping partly answer an economy being strangled. Hardship alone rarely topples regimes.",
+      "fact": "Iran's economy contracted by more than 10% in the six months to September compared with a year earlier, Semafor Gulf reports. US threats against countries trading with Tehran have cut exports and pushed the rial to record lows, and a gas shortage has closed schools. Experts expect conditions to worsen in 2027 as revenue from earlier oil shipments stops arriving.",
+      "opinion": [
+        {
+          "text": "argues that Iran's leaders appear willing to make the population carry the burden to ensure the regime survives.",
+          "who": "Semafor Gulf"
+        }
+      ],
+      "src": [
+        {
+          "t": "Semafor Gulf: Iran's economy shrinks sharply",
+          "u": "https://semafor.com/s/e4wz9dklqk"
+        }
+      ],
+      "title": "Semafor Gulf: Iran's economy shrinks by more than 10% under war and blockade"
     }
-  },
-  "number": {
-    "value": "28,500",
-    "text": "US troops actually stationed in South Korea; Trump cited 45,000 when threatening to pull them out (Euronews)."
-  },
-  "podcast": {
-    "show": "Mixed Signals (Semafor)",
-    "episode": "James Graham on writing Rupert Murdoch in Ink (18 Dec)",
-    "url": "https://semafor.com/s/0p2lgqqcc1",
-    "why": "The screenwriter of the Murdoch film on tabloid power; a lighter weekend listen."
-  },
-  "thread": {
-    "slug": "france-debt",
-    "title": "France: unrest and debt",
-    "text": "The 2027 state and social security budgets are adopted after Lecornu survived the final no-confidence votes, with 70,000 police deployed for protests."
   },
   "sources": [
     {
@@ -257,5 +127,135 @@
       "u": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/"
     }
   ],
-  "pdf": "daily/2026-12-19.pdf"
+  "thread": {
+    "slug": "france-debt",
+    "text": "The 2027 state and social security budgets are adopted after Lecornu survived the final no-confidence votes, with 70,000 police deployed for protests.",
+    "title": "France: unrest and debt"
+  },
+  "top": [
+    {
+      "claude": "Washington now ties protection to commercial terms, as with the Gulf chip deals. Lee's answer, more spending plus a request for submarine and enrichment rights, shows how such pressure can push allies towards their own nuclear options.",
+      "fact": "At a news conference with President Lee Jae-myung at Mar-a-Lago on Friday, Trump said US forces could leave South Korea if the two sides cannot agree on trade and troop costs, though he expected a deal. He cited a $90 billion trade deficit and 45,000 troops; about 28,500 are actually stationed there, and US data put the goods deficit at about $81.7 billion in the first ten months of 2026. Lee said Korea would defend itself, set a goal of defence spending at 3.5% of GDP and asked for faster talks on nuclear-powered submarines and enrichment rights. The summit ended without a decision.",
+      "opinion": [
+        {
+          "text": "played the threat down, saying Trump was aiming at the trade gap, not at security policy.",
+          "who": "Seoul officials quoted by Euronews"
+        }
+      ],
+      "src": [
+        {
+          "t": "Euronews: Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+          "u": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
+        },
+        {
+          "t": "CNBC: Trump presses South Korea on trade gap, troop costs at summit",
+          "u": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
+        },
+        {
+          "t": "The Korea Times: Trump threatens to pull US troops from South Korea if no trade deal is reached",
+          "u": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached"
+        }
+      ],
+      "title": "Trump tells South Korea's president that US troops may leave unless Seoul closes a trade and cost dispute",
+      "why": "The US security guarantee in Asia is being priced like a trade concession, which every ally will notice."
+    },
+    {
+      "claude": "Hitting ships in Romania's own waters is harder to call spillover than drone debris on land, and it tests how far NATO will go to protect Ukraine's Danube trade route.",
+      "fact": "Three merchant ships were struck by drones near the Sulina channel at the mouth of the Danube: the Panama-flagged tanker Oris Sofi, bound for Ukraine's port of Izmail, caught fire about six nautical miles offshore, the Togo-flagged GMA Sultan sent a mayday before a rescue ship put out its fire, and a third vessel reported no injuries. Al Jazeera reported that one captain is missing. President Nicușor Dan said the flight paths show the drones came from Crimea; Bucharest called a security meeting, Turkish F-16s on NATO air policing duty were scrambled, and the foreign ministry called it an irresponsible escalation.",
+      "src": [
+        {
+          "t": "The Defense Post: Romania says Russian drones hit three merchant ships in its territorial waters",
+          "u": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/"
+        },
+        {
+          "t": "Al Jazeera: Drones hit three ships off Romania, leaving one captain missing",
+          "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+        },
+        {
+          "t": "NBC News: Three ships struck by drones in Black Sea near Romanian shipping canal",
+          "u": "https://www.nbcnews.com/world/europe/three-ships-struck-drones-black-sea-romanian-shipping-canal-rcna609077"
+        }
+      ],
+      "title": "Romania says Russian drones launched from Crimea hit three merchant ships in its territorial waters near Sulina",
+      "why": "It is the most direct Russian strike yet on shipping inside a NATO member's waters."
+    },
+    {
+      "claude": "The attacks target the convoy system rather than oil itself: every hit raises insurance costs for ships under US escort, which keeps feeding into European energy prices.",
+      "fact": "At least 12 commercial ships were attacked near the Strait of Hormuz this week, five of them on Wednesday and Thursday, according to the Joint Maritime Information Center; two tankers were hit near Basra and a fishing vessel lost two crew. Iran's Revolutionary Guards say they will target any vessel within range, and Tehran says the strait stays closed until the US meets its conditions. The US Navy, which blockades Iranian ports, says more than 4,500 ships have crossed under its protection in recent months, but traffic remains below last year's average of 138 a day. Qatar says it is still mediating.",
+      "src": [
+        {
+          "t": "Stars and Stripes: Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
+          "u": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
+        },
+        {
+          "t": "Democracy Now: Iran strikes eight vessels in Strait of Hormuz",
+          "u": "https://www.democracynow.org/2026/12/18/headlines/iran_strikes_eight_vessels_in_strait_of_hormuz"
+        }
+      ],
+      "title": "Attacks on ships near Hormuz surge to at least 12 this week as Iran vows to break the US blockade",
+      "why": "The waterway carries a large share of the world's oil, and Brent is back near $90."
+    },
+    {
+      "claude": "The Marcos–Duterte feud has now removed both the father, held by the ICC, and the daughter from the race. 2028 is more open, but the Duterte base may turn against the institutions themselves.",
+      "fact": "The Senate voted 15 to 4, with one abstention, to convict Sara Duterte on the remaining article of impeachment, which accused her and her husband of about 817 million pesos ($19.9 million) in undeclared assets and income between 2022 and 2025. She is removed from office and barred from public office, which ends her presidential run although she led the polls. Duterte called the trial political persecution; President Marcos said institutions had prevailed and that a new vice-president will be nominated in the coming days.",
+      "opinion": [
+        {
+          "text": "called the verdict historic.",
+          "who": "Senator Risa Hontiveros"
+        }
+      ],
+      "src": [
+        {
+          "t": "ABC News (Australia): Philippines Senate convicts Vice-President Sara Duterte over unexplained wealth",
+          "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+        },
+        {
+          "t": "Inquirer: Sara Duterte convicted, barred from holding public office",
+          "u": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
+        },
+        {
+          "t": "UPI: Philippine Vice President Sara Duterte removed in impeachment trial",
+          "u": "https://www.upi.com/Top_News/World-News/2026/12/17/Philippines-vice-president-Sara-Duterte-ousted/9561797509044"
+        }
+      ],
+      "title": "The Philippine Senate convicts Vice-President Sara Duterte over unexplained wealth, removing her and ending her 2028 bid",
+      "why": "The front-runner for the 2028 presidency is out, reshaping politics in a key US ally facing China."
+    },
+    {
+      "claude": "France is funded but not governed: the same minority faces the same fight next autumn, months before the 2027 presidential election.",
+      "fact": "Prime Minister Sébastien Lecornu's government survived four more no-confidence motions on Friday, clearing the final adoption of the 2027 state budget and the social security budget, which were pushed through the National Assembly without a vote. About 70,000 police were deployed for protests around the votes.",
+      "src": [
+        {
+          "t": "France 24: French government passes 2027 budget after surviving all no-confidence votes",
+          "u": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
+        },
+        {
+          "t": "Xinhua: France adopts 2027 state budget after gov't survives no-confidence votes",
+          "u": "https://english.news.cn/20261219/827bed6132ee4a75941a795bdf29f4c3/c.html"
+        }
+      ],
+      "title": "France finally adopts its 2027 budget after Prime Minister Lecornu survives a last round of no-confidence votes",
+      "why": "Europe's most indebted large economy avoids a budget crisis, for now."
+    },
+    {
+      "claude": "A caretaker at the top mirrors the split among the permanent members, and leaves the UN with little authority to mediate in Ukraine or the Gulf.",
+      "fact": "The Security Council failed in an 11th straw poll this week to agree on a successor to António Guterres, whose term ends on 31 December, and diplomats say it will appoint a senior UN official as temporary head.",
+      "src": [
+        {
+          "t": "Al Jazeera: Security Council fails to break deadlock over next UN secretary-general",
+          "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+        },
+        {
+          "t": "Euronews: UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+          "u": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+        },
+        {
+          "t": "Kyiv Independent: UN Security Council to appoint caretaker after failing to agree on new secretary-general",
+          "u": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
+        }
+      ],
+      "title": "The UN Security Council fails for the 11th time to pick Guterres's successor and turns to a caretaker",
+      "why": "The UN will enter 2027 without an elected leader as wars in Ukraine and the Gulf need mediators."
+    }
+  ]
 }

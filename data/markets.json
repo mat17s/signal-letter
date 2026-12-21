@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T21:10:00Z",
+  "asOf": "2026-12-21T16:30:00Z",
   "intraday": false,
   "items": [
     {
@@ -28,19 +28,19 @@
     },
     {
       "ccy": "pts",
-      "d1": 0.97,
+      "d1": -0.01,
       "key": "SMI",
       "name": "SMI",
-      "price": 14810.32,
-      "w1": -0.39
+      "price": 14808.83,
+      "w1": -0.01
     },
     {
       "ccy": "USD",
-      "d1": -1.22,
+      "d1": -2.71,
       "key": "BTC",
       "name": "Bitcoin",
-      "price": 45498,
-      "w1": -2.99
+      "price": 45134,
+      "w1": -5.13
     },
     {
       "ccy": "USD",
@@ -83,5 +83,5 @@
       "w1": 0.42
     }
   ],
-  "label": "Fri 18 Dec, 22:10 · US near close"
+  "label": "Mon 21 Dec, 17:30 · SMI close; Bitcoin 12:10; others at Friday close"
 }
