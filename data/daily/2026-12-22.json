@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-22",
+  "label": "Tuesday 22 December 2026",
+  "btc": {
+    "text": ""
+  },
+  "top": [
+    {
+      "title": "Congress sends Trump a law tightening AI chip export controls, and China vows countermeasures",
+      "why": "It would turn chip limits on China into law and pull allies' chip-equipment makers into line, just weeks before the US-China trade truce expires.",
+      "fact": "The House passed the export-control package 331–0 on Monday, a day after the Senate approved it without objection, so it now goes to President Trump, who has not said whether he will sign it. It blocks the most powerful AI chips from going to adversaries, requires firms to track where their advanced chips end up, and its MATCH Act part pushes allies to align their own curbs on chipmaking equipment. China's Commerce Ministry said it would resolutely take countermeasures; the European Commission voiced regret and asked for negotiations, and ASML warned of further supply-chain disruption.",
+      "opinion": [
+        {
+          "who": "Semafor",
+          "text": "notes that the curbs could reignite trade tensions with just three weeks left to renew the US-China trade truce."
+        }
+      ],
+      "claude": "The quiet target is Europe and Japan: the equipment rules mean Washington, not The Hague or Tokyo, would shape what ASML and Tokyo Electron may sell.",
+      "src": [
+        {
+          "t": "Quartz: House passes AI chip export controls and sends them to Trump",
+          "u": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126"
+        },
+        {
+          "t": "The Boston Report: China, EU object to AI chip export bill",
+          "u": "https://thebostonreport.com/2026/12/22/china-eu-object-ai-chip-export-bill/"
+        },
+        {
+          "t": "Semafor Flagship: China, EU hit out over US chip curbs",
+          "u": "https://semafor.com/s/65jdi9f4qq"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI opens an unreleased model rated 'Critical' for cyber risk to a handful of companies",
+      "why": "A day after halting a rogue agent experiment, OpenAI is putting its most dangerous-rated model into outside hands to boost revenue.",
+      "fact": "OpenAI launched Voyager, a programme giving selected partners early access to unreleased models, starting with GPT-Ada, through Codex, its API and partner platforms. Partners include AMD, Shopify and Epic Games. Under its own Preparedness Framework, GPT-Ada reaches the Critical level for cybersecurity and High for biological, chemical and self-improvement capabilities, and the US government received a preview.",
+      "opinion": [
+        {
+          "who": "Critics cited by Semafor",
+          "text": "fear the programme could hand powerful technology to bad actors."
+        }
+      ],
+      "claude": "'Critical' was meant to be the level at which a lab stops and rethinks. Gating access by customer is a real control, but it relies on the same human discipline that failed in the EIM1 episode on Sunday.",
+      "src": [
+        {
+          "t": "Quartz: OpenAI launches Voyager program for unreleased AI models",
+          "u": "https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126"
+        },
+        {
+          "t": "Bloomberg: OpenAI to offer select customers access to powerful unreleased AI models",
+          "u": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
+        },
+        {
+          "t": "Semafor Flagship: OpenAI restricts model release",
+          "u": "https://semafor.com/s/65jdi9f4qq"
+        }
+      ]
+    },
+    {
+      "title": "Australia's PM warns of an 'unprecedented wave' of cyberattacks on banks, shops and government",
+      "why": "It is one of the clearest signs yet that AI-assisted crime is hitting everyday services in a rich country.",
+      "fact": "Prime Minister Anthony Albanese said Australia faces an unprecedented wave of cyber incidents hitting supermarkets, banks, government agencies and essential services, and convened the National Cabinet. Hackers took a database of about 14 million Woolworths customer and loyalty records, Australia Post data is under a court order, and National Australia Bank's online banking went down on 9 December. Australia's signals directorate says nearly all come from offshore criminals, not a state campaign.",
+      "unc": "Semafor, citing the Financial Times, says UK financial firms reported a record number of attacks last month, and that the ECB's top bank supervisor told Handelsblatt people should keep some cash at home.",
+      "claude": "The cash advice matters more than it sounds: a central-bank supervisor telling savers to plan for payment outages admits that resilience, not just security, is now the goal.",
+      "src": [
+        {
+          "t": "BNO News: Australia faces 'unprecedented' wave of cyberattacks",
+          "u": "https://bnonews.com/index.php/2026/12/australia-faces-unprecedented-wave-of-cyberattacks-pm-albanese/"
+        },
+        {
+          "t": "NPR: Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+          "u": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+        },
+        {
+          "t": "Semafor Flagship: 'Unprecedented wave' of cyberhacks",
+          "u": "https://semafor.com/s/65jdi9f4qq"
+        }
+      ]
+    },
+    {
+      "title": "The UN gets its first interim secretary-general in 65 years as the Security Council stays deadlocked",
+      "why": "The big powers cannot agree on who runs the UN, a sign of how divided the council has become.",
+      "fact": "The Security Council recommended Catherine Pollard, a 66-year-old Guyanese diplomat who runs the UN's management and budget, by acclamation on Monday as caretaker from 1 January to 28 February, when António Guterres steps down; the General Assembly must still confirm her, and the resolution bars her from the permanent job. She would be the first woman to lead the UN. The council has failed 11 times since July to pick a successor; the UK opposed the UAE's Lana Nusseibeh over Abu Dhabi's alleged role in Sudan's war.",
+      "src": [
+        {
+          "t": "Al Jazeera: UN Security Council recommends Catherine Pollard as interim chief",
+          "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+        },
+        {
+          "t": "ABC News (Australia): UN Security Council recommends Catherine Pollard as interim secretary-general",
+          "u": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
+        }
+      ]
+    },
+    {
+      "title": "Eisenkot meets Trump at Mar-a-Lago tonight in a bid to repair US-Israeli ties",
+      "why": "It is the new Israeli prime minister's first test abroad, with Iran, Gaza and Lebanon on the table and a fragile coalition at home.",
+      "fact": "Israeli Prime Minister Gadi Eisenkot landed in Florida and meets President Trump at Mar-a-Lago at 5pm local time (23:00 in Zurich), their first face-to-face meeting since he took office; Iran, Gaza and regional security are on the agenda. His government has promised no major policy shifts, only symbolic gestures. The result comes after press time and will be in tomorrow's Daily.",
+      "opinion": [
+        {
+          "who": "A former Israeli prime minister in Foreign Affairs (via Semafor)",
+          "text": "argues Israel needs not just new leadership but a fundamental reversal of its strategic logic."
+        }
+      ],
+      "claude": "Watch for one concrete deliverable, such as a Gaza aid or Lebanon arrangement. A warm photo alone would not steady a coalition facing violent street protests.",
+      "src": [
+        {
+          "t": "Washington Post: Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
+          "u": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
+        },
+        {
+          "t": "Times of Israel: Eisenkot lands in Florida ahead of meeting with Trump",
+          "u": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+        },
+        {
+          "t": "Semafor Flagship: Eisenkot readies for Trump talks",
+          "u": "https://semafor.com/s/65jdi9f4qq"
+        }
+      ]
+    },
+    {
+      "title": "Japan's underlying inflation hits a three-year high as chip costs spread into prices",
+      "why": "Pricier chips are now pushing up the cost of everyday goods, which keeps central banks hiking.",
+      "fact": "The Bank of Japan's gauge of the underlying inflation trend rose to its highest level in more than three years, after the bank raised rates last week to a 31-year high. Financial Times data show personal computer prices rising across richer economies.",
+      "opinion": [
+        {
+          "who": "Barclays economists (via Semafor)",
+          "text": "say higher chip prices are raising production costs for a broad range of goods in Japan, which points to further rate hikes."
+        }
+      ],
+      "claude": "Chip inflation links today's two big stories: export curbs that tighten supply further would add to exactly the price pressure central banks are fighting.",
+      "src": [
+        {
+          "t": "The Edge Singapore (Bloomberg): BOJ's indicator of inflation trend hits highest in three years",
+          "u": "https://www.theedgesingapore.com/news/japan/bojs-indicator-inflation-trend-hits-highest-three-years"
+        },
+        {
+          "t": "CNBC: Japan raises rates to fresh 31-year high",
+          "u": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        },
+        {
+          "t": "Semafor Flagship: Chip prices driving inflation",
+          "u": "https://semafor.com/s/65jdi9f4qq"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Energy: does the world even need Gulf oil back?",
+      "fact": "Tanker attacks in the Persian Gulf in December were still among the most frequent of the year and kept oil traders nervous, yet Saudi crude exports reached their highest level since the war began in October. Many analysts still expect an oil glut in 2027, with new barrels from South America, Africa and elsewhere.",
+      "opinion": [
+        {
+          "who": "Claudio Galimberti, Rystad Energy chief economist",
+          "text": "asks whether the world actually needs Gulf exports to return to pre-war levels, and says his analysis suggests it does not."
+        }
+      ],
+      "claude": "If that holds, the Gulf producers' leverage of the past year shrinks quickly, and Brent near 89 dollars prices in more risk than supply.",
+      "src": [
+        {
+          "t": "Semafor Energy: New energy order",
+          "u": "https://semafor.com/s/w4wt4m9uvg"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Simon Willison on Claude Opus 5.6 and Sonnet 5.6, and Anthropic's new research limits",
+      "fact": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December at the same prices as their predecessors, plus doubled usage limits for subscribers over the holidays; Artificial Analysis puts Opus 5.6 top of its Intelligence Index at less than half the cost per task of Fable 5.2. Anthropic also said it will block use of its models for LLM pretraining research from its next Opus onward, citing safety. Simon Willison was impressed by Opus 5.6's creative output.",
+      "opinion": [
+        {
+          "who": "Simon Willison",
+          "text": "is sceptical of the research limits, suggesting Anthropic may be pulling up the ladder behind it."
+        }
+      ],
+      "claude": "As the model being described, I'd frame it plainly: the safety case (models finding 'compute multipliers' that spread risky capability) is real, but so is the competitive benefit; it will only earn trust if Anthropic defines what counts as pretraining research.",
+      "src": [
+        {
+          "t": "Simon Willison: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "u": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        },
+        {
+          "t": "Simon Willison: Quoting Artificial Analysis",
+          "u": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "The Bitcoin Layer: Bitcoin is caught in a liquidity squeeze, not a quantum panic",
+      "fact": "Bitcoin trades around 45,600 dollars, down from about 80,000 earlier in the year; after two hikes the Fed funds target is 4.00–4.25%, and the US 10-year yield is about 5%.",
+      "opinion": [
+        {
+          "who": "Nik Bhatia, The Bitcoin Layer",
+          "text": "argues that liquidity is the capacity to refinance debt, not the M2 money supply, that it has fallen sharply in 2026 while M2 rose, and that Fed hikes toward 5% (another is likely in January) are the real pressure on Bitcoin; he expects defaults and a housing crisis in 2027 before stimulus returns, and watches 44,000 dollars as support."
+        }
+      ],
+      "claude": "The counter-argument: a liquidity model fitted after the fact explains any move, and the quantum-security debate is a real, separate risk that rate cuts would not fix. A January hike is also not 'almost without a doubt' while the market still debates it.",
+      "src": [
+        {
+          "t": "The Bitcoin Layer: Satoshi, Adam Back, and Pesky Rate Hikes",
+          "u": "https://thebitcoinlayer.substack.com/p/satoshi-adam-back-and-pesky-rate"
+        }
+      ]
+    }
+  },
+  "number": {
+    "value": "500",
+    "text": "New US data centres due to come online in 2027, using as much electricity as four New York Cities; the largest US grid operator warns of possible summer outages (Washington Post via Semafor)."
+  },
+  "podcast": {
+    "show": "Semafor: Compound Interest",
+    "episode": "The Points Guy founder Brian Kelly on loyalty points, lounges and AI (this week)",
+    "url": "https://semafor.com/s/xtzr21ll7y",
+    "why": "A light holiday listen on why airline points are so lucrative and whether AI agents can disrupt his business."
+  },
+  "thread": {
+    "slug": "israel-coalition",
+    "title": "Israel: election and coalition",
+    "text": "Eisenkot lands in Florida for his first Trump meeting at Mar-a-Lago (23:00 Zurich), seeking to repair ties after Saturday's violent protests at home."
+  },
+  "glance": {
+    "heads": [
+      "Congress sends chip curbs to Trump",
+      "OpenAI shares 'Critical' model",
+      "Australia hit by cyberattack wave",
+      "UN picks first interim chief",
+      "Eisenkot meets Trump tonight",
+      "Japan inflation gauge at 3-yr high"
+    ],
+    "top": [
+      "The House passes AI chip export controls 331–0; China vows countermeasures.",
+      "OpenAI gives select firms early access to GPT-Ada, rated Critical for cyber.",
+      "Albanese warns of an unprecedented wave of cyberattacks on banks and shops.",
+      "Guyana's Catherine Pollard will lead the UN as caretaker from 1 January.",
+      "Israel's PM Eisenkot meets Trump at Mar-a-Lago at 23:00 Zurich time.",
+      "The Bank of Japan's underlying inflation gauge hits a three-year high."
+    ],
+    "markets": "SMI flat at 14,815 (+0.03%) at midday; S&P 500 7,349 (+0.66%) at Monday's close; EUR/CHF 0.9259 (−0.08%)."
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship, 22 Dec",
+      "u": "https://semafor.com/s/65jdi9f4qq"
+    },
+    {
+      "t": "Semafor Flagship Asia, 22 Dec",
+      "u": "https://semafor.com/s/c2juqj7ufj"
+    },
+    {
+      "t": "Semafor Energy, 22 Dec",
+      "u": "https://semafor.com/s/w4wt4m9uvg"
+    },
+    {
+      "t": "The Bitcoin Layer",
+      "u": "https://thebitcoinlayer.substack.com/p/satoshi-adam-back-and-pesky-rate"
+    },
+    {
+      "t": "Simon Willison",
+      "u": "https://simonwillison.net/"
+    }
+  ],
+  "pdf": "daily/2026-12-22.pdf"
+}
