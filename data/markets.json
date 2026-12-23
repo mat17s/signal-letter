@@ -1,65 +1,65 @@
 {
-  "asOf": "2026-12-22T11:11:00Z",
+  "asOf": "2026-12-23T11:10:00Z",
   "intraday": true,
   "items": [
     {
       "ccy": "pts",
-      "d1": 0.66,
+      "d1": -0.5,
       "key": "SPX",
       "name": "S&P 500",
-      "price": 7349.16,
-      "w1": 0.66
+      "price": 7312.53,
+      "w1": 0.15
     },
     {
       "ccy": "pts",
-      "d1": 0.52,
+      "d1": -1.22,
       "key": "NDQ",
       "name": "Nasdaq",
-      "price": 25017.28,
-      "w1": 0.52
+      "price": 24711.44,
+      "w1": -0.71
     },
     {
       "ccy": "pts",
-      "d1": 0.45,
+      "d1": -0.02,
       "key": "DJI",
       "name": "Dow Jones",
-      "price": 49799.83,
-      "w1": 0.45
+      "price": 49791.55,
+      "w1": 0.44
     },
     {
       "ccy": "pts",
-      "d1": 0.03,
+      "d1": 0.78,
       "key": "SMI",
       "name": "SMI",
-      "price": 14815.49,
-      "w1": 0.03
+      "price": 14931.54,
+      "w1": 0.82
     },
     {
       "ccy": "USD",
-      "d1": 0.98,
+      "d1": 3.57,
       "key": "BTC",
       "name": "Bitcoin",
-      "price": 45581,
-      "w1": -0.25
+      "price": 47187,
+      "w1": 6.63
     },
     {
       "ccy": "USD",
-      "d1": -0.82,
+      "d1": 0.23,
       "key": "XAU",
       "name": "Gold",
-      "price": 3588.2,
-      "w1": -2.43
+      "price": 3606.9,
+      "w1": -1.92
     },
     {
       "ccy": "USD",
-      "d1": -1.54,
+      "d1": 3.6,
       "key": "BRENT",
       "name": "Brent",
-      "price": 88.63,
-      "w1": -1.54
+      "price": 91.78,
+      "w1": 1.96
     },
     {
-      "d1bp": 3,
+      "d1bp": 0,
       "key": "US10Y",
       "name": "US 10-year",
       "price": 5.01,
@@ -68,7 +68,7 @@
     },
     {
       "ccy": "",
-      "d1": -0.08,
+      "d1": -0.11,
       "key": "EURCHF",
       "name": "EUR/CHF",
       "price": 0.9259,
@@ -76,12 +76,12 @@
     },
     {
       "ccy": "",
-      "d1": -0.01,
+      "d1": -0.16,
       "key": "USDCHF",
       "name": "USD/CHF",
-      "price": 0.8663,
-      "w1": -0.05
+      "price": 0.865,
+      "w1": -0.2
     }
   ],
-  "label": "Tue 22 Dec, 12:11 · intraday (US indices at Monday close)"
+  "label": "Wed 23 Dec, 12:10 · intraday (BTC, gold; indices & FX at Tue close)"
 }

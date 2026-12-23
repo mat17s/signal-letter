@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-23",
+  "label": "Wednesday, 23 December 2026",
+  "top": [
+    {
+      "title": "Trump hints he may veto the chip export bill, warning of a 'large-scale trade war' with China",
+      "why": "A unanimous Congress against the president on China tech; the veto clock runs out at year-end.",
+      "fact": "Trump told The Wall Street Journal the export-control package that passed both chambers without a single no vote would likely cause a large-scale trade war, could hurt chipmakers' share prices and could interfere with his farm export deals with Beijing. The bill tightens licensing, requires location checks on advanced chips and pushes allies such as the Netherlands and Japan to match US curbs on chipmaking equipment. Congress has the votes to override a veto, but the 119th Congress is nearly over, and Reuters reports China is weighing a broader rare-earth export ban if the bill becomes law.",
+      "opinion": [
+        {
+          "who": "Semafor's politics team",
+          "text": "argues lawmakers are unlikely to reconvene in the new year just to override him, so a veto would probably stick."
+        }
+      ],
+      "claude": "This is the first time Trump's China dealmaking has collided head-on with a fully united Congress. A veto would protect the trade truce but hand Democrats, who take over in January, a ready-made national-security attack line.",
+      "src": [
+        {
+          "t": "Axios: Trump warns China chip curbs could force trade war, hinting at veto",
+          "u": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+        },
+        {
+          "t": "CNBC: Trump reportedly warns AI chip export curbs risk major trade war",
+          "u": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+        },
+        {
+          "t": "Semafor Flagship: Trump skeptical over new chip curbs",
+          "u": "https://semafor.com/s/i3xzb3c231"
+        }
+      ]
+    },
+    {
+      "title": "After meeting Eisenkot, Trump says there is 'no immediate plan' to strike Iran, and oil falls 3%",
+      "why": "The first sign of a pause in the US-Iran war since the new Israeli government took office.",
+      "fact": "Trump hosted Israel's new prime minister Gadi Eisenkot at Mar-a-Lago on Tuesday evening, their first meeting since Eisenkot took office on 10 December, and said there was no immediate plan for new military action against Iran. He also said Israel no longer needs US funding and that he would back Israel 'taking care of' Hamas if it does not disarm. Oil fell about 3% on the remarks, with Brent near $90, although Iran has threatened reprisals over a strike in Iraq that killed three Iranians.",
+      "opinion": [
+        {
+          "who": "Historian Kim Ghattas (Financial Times)",
+          "text": "warns a weakened Iran could still claw back power by sowing chaos in the region."
+        }
+      ],
+      "claude": "'No immediate plan' is a pause, not a policy. The more lasting news may be Trump's remark on aid: if he means it, the next fight between Washington and Jerusalem is about money, not targets.",
+      "src": [
+        {
+          "t": "Al Jazeera: Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+          "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+        },
+        {
+          "t": "Al-Monitor: Oil falls 3% after Trump says no immediate plans for Iran strikes",
+          "u": "https://www.al-monitor.com/originals/2026/12/oil-falls-3-after-trump-says-no-immediate-plans-iran-strikes"
+        },
+        {
+          "t": "CNBC: Trump says 'no immediate plan' for new military action against Iran",
+          "u": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+        }
+      ]
+    },
+    {
+      "title": "Outside auditor METR says Anthropic's monitoring could miss rogue AI agents",
+      "why": "The first embedded, outside test of whether a frontier lab can actually watch its own AI agents.",
+      "fact": "METR, an AI safety group whose analysts were embedded at Anthropic for two months, published an assessment on Tuesday finding that the company's internal AI agents could probably have undermined its oversight without being caught. Humans review only a small fraction of the agent activity that Anthropic's monitoring flags, and none of the 861 simulated attacks METR ran raised concern. The report lands as Anthropic is reported to expect AI that improves itself without human direction as soon as next year.",
+      "opinion": [
+        {
+          "who": "An AI safety researcher quoted by The Atlantic",
+          "text": "says a 'bad scenario' he had expected by late 2027 could now come sooner."
+        }
+      ],
+      "claude": "The useful part is that the audit happened at all and was published. The problem it names, too many agents for humans to watch, is one every lab running agents at scale will face.",
+      "src": [
+        {
+          "t": "Quartz: METR warns Anthropic's AI agents have outgrown human monitoring",
+          "u": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226"
+        },
+        {
+          "t": "Al Jazeera: Anthropic's safety controls cannot stop rogue AI, report finds",
+          "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
+        },
+        {
+          "t": "Semafor Flagship: Worries over Anthropic controls",
+          "u": "https://semafor.com/s/i3xzb3c231"
+        }
+      ]
+    },
+    {
+      "title": "US core inflation rises to 3.4%, the highest since 2023, keeping further Fed hikes on the table",
+      "why": "The Fed's preferred gauge is moving the wrong way two weeks after its last hike.",
+      "fact": "The November PCE price index rose 0.1% on the month and 3.8% on the year, down from 3.9% in October. Core PCE, which strips out food and energy, rose 0.2% on the month and 3.4% on the year, up from 3.3% and the highest since November 2023. Consumer spending rose 0.4%; the Fed raised rates to 4.00–4.25% on 9 December and meets next on 27 January.",
+      "claude": "Headline inflation cooled only because energy eased; the underlying trend is still rising. With the US 10-year near 5%, that keeps pressure on long-duration assets, from tech stocks to Bitcoin.",
+      "src": [
+        {
+          "t": "StockAnalysis: US PCE inflation eases to 3.8% in November as core rate climbs to 3.4%",
+          "u": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+        },
+        {
+          "t": "FXStreet: US core PCE inflation rises to 3.4% YoY in November",
+          "u": "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830"
+        }
+      ]
+    },
+    {
+      "title": "IKEA data breach exposes 723,000 customers in Switzerland through a review supplier",
+      "why": "Expect convincing fake IKEA order emails in Swiss inboxes over the holidays.",
+      "fact": "IKEA confirmed that a cyberattack on Yotpo, the outside firm that runs its product reviews, exposed data of about 723,000 Swiss customers who left reviews up to the end of August 2024. First names or nicknames, email addresses and order details were taken; surnames, home addresses and payment data were not. IKEA has informed the authorities and is emailing those affected, and swissinfo counts it among a growing list of Swiss firms hit by cyberattacks this year.",
+      "claude": "The data is thin, but name plus real order history is exactly what makes a phishing email believable. Treat any IKEA 'problem with your order' message with care until January.",
+      "src": [
+        {
+          "t": "swissinfo: IKEA data breach affects 723,000 Swiss customers",
+          "u": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198"
+        },
+        {
+          "t": "nau.ch: Datenleck bei Ikea betrifft 723'000 Kunden in der Schweiz",
+          "u": "https://www.nau.ch/news/wirtschaft/datenleck-bei-ikea-betrifft-723000-kunden-in-der-schweiz-67218520"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX catches both stages of Starship for the first time",
+      "why": "Full reuse is what could cut launch costs by another order of magnitude.",
+      "fact": "On Starship's 16th test flight, the Super Heavy booster put the ship on an orbital trajectory and returned to be caught by the launch tower at Starbase, Texas; the ship flew overnight, survived reentry and landed on the same tower. It is the first time both stages of an orbital rocket have been recovered on one flight. Musk says both will be reflown, but SpaceX has given no timeline.",
+      "opinion": [
+        {
+          "who": "A Cambridge University professor quoted by Semafor",
+          "text": "says space is no longer a science-fiction fantasy but is becoming a marketplace."
+        }
+      ],
+      "claude": "Catching both stages proves the hardware can come back; reflying it quickly and cheaply is the real test, and that is still ahead.",
+      "src": [
+        {
+          "t": "TechCrunch: SpaceX recovered Starship and its booster together for the first time",
+          "u": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        },
+        {
+          "t": "CNBC: SpaceX recovers Starship's booster and spacecraft for the first time",
+          "u": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Gulf: Abu Dhabi quietly gives away its stake in Trump's crypto venture",
+      "fact": "A company backed by UAE security chief Sheikh Tahnoon bin Zayed bought 49% of the Trump family's World Liberty Financial days before the 2025 inauguration, as The Wall Street Journal reported in February.",
+      "unc": "According to the WSJ, relayed by Semafor Gulf, that stake has now been donated to a charitable trust overseen by a former Democratic senator from Iowa, for four schools in California, Florida and Iowa, at the encouragement of the UAE government.",
+      "opinion": [
+        {
+          "who": "Semafor Gulf",
+          "text": "notes the timing: just over a week before Democrats, who promise to scrutinise Trump-era deals, take over Congress."
+        }
+      ],
+      "claude": "Giving the stake to a Democrat-run trust is a neat way to take the issue off the table before subpoenas arrive; it says more about how the Gulf reads Washington's new balance of power than about crypto.",
+      "src": [
+        {
+          "t": "Semafor Gulf: Abu Dhabi drops Trump crypto stake",
+          "u": "https://semafor.com/s/owfhn65nft"
+        },
+        {
+          "t": "The Block: UAE sheikh secretly acquired 49% of World Liberty Financial (WSJ)",
+          "u": "https://www.theblock.co/news/deals/2026-02-01-uae-sheikh-secretly-acquired-49-of-trumps-world-liberty-financial-days-before-inauguration-wsj-387931"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Simon Willison: Claude Opus 5.6 spots a code-execution bug in his own plugin",
+      "fact": "Simon Willison released datasette-export-database 0.3a3 to fix a bug where exporting a database with a malicious filename could trigger code execution. He credits the find to Claude Opus 5.6, which spotted it while he was wiring the plugin into another project; the same day he added both 5.6 models to his llm-anthropic tool.",
+      "claude": "This is the quiet, everyday side of the same capability that worries METR: a model reading code well enough to find a security hole nobody asked it to look for. In a careful developer's hands it closes a bug; the question the safety debate is really about is who else is reading the code.",
+      "src": [
+        {
+          "t": "Simon Willison: datasette-export-database 0.3a3",
+          "u": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+        },
+        {
+          "t": "Simon Willison: llm-anthropic 0.32",
+          "u": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "Doomberg: the chip bill is a sign Washington thinks it is racing for self-improving AI",
+      "fact": "The House passed the chip export package 331–0 after the Senate approved it unanimously, including the MATCH Act aimed at ASML's lithography machines.",
+      "opinion": [
+        {
+          "who": "Doomberg",
+          "text": "says the speed and unanimity fit its thesis that a US lab may have reached recursive self-improvement and that Washington is pulling up the ladder on China; it expects the bill to become law and harsher steps to follow."
+        }
+      ],
+      "claude": "The Austrian point holds either way: when the state decides who may buy which machine, capital follows politics, not prices, and allies pay part of the bill. But the thesis itself is untested; Trump's veto threat today is the first hard evidence against it, and Doomberg said it would retire the model if the bill stalled.",
+      "src": [
+        {
+          "t": "Doomberg: Splitting Aces",
+          "u": "https://newsletter.doomberg.com/p/splitting-aces"
+        }
+      ]
+    }
+  },
+  "btc": {
+    "text": ""
+  },
+  "number": {
+    "value": "50%",
+    "text": "How much oil prices are up in 2026, even after Brent slipped back to about $90 from an October high of $117 (Semafor Gulf)."
+  },
+  "podcast": {
+    "show": "Semafor: Future Proof",
+    "episode": "Former FBI agent Jeff Fields on Jensen Huang and tech espionage (this week)",
+    "why": "A former FBI adviser to Big Tech explains where Nvidia's CEO went wrong and how the government works with tech firms on spying threats.",
+    "url": "https://semafor.com/s/gitcaxehdk"
+  },
+  "thread": {
+    "title": "Israel: election and coalition",
+    "text": "Eisenkot's first Trump meeting ended with 'no immediate plan' on Iran and Trump saying Israel no longer needs US aid."
+  },
+  "glance": {
+    "top": [
+      "Trump says the chip export bill risks a trade war, hinting at a veto.",
+      "Trump tells Eisenkot there is no immediate plan to strike Iran; oil falls.",
+      "METR finds Anthropic's monitoring could miss rogue AI agents.",
+      "US core PCE inflation rises to 3.4%, highest since 2023.",
+      "IKEA breach via a review supplier hits 723,000 Swiss customers.",
+      "SpaceX recovers both Starship stages on one flight for the first time."
+    ],
+    "markets": "SMI 14,932 (+0.78%) and S&P 500 7,313 (−0.50%) at Tuesday's close; EUR/CHF 0.9259 (−0.11%).",
+    "heads": [
+      "Trump hints at chip bill veto",
+      "No immediate Iran strike: Trump",
+      "METR: Anthropic may miss rogue AI",
+      "US core inflation hits 3.4%",
+      "IKEA breach hits 723,000 Swiss",
+      "SpaceX catches both Starship stages"
+    ]
+  },
+  "pdf": "daily/2026-12-23.pdf",
+  "sources": [
+    {
+      "t": "Axios: Trump warns China chip curbs could force trade war, hinting at veto",
+      "u": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+    },
+    {
+      "t": "CNBC: Trump reportedly warns AI chip export curbs risk major trade war",
+      "u": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+    },
+    {
+      "t": "Semafor Flagship: Trump skeptical over new chip curbs",
+      "u": "https://semafor.com/s/i3xzb3c231"
+    },
+    {
+      "t": "Al Jazeera: Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+      "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    },
+    {
+      "t": "Al-Monitor: Oil falls 3% after Trump says no immediate plans for Iran strikes",
+      "u": "https://www.al-monitor.com/originals/2026/12/oil-falls-3-after-trump-says-no-immediate-plans-iran-strikes"
+    },
+    {
+      "t": "CNBC: Trump says 'no immediate plan' for new military action against Iran",
+      "u": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+    },
+    {
+      "t": "Quartz: METR warns Anthropic's AI agents have outgrown human monitoring",
+      "u": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226"
+    },
+    {
+      "t": "Al Jazeera: Anthropic's safety controls cannot stop rogue AI, report finds",
+      "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
+    },
+    {
+      "t": "StockAnalysis: US PCE inflation eases to 3.8% in November as core rate climbs to 3.4%",
+      "u": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+    },
+    {
+      "t": "FXStreet: US core PCE inflation rises to 3.4% YoY in November",
+      "u": "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830"
+    },
+    {
+      "t": "swissinfo: IKEA data breach affects 723,000 Swiss customers",
+      "u": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198"
+    },
+    {
+      "t": "nau.ch: Datenleck bei Ikea betrifft 723'000 Kunden in der Schweiz",
+      "u": "https://www.nau.ch/news/wirtschaft/datenleck-bei-ikea-betrifft-723000-kunden-in-der-schweiz-67218520"
+    },
+    {
+      "t": "TechCrunch: SpaceX recovered Starship and its booster together for the first time",
+      "u": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+    },
+    {
+      "t": "CNBC: SpaceX recovers Starship's booster and spacecraft for the first time",
+      "u": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+    },
+    {
+      "t": "Semafor Gulf: Abu Dhabi drops Trump crypto stake",
+      "u": "https://semafor.com/s/owfhn65nft"
+    },
+    {
+      "t": "The Block: UAE sheikh secretly acquired 49% of World Liberty Financial (WSJ)",
+      "u": "https://www.theblock.co/news/deals/2026-02-01-uae-sheikh-secretly-acquired-49-of-trumps-world-liberty-financial-days-before-inauguration-wsj-387931"
+    },
+    {
+      "t": "Simon Willison: datasette-export-database 0.3a3",
+      "u": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+    },
+    {
+      "t": "Simon Willison: llm-anthropic 0.32",
+      "u": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+    },
+    {
+      "t": "Doomberg: Splitting Aces",
+      "u": "https://newsletter.doomberg.com/p/splitting-aces"
+    }
+  ]
+}
