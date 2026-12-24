@@ -620,12 +620,16 @@
         "date": "2026-12-13",
         "text": "Trump says Putin agreed to truces on 31 Dec–2 Jan and 6–8 Jan and a 3,404-prisoner swap; 24–26 Dec disputed; Rubio called Zelensky 'ungrateful'; Kyiv car bomb killed a general.",
         "week": "2026-W50"
+      },
+      {
+        "date": "2026-12-24",
+        "text": "The first of three US-brokered holiday ceasefires took effect on Wednesday night, after Russian strikes killed at least seven people in Kyiv."
       }
     ],
     "region": "Europe",
     "status": "active",
     "title": "Ukraine: peace talks",
-    "updated": "2026-12-13",
+    "updated": "2026-12-24",
     "id": "ukraine-talks"
   },
   {

@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-24",
+  "label": "Thursday, 24 December 2026",
+  "top": [
+    {
+      "title": "Russia pounds Kyiv for hours, then the first US-brokered Christmas ceasefire takes effect",
+      "why": "The first of three holiday truces is the clearest test yet of whether Washington's mediation can hold on the ground.",
+      "fact": "Russian missiles and drones hit at least four districts of Kyiv on Wednesday, killing at least seven people, including a six-year-old boy, and injuring at least 14, according to the city prosecutor; tolls reported across the whole country ran higher. One drone hit the Kyiv office of the International Committee of the Red Cross and another a Canadian diplomatic residence, and Canada summoned Russia's ambassador. Hundreds of thousands of people woke up without power, and many without water. A 48-hour truce began at 21:01 GMT on Wednesday. It is the first of three: a second runs over New Year and a third from 5 to 7 January for Orthodox Christmas.",
+      "opinion": [
+        {
+          "who": "Carnegie Endowment scholar (via Semafor)",
+          "text": "Kyiv now holds the battlefield advantage and Moscow's approach has reached a dead end, though experts expect Russia to step up hybrid attacks on Ukraine's European allies next year."
+        }
+      ],
+      "claude": "Heavy strikes just before a pause are a familiar pattern: they set the terms of the quiet. The truce matters less for these two days than as proof that both sides will accept US scheduling, which is what the next round of talks needs.",
+      "src": [
+        {
+          "t": "Al Jazeera: Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+          "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+        },
+        {
+          "t": "Kyiv Independent: Russia pounds Kyiv in waves of attacks ahead of Christmas truce",
+          "u": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+        },
+        {
+          "t": "Semafor Flagship: Russia-Ukraine ceasefire takes effect",
+          "u": "https://semafor.com/s/tmef5i8yy0"
+        }
+      ]
+    },
+    {
+      "title": "US and China keep their trade truce alive, but Beijing weighs a rare-earth ban over the chip bill",
+      "why": "The truce covers tariffs; the chip bill on Trump's desk could undo it through the back door.",
+      "fact": "Both governments have committed to extending the trade truce agreed in Kuala Lumpur: Trump announced it on 10 December and China's commerce ministry confirmed on 17 December that it would implement the extension. Chip and rare-earth disputes were left unresolved. Congress has since passed tighter curbs on China's access to chips and chipmaking tools, which Trump has said could cause a large-scale trade war, hinting at a veto.",
+      "unc": "Semafor reports that Washington said on Wednesday the truce would run six months, through the summer, and that Beijing is weighing sweeping rare-earth export controls, up to an outright ban, if the chip bill becomes law. A Trump official told Semafor the Chinese 'kind of have us on this'.",
+      "claude": "The leverage runs one way for now: the US needs rare earths for defence production faster than China needs American chips. That makes a veto more likely than the bill's backers admit.",
+      "src": [
+        {
+          "t": "Al Jazeera: Trump says US will extend trade truce with China",
+          "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+        },
+        {
+          "t": "SCMP: Beijing confirms further extension of US-China trade truce",
+          "u": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
+        },
+        {
+          "t": "Semafor Flagship: US-China tensions intensify",
+          "u": "https://semafor.com/s/tmef5i8yy0"
+        }
+      ]
+    },
+    {
+      "title": "S&P's downgrade of Nvidia hits the company that props up the AI industry",
+      "why": "Nvidia funds and backstops much of the AI build-out; dearer borrowing for Nvidia means dearer money for its customers.",
+      "fact": "S&P Global cut Nvidia's credit rating by one notch, from AA to AA-, citing governance weaknesses and investigations into possible export-control violations, and warned another cut could follow. The shares fell almost 5% on the news. S&P had put the rating on watch in November over doubts about the board's independence.",
+      "opinion": [
+        {
+          "who": "Ellen DiMauro, Semafor",
+          "text": "Coming right after Congress passed the chip curbs, the downgrade makes Nvidia's future borrowing more expensive and gives partners less reason to trust Jensen Huang as the industry's backstop."
+        }
+      ],
+      "claude": "AA- is still a very strong rating, so the direct cost is small. The signal is the point: a rating agency is now pricing political and governance risk into the AI sector's most important balance sheet.",
+      "src": [
+        {
+          "t": "Honolulu Star-Advertiser (AP): S&P downgrades Nvidia amid governance concerns, export scrutiny",
+          "u": "https://www.staradvertiser.com/2026/12/22/breaking-news/sp-downgrades-nvidia-amid-governance-concerns-export-scrutiny/"
+        },
+        {
+          "t": "StockAnalysis: S&P cuts Nvidia from AA to AA-",
+          "u": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+        },
+        {
+          "t": "Semafor Flagship: Nvidia downgrade threatens 'central bank'",
+          "u": "https://semafor.com/s/i0guo5e0wk"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria's courts keep opposition leader Atiku off the ballot three weeks before the presidential vote",
+      "why": "Africa's most populous country votes on 16 January, and the main challenger may not be on the ballot.",
+      "fact": "In November the federal high court in Abuja voided Atiku Abubakar's nomination as presidential candidate of the opposition ADC by overturning the party's leadership. The ADC called it a desperate attempt to cripple the opposition; President Tinubu's spokesman said the ruling party had no role in the case. The election is set for 16 January 2027.",
+      "unc": "Semafor reports that a top court has now upheld the ruling, that the election commission says it will comply with court orders, and that about 300 cases are before the courts.",
+      "opinion": [
+        {
+          "who": "Critics of Tinubu (via Semafor)",
+          "text": "The president's allies are using lawfare to clear the field."
+        }
+      ],
+      "claude": "Even if Atiku stays out, the bigger risk to the opposition is its own split: he and Peter Obi again refuse to join forces, as in 2023 when Tinubu won with a minority of the vote.",
+      "src": [
+        {
+          "t": "eNCA (AFP): Uncertainty over Nigeria vote as court bars opposition leader",
+          "u": "https://www.enca.com/news/uncertainty-over-nigeria-vote-court-bars-opposition-leader"
+        },
+        {
+          "t": "Africanews: Nigerian court nullifies Atiku Abubakar's presidential candidacy",
+          "u": "https://www.africanews.com/2026/11/05/nigerian-court-nullifies-atiku-abubakars-presidential-candidacy/"
+        },
+        {
+          "t": "Semafor Flagship: Court bars Nigeria opposition leader",
+          "u": "https://semafor.com/s/tmef5i8yy0"
+        }
+      ]
+    },
+    {
+      "title": "Swiss authorities tell households to keep cash at home in case cyberattacks knock out banking",
+      "why": "A wave of breaches at Swiss firms has turned digital resilience into household advice.",
+      "fact": "After data breaches at IKEA, Vaudoise and Interhome this month, swissinfo reports that Swiss authorities advise households to hold a cash reserve for essentials, since a cyberattack could disrupt card payments and online banking. The advice echoes the European Central Bank, whose supervisor recommended a cash reserve earlier this month.",
+      "unc": "The Swiss advice is so far reported only in swissinfo's news-in-brief.",
+      "claude": "Cash as a backup to fragile payment systems is an old Swiss instinct; it is notable that officials now say it out loud in the same month that Switzerland is going ever more cashless.",
+      "src": [
+        {
+          "t": "swissinfo: Latest news (24 Dec): Swiss authorities advise keeping cash reserves",
+          "u": "https://www.swissinfo.ch/eng/latest-news/"
+        },
+        {
+          "t": "nau.ch: Cyberangriffe: EZB-Aufseherin rät zu Bargeld für Notfall",
+          "u": "https://www.nau.ch/news/wirtschaft/cyberangriffe-ezb-aufseherin-rat-zu-bargeld-fur-notfall-67218112"
+        }
+      ]
+    },
+    {
+      "title": "Japan's carmakers look to merge and learn from China to survive",
+      "why": "The world's most admired car industry is now copying its Chinese rivals.",
+      "unc": "Nissan has restarted merger talks with Honda and is discussing joint engine work with Toyota, the Financial Times reports; the two companies' first merger attempt collapsed in early 2025. Bloomberg reports that Toyota is investing more in a Shanghai plant to learn Chinese development and production methods; its technology chief said the company had to change its mindset.",
+      "claude": "A second Honda–Nissan attempt would only work with a clear lead partner; the first failed over Honda's demand to make Nissan a subsidiary. Toyota studying China is the more telling shift.",
+      "src": [
+        {
+          "t": "Semafor Flagship: Japan automakers humbled (citing FT and Bloomberg)",
+          "u": "https://semafor.com/s/tmef5i8yy0"
+        },
+        {
+          "t": "InsideEVs: Honda-Nissan merger discussions return (earlier report)",
+          "u": "https://insideevs.com/news/751105/honda-nissan-merger-discussions-return-report/"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Gulf: Dubai merges its two biggest banks into the Gulf's largest lender",
+      "fact": "Emirates NBD has agreed to take a majority stake in Dubai Islamic Bank, which is likely to combine Dubai's biggest lender with the world's second-largest Sharia-compliant bank into the Gulf's largest lender by assets. The Investment Corporation of Dubai, chaired by the crown prince, is an anchor shareholder, and Emirates NBD will pay in new shares. Semafor puts global Islamic finance assets at over $6.5 trillion this year.",
+      "claude": "This is state-led consolidation, not a market merger: government-linked owners are swapping shares among themselves to build a national champion for the post-war rebuild.",
+      "src": [
+        {
+          "t": "Semafor Gulf: Dubai consolidation creates banking giant",
+          "u": "https://semafor.com/s/ir2gbwk152"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Simon Willison: Claude now writes nearly all of Anthropic's merged code",
+      "fact": "Simon Willison quotes Boris Cherny, who leads Claude Code at Anthropic: Claude's share of merged code at the company rose from low single digits at Claude Code's launch in February 2025 to nearly 100% now. Cherny adds that the team has stopped six-month roadmaps and focuses on how fast it can iterate.",
+      "claude": "This is a claim from the company that sells the tool, and 'merged' does not mean unreviewed: engineers still decide what ships. The more useful point is the planning one. When writing code is no longer the bottleneck, long roadmaps lose value and review, testing and judgement become the job, which also bears on yesterday's METR warning about monitoring.",
+      "src": [
+        {
+          "t": "Simon Willison: Quoting Boris Cherny",
+          "u": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "Bitcoin Sentiment Weekly: long-time holders are more afraid than in 2022",
+      "fact": "Bitcoin fell from about $126,000 to about $40,000 on daily closes, a 65.4% drop against 76.6% in 2022, and has since recovered to about $48,000.",
+      "opinion": [
+        {
+          "who": "Michael Sullivan, Bitcoin Sentiment Weekly",
+          "text": "The 11 highest fear readings among pre-2017 Bitcoin holders since 2017 all fell between 11 and 21 December, and excitement is lower than at the worst of 2022; sentiment this washed out is, in his view, an opportunity."
+        }
+      ],
+      "claude": "An Austrian would read this as the liquidation phase after a credit-fuelled boom in treasury companies and leveraged products, which clears malinvestment and is healthy. The counter-argument: sentiment data from one analyst's model is not a timing signal, and fear can stay extreme for months while prices drift lower.",
+      "src": [
+        {
+          "t": "Bitcoin Sentiment Weekly: Bitcoin's worst bear market ever?",
+          "u": "https://sentimentsully.substack.com/p/bitcoins-worst-bear-market-ever"
+        }
+      ]
+    }
+  },
+  "btc": {
+    "text": ""
+  },
+  "number": {
+    "value": "$500bn",
+    "text": "Estimated amount internet users lose to online scams each year, which a UN body says now tops drug trafficking as the most profitable crime (Semafor Flagship)."
+  },
+  "podcast": {
+    "show": "Judging Freedom",
+    "episode": "John Mearsheimer takes stock of US foreign policy at the end of 2026 (22 Dec)",
+    "why": "A realist's year-end review of Ukraine, Iran and China, useful as a counterweight to the mainstream framing in today's Top 6.",
+    "url": "https://mearsheimer.substack.com/"
+  },
+  "thread": {
+    "title": "Ukraine: peace talks",
+    "text": "The first of three US-brokered holiday ceasefires took effect on Wednesday night, after Russian strikes killed at least seven people in Kyiv."
+  },
+  "glance": {
+    "top": [
+      "Russian strikes kill at least 7 in Kyiv before a 48-hour Christmas truce.",
+      "US and China keep their trade truce; Beijing weighs a rare-earth ban.",
+      "S&P cuts Nvidia to AA- on governance and export probes.",
+      "Nigeria's courts keep Atiku off the 16 January presidential ballot.",
+      "Swiss authorities advise households to keep cash against cyberattacks.",
+      "Nissan reportedly restarts merger talks with Honda; Toyota studies China."
+    ],
+    "markets": "SMI 15,091 (+1.07%) and S&P 500 7,378 (+0.90%) at Wednesday's close; EUR/CHF 0.9240 (−0.29%). SIX closed for Christmas Eve.",
+    "heads": [
+      "Kyiv struck, then Christmas truce",
+      "China weighs rare-earth ban",
+      "S&P downgrades Nvidia to AA-",
+      "Nigeria court keeps Atiku off ballot",
+      "Swiss told to keep cash at home",
+      "Nissan, Honda said to talk again"
+    ]
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship (24 Dec, morning)",
+      "u": "https://semafor.com/s/tmef5i8yy0"
+    },
+    {
+      "t": "Semafor Flagship (24 Dec, Asia edition)",
+      "u": "https://semafor.com/s/i0guo5e0wk"
+    },
+    {
+      "t": "Semafor Gulf (24 Dec)",
+      "u": "https://semafor.com/s/ir2gbwk152"
+    },
+    {
+      "t": "Simon Willison",
+      "u": "https://simonwillison.net/"
+    },
+    {
+      "t": "Bitcoin Sentiment Weekly",
+      "u": "https://sentimentsully.substack.com/"
+    },
+    {
+      "t": "swissinfo latest news",
+      "u": "https://www.swissinfo.ch/eng/latest-news/"
+    }
+  ],
+  "pdf": "daily/2026-12-24.pdf"
+}
