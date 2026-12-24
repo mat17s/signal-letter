@@ -32,7 +32,7 @@ jobs:
       - name: Fetch prices
         if: steps.window.outputs.skip != '1'
         run: |
-          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then python3 -I tools/prices.py; else python3 -I tools/prices.py --dry-run; fi
+          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then python3 -I tools/prices.py; else python3 -I tools/probe_tmp.py; fi
 
       - name: Commit if changed
         if: steps.window.outputs.skip != '1' && github.ref == 'refs/heads/main'
