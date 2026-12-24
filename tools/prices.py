@@ -3,11 +3,12 @@
 usage: python3 -I tools/prices.py [--dry-run]
 
 Runs on GitHub Actions every hour (see .github/workflows/prices.yml). No API key.
-Source: Yahoo Finance chart API (unofficial, free). Bitcoin falls back to CoinGecko.
+Source: Yahoo Finance chart API (unofficial, free). If Yahoo refuses, CNBC's quote feed gives price and
+day change (the week change then uses the Friday close saved from an earlier Yahoo run). Bitcoin falls back to CoinGecko.
 A price that cannot be fetched keeps its last value and gets "stale": true; nothing is ever guessed.
 Only public market quotes live here: no holdings, accounts or portfolio data.
 """
-import json, sys, time, urllib.request, urllib.error
+import json, os, sys, time, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -15,20 +16,20 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'data/markets.json'
 ZRH = ZoneInfo('Europe/Zurich')
-UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+UA = 'signal-letter-prices/1.0 (+https://github.com/mat17s/signal-letter)'
 
-# key, name, Yahoo symbol, ccy, price decimals, kind
+# key, name, Yahoo symbol, CNBC symbol, ccy, price decimals, kind
 MARKETS = [
-    ('SPX', 'S&P 500', '^GSPC', 'pts', 2, 'pct'),
-    ('NDQ', 'Nasdaq', '^IXIC', 'pts', 2, 'pct'),
-    ('DJI', 'Dow Jones', '^DJI', 'pts', 2, 'pct'),
-    ('SMI', 'SMI', '^SSMI', 'pts', 2, 'pct'),
-    ('BTC', 'Bitcoin', 'BTC-USD', 'USD', 0, 'crypto'),
-    ('XAU', 'Gold', 'GC=F', 'USD', 1, 'pct'),
-    ('BRENT', 'Brent', 'BZ=F', 'USD', 2, 'pct'),
-    ('US10Y', 'US 10-year', '^TNX', None, 3, 'bp'),
-    ('EURCHF', 'EUR/CHF', 'EURCHF=X', '', 4, 'pct'),
-    ('USDCHF', 'USD/CHF', 'CHF=X', '', 4, 'pct'),
+    ('SPX', 'S&P 500', '^GSPC', '.SPX', 'pts', 2, 'pct'),
+    ('NDQ', 'Nasdaq', '^IXIC', '.IXIC', 'pts', 2, 'pct'),
+    ('DJI', 'Dow Jones', '^DJI', '.DJI', 'pts', 2, 'pct'),
+    ('SMI', 'SMI', '^SSMI', '.SSMI', 'pts', 2, 'pct'),
+    ('BTC', 'Bitcoin', 'BTC-USD', None, 'USD', 0, 'crypto'),
+    ('XAU', 'Gold', 'GC=F', '@GC.1', 'USD', 1, 'pct'),
+    ('BRENT', 'Brent', 'BZ=F', '@LCO.1', 'USD', 2, 'pct'),
+    ('US10Y', 'US 10-year', '^TNX', 'US10Y', None, 3, 'bp'),
+    ('EURCHF', 'EUR/CHF', 'EURCHF=X', 'EURCHF=', '', 4, 'pct'),
+    ('USDCHF', 'USD/CHF', 'CHF=X', 'CHF=', '', 4, 'pct'),
 ]
 
 
@@ -68,7 +69,15 @@ def change(kind, price, base):
     return round((price / base - 1) * 100, 2)
 
 
+def last_friday(d):
+    """The Friday strictly before day d: the week change is measured against its close."""
+    return d - timedelta(days=(d.weekday() - 4) % 7 or 7)
+
+
 def daily_quote(symbol, kind):
+    """Yahoo: price, time, d1, w1, and the Friday close used for w1 (saved for CNBC fallback runs)."""
+    if os.environ.get('PRICES_SKIP_YAHOO'):  # for testing the fallback
+        raise RuntimeError('skipped')
     meta, pts = yahoo(symbol, '1mo', '1d')
     price = meta['regularMarketPrice']
     t = meta['regularMarketTime']
@@ -77,10 +86,44 @@ def daily_quote(symbol, kind):
     today = day(t)
     before = [(day(ts), c) for ts, c in pts if day(ts) < today]
     prev = before[-1][1] if before else None
-    # w1: last Friday strictly before the quote's day (or the trading day before it, if that Friday was a holiday)
-    fri = today - timedelta(days=(today.weekday() - 4) % 7 or 7)
+    # (if that Friday was a holiday, the trading day before it)
+    fri = last_friday(today)
     wk = [c for d, c in before if d <= fri]
-    return price, t, change(kind, price, prev), change(kind, price, wk[-1] if wk else None)
+    base = {'date': fri.isoformat(), 'close': wk[-1]} if wk else None
+    return price, t, change(kind, price, prev), change(kind, price, wk[-1] if wk else None), base
+
+
+CNBC = {}
+
+
+def num(v):
+    try:
+        return float(str(v).replace(',', '').replace('%', '').strip())
+    except ValueError:
+        return None
+
+
+def cnbc_all():
+    syms = '|'.join(m[3] for m in MARKETS if m[3])
+    d = get_json('https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols='
+                 + urllib.request.quote(syms, safe='|') + '&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json')
+    q = d['FormattedQuoteResult']['FormattedQuote']
+    return {x['symbol']: x for x in (q if isinstance(q, list) else [q])}
+
+
+def cnbc_quote(sym, kind, old):
+    """CNBC fallback: price and d1 from its previous close; w1 only if a saved Friday close matches."""
+    if not CNBC:
+        CNBC.update(cnbc_all())
+    x = CNBC[sym]
+    price, prev = num(x.get('last')), num(x.get('previous_day_closing'))
+    if price is None:
+        raise RuntimeError(f'CNBC {sym}: no price')
+    t = int(datetime.strptime(x['last_time'], '%Y-%m-%dT%H:%M:%S.%f%z').timestamp())
+    day = datetime.fromtimestamp(t, ZRH).date()
+    base = (old or {}).get('w1base')
+    w1 = change(kind, price, base['close']) if base and base['date'] == last_friday(day).isoformat() else None
+    return price, t, change(kind, price, prev), w1, base
 
 
 def btc_quote():
@@ -89,7 +132,7 @@ def btc_quote():
         price, t = meta['regularMarketPrice'], meta['regularMarketTime']
         at = lambda secs: next((c for ts, c in reversed(pts) if ts <= t - secs), None)
         return price, t, change('pct', price, at(86400)), change('pct', price, at(7 * 86400))
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         print(f'BTC via Yahoo failed ({e}); trying CoinGecko', file=sys.stderr)
     d = get_json('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=7')
     pts = d['prices']
@@ -103,15 +146,27 @@ def main(dry):
     old_items = {i['key']: i for i in old.get('items', [])}
     now = datetime.now(timezone.utc)
     items, fresh_times, failed = [], [], []
-    for key, name, sym, ccy, dec, kind in MARKETS:
+    for key, name, sym, csym, ccy, dec, kind in MARKETS:
         try:
-            price, t, d1, w1 = btc_quote() if kind == 'crypto' else daily_quote(sym, kind)
+            base, src = None, 'yahoo'
+            if kind == 'crypto':
+                price, t, d1, w1 = btc_quote()
+            else:
+                try:
+                    price, t, d1, w1, base = daily_quote(sym, kind)
+                except Exception as e:
+                    print(f'{key} via Yahoo failed ({e}); trying CNBC', file=sys.stderr)
+                    price, t, d1, w1, base = cnbc_quote(csym, kind, old_items.get(key))
+                    src = 'cnbc'
             it = {'key': key, 'name': name, 'price': round(price, dec)}
             if kind == 'bp':
                 it.update(unit='%', d1bp=d1, w1bp=w1)
             else:
                 it.update(ccy=ccy, d1=d1, w1=w1)
             it['at'] = datetime.fromtimestamp(t, timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+            if base:
+                it['w1base'] = base
+            print(f'{key}: {it["price"]} via {src}', file=sys.stderr)
             if ccy == 'pts':
                 fresh_times.append(t)
         except Exception as e:
@@ -133,7 +188,7 @@ def main(dry):
     if failed:
         label += f" · {len(failed)} kept from earlier ({', '.join(failed)})"
     data = {'asOf': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'intraday': intraday, 'items': items,
-            'label': label, 'source': 'Yahoo Finance (automatic, hourly)'}
+            'label': label, 'source': 'automatic hourly update (Yahoo Finance, CNBC or CoinGecko)'}
     text = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
     print(text)
     if failed:
