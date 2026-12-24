@@ -1,0 +1,50 @@
+name: Market prices
+
+# Every hour, fetch the 10 market prices (Yahoo Finance, no key) and update data/markets.json,
+# which the site and the iPhone Markets widget read. Free on a public repository; uses no Claude tokens.
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-k15hs3]   # test runs only: fetch and print, no commit
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Skip while The Daily publishes (18:25–19:05 Zurich)
+        id: window
+        run: |
+          hm=$(TZ=Europe/Zurich date +%H%M)
+          if [ "$hm" -ge 1825 ] && [ "$hm" -le 1905 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "In The Daily's publish window, skipping."; fi
+
+      - name: Fetch prices
+        if: steps.window.outputs.skip != '1'
+        run: |
+          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then python3 -I tools/prices.py; else python3 -I tools/prices.py --dry-run; fi
+
+      - name: Commit if changed
+        if: steps.window.outputs.skip != '1' && github.ref == 'refs/heads/main'
+        run: |
+          git diff --quiet data/markets.json && { echo "No change."; exit 0; }
+          git config user.name "signal-prices[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/markets.json
+          git commit -m "Update market prices"
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase -X theirs origin main || git rebase --abort
+            sleep 5
+          done
+          exit 1
