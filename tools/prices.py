@@ -119,7 +119,11 @@ def cnbc_quote(sym, kind, old):
     price, prev = num(x.get('last')), num(x.get('previous_day_closing'))
     if price is None:
         raise RuntimeError(f'CNBC {sym}: no price')
-    t = int(datetime.strptime(x['last_time'], '%Y-%m-%dT%H:%M:%S.%f%z').timestamp())
+    lt = x.get('last_time', '')
+    try:
+        t = int(datetime.strptime(lt, '%Y-%m-%dT%H:%M:%S.%f%z').timestamp())
+    except ValueError:  # closed markets sometimes give only a date
+        t = int(datetime.strptime(lt[:10], '%Y-%m-%d').replace(hour=17, minute=30, tzinfo=ZRH).timestamp())
     day = datetime.fromtimestamp(t, ZRH).date()
     base = (old or {}).get('w1base')
     w1 = change(kind, price, base['close']) if base and base['date'] == last_friday(day).isoformat() else None

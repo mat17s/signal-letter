@@ -39,9 +39,14 @@ for f in sorted((db / 'daily').glob('*.json')) + sorted((exp / 'daily').glob('*.
 dates = sorted(p.stem for p in (ROOT / 'data/daily').glob('20*.json'))
 write_json(ROOT / 'data/daily/index.json', {'dates': dates})
 
+# data/markets.json is also updated every hour by tools/prices.py (GitHub Actions); never replace newer prices with older ones
+mk = ROOT / 'data/markets.json'
 for m in (db / 'markets/latest.json', exp / 'markets.json'):
     if m.exists():
-        write_json(ROOT / 'data/markets.json', load(m))
+        new = load(m)
+        cur = load(mk) if mk.exists() else {}
+        if str(new.get('asOf', '')) >= str(cur.get('asOf', '')):
+            write_json(mk, new)
 for name in ('stories', 'calls'):
     docs = sorted((db / name).glob('*.json'))
     if docs:
