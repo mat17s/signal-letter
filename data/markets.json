@@ -1,30 +1,30 @@
 {
-  "asOf": "2026-12-24T11:12:00Z",
-  "intraday": true,
+  "asOf": "2026-12-25T11:11:00Z",
+  "intraday": false,
   "items": [
     {
       "ccy": "pts",
-      "d1": 0.9,
+      "d1": 0.71,
       "key": "SPX",
       "name": "S&P 500",
-      "price": 7378.44,
-      "w1": 1.06
-    },
-    {
-      "ccy": "pts",
-      "d1": 1.28,
-      "key": "NDQ",
-      "name": "Nasdaq",
-      "price": 25028.96,
-      "w1": 0.57
+      "price": 7430.93,
+      "w1": 1.78
     },
     {
       "ccy": "pts",
       "d1": 0.63,
+      "key": "NDQ",
+      "name": "Nasdaq",
+      "price": 25187.15,
+      "w1": 1.2
+    },
+    {
+      "ccy": "pts",
+      "d1": 0.86,
       "key": "DJI",
       "name": "Dow Jones",
-      "price": 50106.46,
-      "w1": 1.07
+      "price": 50539.15,
+      "w1": 1.95
     },
     {
       "ccy": "pts",
@@ -36,30 +36,30 @@
     },
     {
       "ccy": "USD",
-      "d1": 2.1,
+      "d1": 4.13,
       "key": "BTC",
       "name": "Bitcoin",
-      "price": 48209,
-      "w1": 9.57
+      "price": 50171,
+      "w1": 12.05
     },
     {
       "ccy": "USD",
-      "d1": 0.87,
+      "d1": 0.78,
       "key": "XAU",
       "name": "Gold",
-      "price": 3638.7,
-      "w1": -1.07
+      "price": 3646.7,
+      "w1": -0.85
     },
     {
       "ccy": "USD",
-      "d1": -5.72,
+      "d1": -2.68,
       "key": "BRENT",
       "name": "Brent",
-      "price": 88.53,
-      "w1": -1.66
+      "price": 88.22,
+      "w1": -2
     },
     {
-      "d1bp": 2,
+      "d1bp": 0,
       "key": "US10Y",
       "name": "US 10-year",
       "price": 5.03,
@@ -68,20 +68,20 @@
     },
     {
       "ccy": "",
-      "d1": -0.29,
+      "d1": -0.24,
       "key": "EURCHF",
       "name": "EUR/CHF",
-      "price": 0.924,
-      "w1": -0.65
+      "price": 0.9233,
+      "w1": -0.73
     },
     {
       "ccy": "",
-      "d1": -0.02,
+      "d1": -0.26,
       "key": "USDCHF",
       "name": "USD/CHF",
-      "price": 0.8655,
-      "w1": -0.15
+      "price": 0.8626,
+      "w1": -0.48
     }
   ],
-  "label": "Thu 24 Dec, 12:12 · Christmas Eve (SIX closed, US not yet open; Bitcoin live)"
+  "label": "Fri 25 Dec, 12:11 · Christmas (markets closed, last closes; Bitcoin live)"
 }

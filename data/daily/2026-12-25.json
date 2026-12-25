@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-25",
+  "label": "Friday, 25 December 2026",
+  "top": [
+    {
+      "title": "Trump says he will sign the China chip bill he warned could start a trade war, and Beijing threatens countermeasures",
+      "why": "Chips are now the main fault line in US–China relations, and China's answer could hit rare-earth supplies within weeks.",
+      "fact": "Trump told NBC News on Thursday that he will sign the bipartisan bill curbing exports of advanced chips and chipmaking tools to China, saying it could cause lots of problems but that he would sign it anyway. China's foreign ministry said the bill seriously undermines relations and would severely disrupt trade, and Beijing has warned of countermeasures. It follows the scandal over Nvidia chips diverted to China.",
+      "unc": "Singapore is set to file criminal charges on Monday against Megaspeed, the company at the centre of the diversion scandal, according to court documents cited by Semafor. Semafor also reports that China's response could include wider rare-earth export controls or an outright ban.",
+      "claude": "Dropping the veto threat shows how far the diversion scandal has moved Washington. The real test is Beijing's reply: a rare-earth squeeze would hurt US defence production faster than the chip curbs hurt China.",
+      "src": [
+        {
+          "t": "PBS NewsHour: Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+          "u": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+        },
+        {
+          "t": "NBC News: Trump says he will sign chips export control bill",
+          "u": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800"
+        },
+        {
+          "t": "Semafor Flagship: Trump backs chip controls / Megaspeed set to be charged",
+          "u": "https://semafor.com/s/t7qsplwgxi"
+        }
+      ]
+    },
+    {
+      "title": "Christmas truce in Ukraine largely holds, though both sides log thousands of violations",
+      "why": "The first of three US-brokered pauses shows whether a wider ceasefire is workable before talks resume.",
+      "fact": "The 48-hour ceasefire that began on Wednesday night brought no large-scale strikes, but each side accused the other of thousands of breaches. Ukraine's General Staff counted 101 clashes, 4,033 kamikaze drones and 655 shelling attacks in a day; Russia's defence ministry claimed 3,210 Ukrainian violations, mostly by drone. The truce ends late on Friday; Kremlin spokesman Dmitry Peskov said Moscow intends to keep observing it and hopes the New Year and Orthodox Christmas pauses will also hold.",
+      "claude": "Thousands of drones during a 'ceasefire' sound absurd, but the absence of missile barrages on cities is what matters. A longer truce would need monitoring, which neither side has yet accepted.",
+      "src": [
+        {
+          "t": "Al Jazeera: Russia says ceasefire holding as both sides report thousands of violations",
+          "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+        },
+        {
+          "t": "Meduza: The Christmas ceasefire enters its second day",
+          "u": "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes"
+        }
+      ]
+    },
+    {
+      "title": "Trump says he will decide within weeks whether to take military action against Cuba",
+      "why": "A strike on Cuba would open a new front for a US already at war with Iran, just as a Democratic Congress arrives.",
+      "fact": "In a Christmas Eve phone interview with NBC News, Trump said his administration would decide over the next couple of weeks whether military action against Cuba is warranted, adding that Cuba is 'a little bit early on the schedule'. NBC reported that the Pentagon weighed sending potentially hundreds of troops to Guantanamo Bay for training. Cuban President Miguel Díaz-Canel said last week that the threats are taken seriously and that Cuba has stepped up defence preparations.",
+      "opinion": [
+        {
+          "who": "Semafor",
+          "text": "Trump is looking for a foreign-policy win before the Democratic-controlled Congress sits in January, and Democrats say they will oppose any escalation."
+        }
+      ],
+      "claude": "A year of sanctions has squeezed Cuba without toppling its government; talk of a 'schedule' while the Iran war is unresolved reads more like pressure than a plan.",
+      "src": [
+        {
+          "t": "WLRN: President Trump tells NBC News he will review Cuba military action within weeks",
+          "u": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
+        },
+        {
+          "t": "Al Jazeera: Trump says Rubio talks to Cuba 'a lot', calls island a 'failed nation'",
+          "u": "https://aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+        },
+        {
+          "t": "Semafor Flagship: Trump weighing Cuba action",
+          "u": "https://semafor.com/s/t7qsplwgxi"
+        }
+      ]
+    },
+    {
+      "title": "France's interior ministry is hacked on Christmas Eve as cyberattacks spread across Europe and Asia",
+      "why": "A suspected state hack on the ministry that runs French police follows breaches at Swiss firms and the cash-reserve advice reported yesterday.",
+      "fact": "France's interior ministry said on Thursday that the national cyber agency ANSSI had flagged suspicious connections to HESPERIS, the system that manages staff phones and work email. It shut the system down and replaced security certificates; police and gendarmerie operational systems were not affected, and the domestic intelligence agency DGSI is investigating. In Geneva, the university hospitals blamed faulty equipment, not an attack, for an IT breakdown that delayed 49 operations.",
+      "unc": "Le Monde reports that investigators suspect a group working for a foreign government. Semafor reports that Asian banks recalled security staff from holiday and that Microsoft research put the cost of an AI-agent attack on financial institutions as low as $30 in tokens.",
+      "claude": "Geneva shows not every outage is an attack; the French breach looks like espionage, not sabotage. Cheap AI-assisted attacks mean defenders face more attempts, not cleverer ones.",
+      "src": [
+        {
+          "t": "BNO News: France suspects foreign government behind cyberattack on Interior Ministry",
+          "u": "https://bnonews.com/index.php/2026/12/france-suspects-foreign-government-behind-cyberattack-on-interior-ministry/"
+        },
+        {
+          "t": "Xinhua: French Interior Ministry information system hit by cyberattack",
+          "u": "https://english.news.cn/20261225/354b72631ca24bb0b1b17a838928adbf/c.html"
+        },
+        {
+          "t": "swissinfo: Latest news (24 Dec): Geneva hospitals cite 'faulty equipment' for IT breakdown",
+          "u": "https://www.swissinfo.ch/eng/latest-news/"
+        },
+        {
+          "t": "Semafor Flagship: Cyber attacks spread further",
+          "u": "https://semafor.com/s/t7qsplwgxi"
+        }
+      ]
+    },
+    {
+      "title": "After a year of Hormuz shortages, forecasters now expect an oil glut in 2027",
+      "why": "Cheaper oil would ease inflation and the pressure on central banks that have been raising rates.",
+      "fact": "Goldman Sachs expects oil prices to ease in 2027 as suppliers adapt to the Hormuz disruption, with Gulf exports recovering and new barrels coming from other producers; Semafor cites its forecast of prices in the high $70s a year from now, against about $90 today. Saudi exports in October were their highest since the US–Iran war began. Brent last closed at $88.22 before the Christmas break.",
+      "opinion": [
+        {
+          "who": "RBC Capital Markets (via Semafor)",
+          "text": "A glut is far from certain; RBC's leading oil analyst is among the notable sceptics."
+        }
+      ],
+      "unc": "Separately, the US ambassador to Belgium told the Financial Times that the US plans to sell Europe about $45 billion of LNG over 13 years to fill the gap left by EU sanctions on Russian gas that start next month.",
+      "claude": "Glut forecasts assume the strait stays open and the war contained, both political bets. For Europe, US LNG swaps one dependence for a friendlier one.",
+      "src": [
+        {
+          "t": "Goldman Sachs: Oil is estimated to ease in 2027 as suppliers adapt to Hormuz disruption",
+          "u": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
+        },
+        {
+          "t": "Canadian Inquirer (Xinhua): Global oil markets brace for 2027 surplus after turbulent year",
+          "u": "https://canadianinquirer.net/2026/12/25/yearender-global-oil-markets-brace-for-2027-surplus-after-turbulent-year/"
+        },
+        {
+          "t": "Semafor Flagship: Forecasters see oil glut / Europe to bolster energy resilience",
+          "u": "https://semafor.com/s/yvg0wd4nh2"
+        },
+        {
+          "t": "political.org: US plans $45 billion in LNG sales to Europe over 13 years",
+          "u": "https://political.org/2026/12/23/us-plans-45-billion-in-lng-sales-to-europe-over-13-years-as-eu-russian-gas-ban-nears/"
+        }
+      ]
+    },
+    {
+      "title": "The US proposes paying stay-at-home parents, splitting conservatives",
+      "why": "Falling birth rates are pushing governments from Washington to Tokyo toward family subsidies with mixed records.",
+      "unc": "The Trump administration has proposed subsidies for two-parent households in which one adult works and the other stays home, Semafor reports. Supporters say it would help reverse the falling birth rate; libertarian economists say it breaks small-government principles and works against higher labour-force participation. Sweden tried a similar payment and dropped it after eight years.",
+      "claude": "Sweden's payment moved few births and mainly pulled lower-earning mothers out of work; cheaper housing and childcare have a better record.",
+      "src": [
+        {
+          "t": "Semafor Flagship: US proposes paying stay-at-home parents",
+          "u": "https://semafor.com/s/yvg0wd4nh2"
+        }
+      ]
+    }
+  ],
+  "reads": {
+    "mainstream": {
+      "title": "Semafor Gulf: the UN is stuck without a leader, and an Emirati diplomat is at the centre of it",
+      "fact": "The race to lead the United Nations is deadlocked and a caretaker secretary-general has been appointed. Britain has vetoed the candidacy of Emirati diplomat Lana Nusseibeh over the UAE's alleged backing of one side in Sudan's civil war, which Abu Dhabi denies.",
+      "opinion": [
+        {
+          "who": "Alec Russell, Financial Times (via Semafor Gulf)",
+          "text": "The UN now sits on the sidelines of the major conflicts in Gaza, Ukraine and Iran, and continued paralysis may suit its critics in Washington, Moscow and Beijing."
+        }
+      ],
+      "claude": "The Sudan veto shows that even allies now use the top UN post to settle scores elsewhere.",
+      "src": [
+        {
+          "t": "Semafor Gulf: High stakes in UN deadlock",
+          "u": "https://semafor.com/s/jxef5jb62p"
+        }
+      ]
+    },
+    "ai": {
+      "title": "Scientific American: OpenAI's AI cracks a million-dollar maths problem, verified by an MIT mathematician",
+      "fact": "OpenAI posted a nearly 1,000-page proof of the Clay Millennium version of the Birch and Swinnerton-Dyer conjecture on 19 December, together with a version in the Lean proof language; MIT mathematician Andrew Sutherland confirmed overnight that the Lean proof checks out. It is the third Millennium problem solved at least partly by AI since September; Science named 'math's metamorphosis' its breakthrough of the year.",
+      "claude": "Lean answers the worry that nobody can review a 1,000-page AI proof. The open question is understanding: a theorem without insight. The new tools for elliptic curves deserve cryptographers' attention more than the headline does.",
+      "src": [
+        {
+          "t": "Scientific American (via Yahoo): OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+          "u": "https://www.yahoo.com/news/science/articles/openai-solves-million-dollar-math-143000078.html"
+        },
+        {
+          "t": "Semafor Flagship: AI helps solve another major math problem",
+          "u": "https://semafor.com/s/yvg0wd4nh2"
+        }
+      ]
+    },
+    "austrian": {
+      "title": "The Daily Bitcoiner: Bitcoin can upgrade its cryptography, stolen state secrets can't",
+      "fact": "On 2 December the NSA told operators of national security systems to speed up their move to stronger cryptography, warning that adversaries already collect encrypted data to decrypt later; a joint statement with the White House and CISA said AI advances posed no immediate, widespread threat to current encryption.",
+      "opinion": [
+        {
+          "who": "The Daily Bitcoiner (Swan)",
+          "text": "The state's 'harvest now, decrypt later' problem is worse than Bitcoin's: the blockchain hides nothing, and two proposed upgrades, Waystone and Hashstone, would let owners move coins to quantum-resistant addresses before anyone can forge a signature."
+        }
+      ],
+      "claude": "Sound for active holders, but millions of coins, Satoshi's included, sit in old addresses that may never move, and an upgrade needs broad consensus first.",
+      "src": [
+        {
+          "t": "The Daily Bitcoiner: Why the NSA needs to move much faster than Bitcoin",
+          "u": "https://dailybitcoiner.substack.com/p/why-the-nsa-needs-to-move-much-faster"
+        }
+      ]
+    }
+  },
+  "btc": {
+    "text": ""
+  },
+  "number": {
+    "value": "22%",
+    "text": "Share of Swiss nationals who also hold another passport, about 1.2 million people, and still rising (swissinfo)."
+  },
+  "podcast": {
+    "show": "Deep Dive with Daniel Davis",
+    "episode": "John Mearsheimer: No military option, no end in sight (23 Dec)",
+    "why": "A realist argues that neither side can win the Ukraine war militarily, a useful frame for judging this week's truces.",
+    "url": "https://mearsheimer.substack.com/"
+  },
+  "thread": {
+    "title": "Ukraine: peace talks",
+    "text": "The first US-brokered Christmas truce largely held with no large-scale strikes, though both sides reported thousands of violations; it ends late Friday."
+  },
+  "glance": {
+    "top": [
+      "Trump will sign the China chip bill; Beijing threatens countermeasures.",
+      "Ukraine's Christmas truce largely holds despite thousands of reported violations.",
+      "Trump says he will decide within weeks on military action against Cuba.",
+      "Suspected state hackers breach France's interior ministry phone and email system.",
+      "Goldman and others forecast an oil surplus and lower prices in 2027.",
+      "US proposes subsidies for stay-at-home parents; conservatives are divided."
+    ],
+    "markets": "Markets closed for Christmas. Last closes: SMI 15,091 (+1.07%, Wed), S&P 500 7,431 (+0.71%, Thu); EUR/CHF 0.9233 (−0.24%).",
+    "heads": [
+      "Trump to sign China chip bill",
+      "Ukraine Christmas truce mostly holds",
+      "Trump weighs Cuba strike in weeks",
+      "Hackers breach French ministry",
+      "Forecasters see 2027 oil glut",
+      "US floats pay for at-home parents"
+    ]
+  },
+  "sources": [
+    {
+      "t": "Semafor Flagship (25 Dec, Asia edition)",
+      "u": "https://semafor.com/s/yvg0wd4nh2"
+    },
+    {
+      "t": "Semafor Flagship (25 Dec)",
+      "u": "https://semafor.com/s/t7qsplwgxi"
+    },
+    {
+      "t": "Semafor Gulf (25 Dec)",
+      "u": "https://semafor.com/s/jxef5jb62p"
+    },
+    {
+      "t": "The Daily Bitcoiner",
+      "u": "https://dailybitcoiner.substack.com/"
+    },
+    {
+      "t": "swissinfo latest news",
+      "u": "https://www.swissinfo.ch/eng/latest-news/"
+    }
+  ],
+  "pdf": "daily/2026-12-25.pdf"
+}
